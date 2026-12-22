@@ -1,0 +1,30 @@
+# Courtopia rankings
+
+Badminton rankings collected for the Courtopia app, as JSON.
+
+## Vietnam (badminton)
+
+From the Vietnam Badminton Federation (Liên đoàn Cầu lông Việt Nam), which posts a monthly ranking as a PDF on [caulongvietnam.vn](http://www.caulongvietnam.vn/XepHangVDV.aspx). A GitHub Action checks twice a week; when a new PDF is up, it reads it and writes:
+
+- `data/vn/badminton/latest.json`: the newest ranking
+- `data/vn/badminton/<yyyy-mm>.json`: each month kept
+- `data/vn/badminton/index.json`: `{ "latest": "yyyy-mm", "months": [...] }`
+
+Each ranking holds `month`, `title`, `source` (the federation's page and PDF, and the PDF's SHA-256) and `events`: `ms`, `ws`, `md`, `wd`, `xd` (men's and women's singles and doubles, mixed doubles). Each row is `{ no, rank, players, unit, points }`; tied players share a rank; a pair has two players.
+
+If the PDF's layout changes and a line cannot be read, the run fails and nothing is published.
+
+## World
+
+Not collected here. The app opens BWF's own ranking pages.
+
+## Source and use
+
+The rankings belong to the Vietnam Badminton Federation; anything that shows them names it as the source. The code here is MIT licensed.
+
+## Run it
+
+```bash
+python3 -m unittest discover -s tests
+python3 scripts/fetch_vn_badminton.py   # needs pdftotext (poppler)
+```
