@@ -46,3 +46,20 @@ class ParseVbf(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ParseAugust2026(unittest.TestCase):
+    """August 2026: one pair's long names run into their unit with a single space."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.result = parse((Path(__file__).parent / "fixtures" / "vbf-2026-08.txt").read_text("utf-8"))
+
+    def test_month_and_events(self):
+        self.assertEqual(self.result["month"], "2026-08")
+        self.assertEqual(set(self.result["events"]), {"ms", "ws", "md", "wd", "xd"})
+
+    def test_name_split_from_its_unit(self):
+        row = next(r for r in self.result["events"]["md"] if r["no"] == 26)
+        self.assertEqual(row["players"], ["Phạm Trọng Trung Kiên", "Phạm Đình Nguyên Quang"])
+        self.assertEqual(row["unit"], "Hưng Yên")

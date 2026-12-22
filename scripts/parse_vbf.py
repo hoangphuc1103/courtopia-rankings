@@ -63,18 +63,23 @@ def parse(text: str) -> dict:
             unread.append(line.strip())
             continue
         name = re.sub(r"\s+", " ", row.group(2).strip())
-        players = [p.strip() for p in re.split(r"\s+-\s+", name)] if current in ("md", "wd", "xd") else [name]
-        events[current].append(
-            {
-                "no": int(row.group(1)),
-                "rank": int(row.group(5)),
-                "players": players,
-                "unit": re.sub(r"\s+", " ", row.group(3).strip()),
-                "points": points_of(row.group(4)),
-            }
-        )
+        unit = re.sub(r"\s+", " ", row.group(3).strip())
+        if not name:
+            # A long name runs into its unit with one space between (pdftotext's layout): the unit is split off below, from the units other rows name.
+            name, unit = unit, None
+        events[current].append({"no": int(row.group(1)), "rank": int(row.group(5)), "name": name, "unit": unit, "points": points_of(row.group(4))})
     if month is None:
         raise ValueError("no ranking heading found")
+    units = sorted({r["unit"] for rows in events.values() for r in rows if r["unit"]}, key=len, reverse=True)
+    for key, rows in events.items():
+        for r in rows:
+            if r["unit"] is None:
+                unit = next((u for u in units if r["name"].endswith(" " + u)), None)
+                if unit is None:
+                    raise ValueError(f"{key} {r['no']}: name and unit run together: {r['name']}")
+                r["name"], r["unit"] = r["name"][: -len(unit)].strip(), unit
+            name = r.pop("name")
+            r["players"] = [p.strip() for p in re.split(r"\s+-\s+", name)] if key in ("md", "wd", "xd") else [name]
     for key, rows in events.items():
         numbers = [r["no"] for r in rows]
         if numbers != list(range(1, len(rows) + 1)):
