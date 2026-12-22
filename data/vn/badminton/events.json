@@ -1,0 +1,1228 @@
+{
+ "v": 1,
+ "country": "VN",
+ "sport": "badminton",
+ "source": {
+  "name": "Liên đoàn Cầu lông Việt Nam",
+  "page": "http://www.caulongvietnam.vn/TinTuc.aspx"
+ },
+ "fetchedAt": "2026-12-22T06:23:46+00:00",
+ "events": [
+  {
+   "id": 24804,
+   "title": "Đại hội Thể thao toàn quốc lần thứ X năm 2026 - Môn Cầu lông",
+   "kind": "national",
+   "start": "2026-11-15",
+   "end": "2026-11-25",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=24804"
+  },
+  {
+   "id": 24802,
+   "title": "Giải vô địch Cầu lông các cây vợt thiếu niên, trẻ xuất sắc quốc gia năm 2026",
+   "kind": "national",
+   "start": "2026-07-12",
+   "end": "2026-07-19",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=24802"
+  },
+  {
+   "id": 24801,
+   "title": "Giải vô địch Cầu lông các nhóm tuổi thiếu niên quốc gia năm 2026",
+   "kind": "national",
+   "start": "2026-06-20",
+   "end": "2026-06-28",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=24801"
+  },
+  {
+   "id": 24800,
+   "title": "Giải vô địch Cầu lông trẻ quốc gia năm 2026",
+   "kind": "national",
+   "start": "2026-06-01",
+   "end": "2026-06-07",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=24800"
+  },
+  {
+   "id": 24798,
+   "title": "Giải vô địch Cầu lông các Câu lạc bộ quốc gia năm 2026",
+   "kind": "national",
+   "start": "2026-05-03",
+   "end": "2026-05-10",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=24798"
+  },
+  {
+   "id": 24803,
+   "title": "Giải vô địch Cầu lông đồng đội nam nữ hỗn hợp quốc gia năm 2026",
+   "kind": "national",
+   "start": "2026-04-19",
+   "end": "2026-04-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=24803"
+  },
+  {
+   "id": 24799,
+   "title": "Giải quốc tế \"Ciputra Hanoi - Yonex Sunrise Vietnam International Challenge 2026\"",
+   "kind": "international",
+   "start": "2026-03-24",
+   "end": "2026-03-29",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=24799"
+  },
+  {
+   "id": 23791,
+   "title": "Giải vô địch Cầu lông cá nhân quốc gia năm 2025",
+   "kind": "national",
+   "start": "2025-08-09",
+   "end": "2025-08-16",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=23791"
+  },
+  {
+   "id": 21785,
+   "title": "Giải Cầu lông Câu lạc bộ các tỉnh, thành, ngành toàn quốc năm 2025 - Khu vực phía Nam",
+   "kind": "grassroots",
+   "start": "2025-07-28",
+   "end": "2025-08-03",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=21785"
+  },
+  {
+   "id": 21784,
+   "title": "Giải vô địch Cầu lông các cây vợt thiếu niên, trẻ xuất sắc quốc gia năm 2025",
+   "kind": "national",
+   "start": "2025-07-12",
+   "end": "2025-07-19",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=21784"
+  },
+  {
+   "id": 21783,
+   "title": "Giải vô địch Cầu lông các nhóm tuổi thiếu niên quốc gia năm 2025",
+   "kind": "national",
+   "start": "2025-06-21",
+   "end": "2025-06-29",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=21783"
+  },
+  {
+   "id": 21782,
+   "title": "Giải vô địch Cầu lông trẻ quốc gia năm 2025",
+   "kind": "national",
+   "start": "2025-06-08",
+   "end": "2025-06-15",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=21782"
+  },
+  {
+   "id": 20781,
+   "title": "Giải vô địch Cầu lông đồng đội quốc gia năm 2025",
+   "kind": "national",
+   "start": "2025-05-20",
+   "end": "2025-05-31",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=20781"
+  },
+  {
+   "id": 20782,
+   "title": "Lớp Huấn luyện viên Cầu lông cấp I quốc gia năm 2025",
+   "kind": "national",
+   "start": "2025-05-05",
+   "end": "2025-05-11",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=20782"
+  },
+  {
+   "id": 20780,
+   "title": "Giải vô địch Cầu lông đồng đội nam nữ hỗn hợp quốc gia năm 2025",
+   "kind": "national",
+   "start": "2025-04-20",
+   "end": "2025-04-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=20780"
+  },
+  {
+   "id": 20779,
+   "title": "Giải Cầu lông Câu lạc bộ các tỉnh, thành, ngành toàn quốc năm 2025 - Khu vực phía Bắc",
+   "kind": "grassroots",
+   "start": "2025-04-01",
+   "end": "2025-04-06",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=20779"
+  },
+  {
+   "id": 19779,
+   "title": "Giải quốc tế \"Ciputra Hanoi - Yonex Sunrise Vietnam International Challenge 2025\"",
+   "kind": "international",
+   "start": "2025-03-25",
+   "end": "2025-03-30",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=19779"
+  },
+  {
+   "id": 18771,
+   "title": "Giải vô địch Cầu lông cá nhân quốc gia năm 2024",
+   "kind": "national",
+   "start": "2024-08-11",
+   "end": "2024-08-17",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=18771"
+  },
+  {
+   "id": 16763,
+   "title": "Giải Cầu lông các cây vợt thiếu niên, trẻ xuất sắc quốc gia năm 2024",
+   "kind": "national",
+   "start": "2024-07-15",
+   "end": "2024-07-21",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16763"
+  },
+  {
+   "id": 16761,
+   "title": "Giải vô địch Cầu lông trẻ quốc gia năm 2024",
+   "kind": "national",
+   "start": "2024-06-10",
+   "end": "2024-06-16",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16761"
+  },
+  {
+   "id": 16760,
+   "title": "Giải vô địch Đồng đội quốc gia năm 2024",
+   "kind": "national",
+   "start": "2024-05-12",
+   "end": "2024-05-18",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16760"
+  },
+  {
+   "id": 16759,
+   "title": "Giải Cầu lông Câu lạc bộ các tỉnh, thành, ngành toàn quốc năm 2024 - tranh cúp Thành Công",
+   "kind": "grassroots",
+   "start": "2024-04-22",
+   "end": "2024-04-28",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16759"
+  },
+  {
+   "id": 16757,
+   "title": "Giải Cầu lông Câu lạc bộ các tỉnh, thành, ngành toàn quốc năm 2024 - Tranh Cup Thành Công",
+   "kind": "grassroots",
+   "start": "2024-04-22",
+   "end": "2024-04-28",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16757"
+  },
+  {
+   "id": 16758,
+   "title": "Giải Vô địch Cầu lông Đồng đội nam nữ hỗn hợp quốc gia năm 2024",
+   "kind": "national",
+   "start": "2024-04-15",
+   "end": "2024-04-20",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16758"
+  },
+  {
+   "id": 16756,
+   "title": "Giải vô địch Đồng đội nam nữ hỗn hợp quốc gia năm 2024",
+   "kind": "national",
+   "start": "2024-04-15",
+   "end": "2024-04-20",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16756"
+  },
+  {
+   "id": 16755,
+   "title": "Giải Cầu lông quốc tế \"Ciputra Hanoi - Yonex Sunrise Vietnam International Challenge 2024\"",
+   "kind": "international",
+   "start": "2024-03-12",
+   "end": "2024-03-17",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16755"
+  },
+  {
+   "id": 16753,
+   "title": "Giải Cầu lông Câu lạc bộ xuất sắc toàn quốc năm 2023 - tranh giải KAMITO",
+   "kind": "grassroots",
+   "start": "2023-11-23",
+   "end": "2023-11-29",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16753"
+  },
+  {
+   "id": 16749,
+   "title": "Giải Cầu lông quốc tế \"Felet Vietnam International Series 2023\"",
+   "kind": "international",
+   "start": "2023-11-07",
+   "end": "2023-11-12",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16749"
+  },
+  {
+   "id": 16745,
+   "title": "Giải Cầu lông quốc tế \"Yonex Sunrise Vietnam Open 2023\"",
+   "kind": "international",
+   "start": "2023-09-12",
+   "end": "2023-09-17",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16745"
+  },
+  {
+   "id": 16748,
+   "title": "Giải vô địch cầu lông đồng đội hỗn hợp quốc gia năm 2023",
+   "kind": "national",
+   "start": "2023-09-04",
+   "end": "2023-09-10",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16748"
+  },
+  {
+   "id": 16741,
+   "title": "Giải vô địch Cầu lông cá nhân quốc gia năm 2023",
+   "kind": "national",
+   "start": "2023-08-28",
+   "end": "2023-09-03",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16741"
+  },
+  {
+   "id": 16724,
+   "title": "Giải Cầu lông các cây vợt thiếu niên, trẻ xuất sắc quốc gia năm 2023",
+   "kind": "national",
+   "start": "2023-07-15",
+   "end": "2023-07-21",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16724"
+  },
+  {
+   "id": 16762,
+   "title": "Giải Cầu lông các nhóm tuổi thiếu niên quốc gia năm 2024",
+   "kind": "national",
+   "start": "2023-06-24",
+   "end": "2024-06-30",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16762"
+  },
+  {
+   "id": 16721,
+   "title": "Giải Cầu lông các nhóm tuổi thiếu niên quốc gia năm 2023",
+   "kind": "national",
+   "start": "2023-06-18",
+   "end": "2023-06-25",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16721"
+  },
+  {
+   "id": 16720,
+   "title": "Giải vô địch Cầu lông trẻ quốc gia năm 2023",
+   "kind": "national",
+   "start": "2023-06-04",
+   "end": "2023-06-11",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16720"
+  },
+  {
+   "id": 16719,
+   "title": "Giải vô địch Cầu lông đồng đội quốc gia năm 2023",
+   "kind": "national",
+   "start": "2023-05-22",
+   "end": "2023-05-28",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16719"
+  },
+  {
+   "id": 16718,
+   "title": "Giải Cầu lông Câu lạc bộ các tỉnh, thành, ngành toàn quốc năm 2023 - Tranh Cup Thành Công",
+   "kind": "grassroots",
+   "start": "2023-04-10",
+   "end": "2023-04-16",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16718"
+  },
+  {
+   "id": 16722,
+   "title": "Giải Cầu lông quốc tế \"Ciputra Hanoi - Yonex Sunrise Vietnam International Challenge 2023\"",
+   "kind": "international",
+   "start": "2023-03-21",
+   "end": "2023-03-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16722"
+  },
+  {
+   "id": 16715,
+   "title": "Chương trình thi đấu môn Cầu lông tại Đại hội Thể thao toàn quốc lần thứ IX - 2022",
+   "kind": "national",
+   "start": "2022-12-09",
+   "end": "2022-12-19",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16715"
+  },
+  {
+   "id": 16713,
+   "title": "Giải VN Da Thanh - Felet Vietnam International Series 2022",
+   "kind": "international",
+   "start": "2022-11-01",
+   "end": "2022-11-06",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16713"
+  },
+  {
+   "id": 16709,
+   "title": "Giải Yonex Sunrise Vietnam Open 2022",
+   "kind": "international",
+   "start": "2022-09-27",
+   "end": "2022-10-02",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=16709"
+  },
+  {
+   "id": 15704,
+   "title": "Giải Cầu lông các cây vợt thiếu niên, trẻ xuất sắc quốc gia năm 2022 - tranh giải Donexpro",
+   "kind": "national",
+   "start": "2022-08-08",
+   "end": "2022-08-14",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=15704"
+  },
+  {
+   "id": 15700,
+   "title": "Giải vô địch Cầu lông đồng đội nam nữ hỗn hợp quốc gia năm 2022",
+   "kind": "national",
+   "start": "2022-07-25",
+   "end": "2022-07-31",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=15700"
+  },
+  {
+   "id": 15699,
+   "title": "Giải Cầu lông các nhóm tuổi thiếu niên quốc gia năm 2022",
+   "kind": "national",
+   "start": "2022-06-20",
+   "end": "2022-06-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=15699"
+  },
+  {
+   "id": 15698,
+   "title": "Giải vô địch trẻ quốc gia năm 2022",
+   "kind": "national",
+   "start": "2022-06-05",
+   "end": "2022-06-12",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=15698"
+  },
+  {
+   "id": 15702,
+   "title": "Chương trình thi đấu môn Cầu lông tại SEA Games 31",
+   "kind": "international",
+   "start": "2022-05-16",
+   "end": "2022-05-22",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=15702"
+  },
+  {
+   "id": 15696,
+   "title": "Giai các cây vợt xuất sắc quốc gia năm 2022",
+   "kind": "national",
+   "start": "2022-04-11",
+   "end": "2022-04-17",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=15696"
+  },
+  {
+   "id": 15697,
+   "title": "Giải Cầu lông Câu lạc bộ các tỉnh, thành, ngành toàn quốc năm 2022",
+   "kind": "grassroots",
+   "start": "2022-03-25",
+   "end": "2022-03-30",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=15697"
+  },
+  {
+   "id": 12690,
+   "title": "Giải Cầu lông các cây vợt thiếu niên, trẻ xuất sắc quốc gia năm 2021",
+   "kind": "national",
+   "start": "2021-07-10",
+   "end": "2021-07-18",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=12690"
+  },
+  {
+   "id": 12689,
+   "title": "Giải các nhóm tuổi thiên niên quốc gia năm 2021 - tranh giải Ẩm Thực Trần",
+   "kind": "national",
+   "start": "2021-06-19",
+   "end": "2021-06-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=12689"
+  },
+  {
+   "id": 12688,
+   "title": "Giải vô địch trẻ quốc gia năm 2021",
+   "kind": "national",
+   "start": "2021-06-04",
+   "end": "2021-06-12",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=12688"
+  },
+  {
+   "id": 11689,
+   "title": "Giải vô địch đồng đội quốc gia - Cúp Li Ning 2021",
+   "kind": "national",
+   "start": "2021-05-08",
+   "end": "2021-05-15",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=11689"
+  },
+  {
+   "id": 11688,
+   "title": "Giải Câu lạc bộ các tỉnh, thành, ngành toàn quốc năm 2021 - Tranh Cup Thành Công",
+   "kind": "grassroots",
+   "start": "2021-04-13",
+   "end": "2021-04-18",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=11688"
+  },
+  {
+   "id": 10677,
+   "title": "Giải các cây vợt xuất sắc toàn quốc năm 2020",
+   "kind": "national",
+   "start": "2020-11-02",
+   "end": "2020-11-08",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=10677"
+  },
+  {
+   "id": 9676,
+   "title": "Giải vô địch Cầu lông cá nhân toàn quốc năm 2020 - Tranh giải Yonex",
+   "kind": "national",
+   "start": "2020-09-19",
+   "end": "2020-09-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=9676"
+  },
+  {
+   "id": 9669,
+   "title": "Giải các cây vợt thiếu niên, trẻ xuất sắc toàn quốc năm 2020",
+   "kind": "national",
+   "start": "2020-08-10",
+   "end": "2020-08-16",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=9669"
+  },
+  {
+   "id": 9668,
+   "title": "Giải các nhóm tuổi thiếu niên toàn quốc năm 2020 - tranh giải Ẩm Thực Trần",
+   "kind": "national",
+   "start": "2020-07-20",
+   "end": "2020-07-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=9668"
+  },
+  {
+   "id": 9667,
+   "title": "Giải vô địch Cầu lông trẻ toàn quốc năm 2020",
+   "kind": "national",
+   "start": "2020-06-07",
+   "end": "2020-06-14",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=9667"
+  },
+  {
+   "id": 9666,
+   "title": "Giải Đồng đội toàn quốc năm 2020 - tranh Cup Li Ning",
+   "kind": "national",
+   "start": "2020-05-10",
+   "end": "2020-05-16",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=9666"
+  },
+  {
+   "id": 9665,
+   "title": "Giải Câu lạc bộ các tỉnh, thành, ngành toàn quốc năm 2020 - Tranh Cup Thành Công",
+   "kind": "grassroots",
+   "start": "2020-04-14",
+   "end": "2020-04-19",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=9665"
+  },
+  {
+   "id": 9664,
+   "title": "Giải Đồng đội nam nữ hỗn hợp toàn quốc năm 2020",
+   "kind": "national",
+   "start": "2020-04-06",
+   "end": "2020-04-11",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=9664"
+  },
+  {
+   "id": 7660,
+   "title": "SEA Games 30 tại Phillippines",
+   "kind": "international",
+   "start": "2019-12-01",
+   "end": "2019-12-09",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=7660"
+  },
+  {
+   "id": 5657,
+   "title": "Giải các cây vợt xuất sắc toàn quốc năm 2019",
+   "kind": "national",
+   "start": "2019-10-07",
+   "end": "2019-10-13",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=5657"
+  },
+  {
+   "id": 5656,
+   "title": "Giải các Câu lạc bộ mạnh toàn quốc năm 2019",
+   "kind": "grassroots",
+   "start": "2019-09-21",
+   "end": "2019-09-22",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=5656"
+  },
+  {
+   "id": 5653,
+   "title": "Giải Cầu lông quốc tế \"Yonex Sunrise Vietnam Open 2019\"",
+   "kind": "international",
+   "start": "2019-09-10",
+   "end": "2019-09-15",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=5653"
+  },
+  {
+   "id": 1643,
+   "title": "Giải vô địch Cầu lông cá nhân toàn quốc năm 2019 - Tranh giải YONEX",
+   "kind": "national",
+   "start": "2019-08-04",
+   "end": "2019-08-11",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=1643"
+  },
+  {
+   "id": 1642,
+   "title": "Giải Các cây vượt thiếu niên, trẻ xuất sắc toàn quốc năm 2019",
+   "kind": "national",
+   "start": "2019-07-14",
+   "end": "2019-07-21",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=1642"
+  },
+  {
+   "id": 1637,
+   "title": "Giải Các nhóm tuổi thiếu niên toàn quốc - tranh giải Ẩm Thực Trần",
+   "kind": "national",
+   "start": "2019-06-22",
+   "end": "2019-06-30",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=1637"
+  },
+  {
+   "id": 1641,
+   "title": "Giải vô địch Cầu lông trẻ toàn quốc 2019",
+   "kind": "national",
+   "start": "2019-06-08",
+   "end": "2019-06-15",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=1641"
+  },
+  {
+   "id": 1636,
+   "title": "Giải vô địch Đồng đội toàn quốc năm 2019",
+   "kind": "national",
+   "start": "2019-05-12",
+   "end": "2019-05-19",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=1636"
+  },
+  {
+   "id": 1635,
+   "title": "Giải Câu lạc bộ các tỉnh, thành, ngành toàn quốc năm 2019 - Tranh Cup Thành Công",
+   "kind": "grassroots",
+   "start": "2019-04-23",
+   "end": "2019-04-28",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=1635"
+  },
+  {
+   "id": 1638,
+   "title": "Giải Cầu lông quốc tế \"Ciputra Hanoi - Yonex Sunrise Vietnam International Challenge 2019\"",
+   "kind": "international",
+   "start": "2019-04-09",
+   "end": "2019-04-14",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=1638"
+  },
+  {
+   "id": 631,
+   "title": "Giải các cây vợt xuất sắc toàn quốc năm 2018 - Tranh Cup REDSON",
+   "kind": "national",
+   "start": "2018-12-09",
+   "end": "2018-12-14",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=631"
+  },
+  {
+   "id": 611,
+   "title": "Chương trình thi đấu môn Cầu lông tại Đại hội Thể thao toàn quốc lần thứ VIII năm 2018",
+   "kind": "national",
+   "start": "2018-11-17",
+   "end": "2018-11-29",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=611"
+  },
+  {
+   "id": 618,
+   "title": "Giải Cầu lông trung cao tuổi toàn quốc 2018",
+   "kind": "grassroots",
+   "start": "2018-09-17",
+   "end": "2018-09-23",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=618"
+  },
+  {
+   "id": 613,
+   "title": "Giải Cầu lông quốc tế \"Yonex Sunrise Vietnam Open 2018\"",
+   "kind": "international",
+   "start": "2018-08-07",
+   "end": "2018-08-12",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=613"
+  },
+  {
+   "id": 617,
+   "title": "Giải Cầu lông gia đình toàn quốc 2018",
+   "kind": "grassroots",
+   "start": "2018-08-02",
+   "end": "2018-08-09",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=617"
+  },
+  {
+   "id": 605,
+   "title": "Giải Các cây vượt thiếu niên, trẻ xuất sắc toàn quốc năm 2018",
+   "kind": "national",
+   "start": "2018-07-02",
+   "end": "2018-07-08",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=605"
+  },
+  {
+   "id": 600,
+   "title": "Giải vô địch Cầu lông trẻ toàn quốc năm 2018",
+   "kind": "national",
+   "start": "2018-06-15",
+   "end": "2018-06-23",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=600"
+  },
+  {
+   "id": 601,
+   "title": "Giải vô địch các nhóm tuổi thiếu niên toàn quốc 2018",
+   "kind": "national",
+   "start": "2018-06-04",
+   "end": "2018-06-12",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=601"
+  },
+  {
+   "id": 599,
+   "title": "Giải vô địch Đồng đội nam nữ hỗn hợp toàn quốc 2018",
+   "kind": "national",
+   "start": "2018-05-13",
+   "end": "2018-05-20",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=599"
+  },
+  {
+   "id": 597,
+   "title": "Giải Câu lạc bộ các tỉnh, thành, ngành toàn quốc 2018 - Tranh Cup THÀNH CÔNG",
+   "kind": "grassroots",
+   "start": "2018-04-15",
+   "end": "2018-04-22",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=597"
+  },
+  {
+   "id": 595,
+   "title": "Giải Cầu lông quốc tế \"Ciputra Hanoi - Yonex Sunrise Vietnam International challenge 2018\"",
+   "kind": "international",
+   "start": "2018-03-20",
+   "end": "2018-03-25",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=595"
+  },
+  {
+   "id": 592,
+   "title": "Giải các Câu lạc bộ mạnh toàn quốc 2017 - tranh Cúp Ba Sao",
+   "kind": "grassroots",
+   "start": "2017-11-24",
+   "end": "2017-11-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=592"
+  },
+  {
+   "id": 591,
+   "title": "Giải các cây vợt xuất sắc toàn quốc 2017",
+   "kind": "national",
+   "start": "2017-10-22",
+   "end": "2017-10-29",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=591"
+  },
+  {
+   "id": 585,
+   "title": "Giải Cầu lông Trung Cao tuổi toàn quốc 2017",
+   "kind": "grassroots",
+   "start": "2017-09-26",
+   "end": "2017-10-02",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=585"
+  },
+  {
+   "id": 578,
+   "title": "Giải Câu lạc bộ các tỉnh, thành, ngành toàn quốc 2017 - Tranh Cup Thành Công",
+   "kind": "grassroots",
+   "start": "2017-09-11",
+   "end": "2017-09-17",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=578"
+  },
+  {
+   "id": 588,
+   "title": "Giải Cầu lông quốc tế \"Yonex Sunrise Vietnam Open 2017\"",
+   "kind": "international",
+   "start": "2017-09-04",
+   "end": "2017-09-10",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=588"
+  },
+  {
+   "id": 586,
+   "title": "Giải gia đình toàn quốc 2017",
+   "kind": "grassroots",
+   "start": "2017-08-01",
+   "end": "2017-08-08",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=586"
+  },
+  {
+   "id": 567,
+   "title": "Giải các cây vợt thiếu niên, trẻ xuất sắc toàn quốc 2017",
+   "kind": "national",
+   "start": "2017-07-16",
+   "end": "2017-07-23",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=567"
+  },
+  {
+   "id": 566,
+   "title": "Giải thiếu niên toàn quốc 2017",
+   "kind": "national",
+   "start": "2017-06-25",
+   "end": "2017-07-04",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=566"
+  },
+  {
+   "id": 565,
+   "title": "Giải trẻ toàn quốc 2017 - tranh giải VINASTAR lần thứ II",
+   "kind": "national",
+   "start": "2017-06-04",
+   "end": "2017-06-11",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=565"
+  },
+  {
+   "id": 564,
+   "title": "Giải vô địch toàn quốc 2017",
+   "kind": "national",
+   "start": "2017-04-16",
+   "end": "2017-05-14",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=564"
+  },
+  {
+   "id": 568,
+   "title": "Giải Cầu lông quốc tế \"Ciputra Hanoi - Yonex Sunrise Vietnam International challenge 2017\"",
+   "kind": "international",
+   "start": "2017-03-21",
+   "end": "2017-03-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=568"
+  },
+  {
+   "id": 560,
+   "title": "Kế hoạch tổ chức các giải thi đấu quốc gia, quốc tế năm 2017",
+   "kind": "national",
+   "start": "2017-01-01",
+   "end": "2017-12-31",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=560"
+  },
+  {
+   "id": 558,
+   "title": "Lớp huấn luyện viên khu vực phía Nam 2016 tại Đồng Tháp",
+   "kind": "grassroots",
+   "start": "2016-11-27",
+   "end": "2016-12-04",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=558"
+  },
+  {
+   "id": 553,
+   "title": "Giải các Câu lạc bộ mạnh toàn quốc 2016 - tranh Cúp BASAO",
+   "kind": "grassroots",
+   "start": "2016-11-11",
+   "end": "2016-11-13",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=553"
+  },
+  {
+   "id": 556,
+   "title": "Giải các cây vợt xuất sắc toàn quốc - Cup LI NING lần thứ V năm 2016",
+   "kind": "national",
+   "start": "2016-10-23",
+   "end": "2016-10-30",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=556"
+  },
+  {
+   "id": 546,
+   "title": "Giải quốc tế \"Kawasaki Vietnam International Series 2016\"",
+   "kind": "international",
+   "start": "2016-09-28",
+   "end": "2016-10-02",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=546"
+  },
+  {
+   "id": 545,
+   "title": "Giải vô địch cầu lông cá nhân toàn quốc 2016 - Tranh giải YONEX",
+   "kind": "national",
+   "start": "2016-09-18",
+   "end": "2016-09-24",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=545"
+  },
+  {
+   "id": 543,
+   "title": "Giải các cây vợt thiếu niên, trẻ xuất sắc toàn quốc 2016",
+   "kind": "national",
+   "start": "2016-07-19",
+   "end": "2016-07-24",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=543"
+  },
+  {
+   "id": 544,
+   "title": "Giải quốc tế \"Yonex Surise Vietnam Open 2016\"",
+   "kind": "international",
+   "start": "2016-07-18",
+   "end": "2016-07-24",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=544"
+  },
+  {
+   "id": 529,
+   "title": "Giải trẻ toàn quốc 2016 - Tranh giải VINA-STAR lần thứ I",
+   "kind": "national",
+   "start": "2016-06-18",
+   "end": "2016-06-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=529"
+  },
+  {
+   "id": 531,
+   "title": "Lớp huấn luyện viên Cầu lông năm 2016",
+   "kind": "national",
+   "start": "2016-06-08",
+   "end": "2016-06-12",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=531"
+  },
+  {
+   "id": 528,
+   "title": "Giải vô địch cá nhân thiếu niên toàn quốc 2016",
+   "kind": "national",
+   "start": "2016-06-03",
+   "end": "2016-06-11",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=528"
+  },
+  {
+   "id": 533,
+   "title": "Giải Cầu lông quốc tế Ciputra Hanoi - Yonex Sunrise Vietnam International Challenge 2016",
+   "kind": "international",
+   "start": "2016-05-31",
+   "end": "2016-06-05",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=533"
+  },
+  {
+   "id": 535,
+   "title": "Giải vô địch đồng đội toàn quốc 2016 - Tranh Cup Li Ning lần thứ II",
+   "kind": "national",
+   "start": "2016-05-22",
+   "end": "2016-05-28",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=535"
+  },
+  {
+   "id": 525,
+   "title": "Giải đồng đội nam nữ hỗn hợp toàn quốc 2016 - Tranh Cúp EXTHREE",
+   "kind": "national",
+   "start": "2016-04-11",
+   "end": "2016-04-17",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=525"
+  },
+  {
+   "id": 523,
+   "title": "Giải Câu lạc bộ các tỉnh, thành, ngành toàn quốc 2016 - Tranh Cúp Hải Yến",
+   "kind": "grassroots",
+   "start": "2016-02-29",
+   "end": "2016-03-06",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=523"
+  },
+  {
+   "id": 519,
+   "title": "Dự kiến kế hoạch tổ chức hệ thống giải thi đấu năm 2016",
+   "kind": "national",
+   "start": "2016-01-01",
+   "end": "2016-12-31",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=519"
+  },
+  {
+   "id": 512,
+   "title": "Giải các cây vợt xuất sắc toàn quốc - Cup LI NING lần thứ IV năm 2015",
+   "kind": "national",
+   "start": "2015-11-18",
+   "end": "2015-11-22",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=512"
+  },
+  {
+   "id": 495,
+   "title": "Giải quốc tế \"Kawaski - Trần Local Foods Vietnam International Series 2015\"",
+   "kind": "international",
+   "start": "2015-09-30",
+   "end": "2015-10-04",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=495"
+  },
+  {
+   "id": 493,
+   "title": "Giải vô địch cá nhân toàn quốc 2015 - tranh giải YONEX",
+   "kind": "national",
+   "start": "2015-09-13",
+   "end": "2015-09-20",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=493"
+  },
+  {
+   "id": 494,
+   "title": "Giải quốc tế Yonex Sunrise Việt Nam mở rộng 2015",
+   "kind": "international",
+   "start": "2015-08-24",
+   "end": "2015-08-30",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=494"
+  },
+  {
+   "id": 489,
+   "title": "Giải các cây vợt thiếu niên, trẻ xuất sắc toàn quốc 2015 - Tranh giải Gosen lần thứ III",
+   "kind": "national",
+   "start": "2015-08-02",
+   "end": "2015-08-07",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=489"
+  },
+  {
+   "id": 463,
+   "title": "Giải vô địch cá nhân trẻ toàn quốc 2015 - tranh giải ASHAWAY",
+   "kind": "national",
+   "start": "2015-07-17",
+   "end": "2015-07-25",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=463"
+  },
+  {
+   "id": 462,
+   "title": "Giải vô địch cá nhân thiếu niên toàn quốc 2015 - tranh giải ASTEC",
+   "kind": "national",
+   "start": "2015-06-27",
+   "end": "2015-07-05",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=462"
+  },
+  {
+   "id": 471,
+   "title": "Giải cầu lông đồng đội toàn quốc 2015 tranh cup Lining",
+   "kind": "national",
+   "start": "2015-05-24",
+   "end": "2015-05-24",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=471"
+  },
+  {
+   "id": 461,
+   "title": "Giải vô địch đồng đội toàn quốc 2015 - tranh Cup PROACE",
+   "kind": "national",
+   "start": "2015-05-17",
+   "end": "2015-05-25",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=461"
+  },
+  {
+   "id": 447,
+   "title": "Giải vô địch Cầu lông châu Á 2015",
+   "kind": "international",
+   "start": "2015-04-21",
+   "end": "2015-04-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=447"
+  },
+  {
+   "id": 443,
+   "title": "Giải Câu lạc bộ các tỉnh, thành, ngành toàn quốc 2015",
+   "kind": "grassroots",
+   "start": "2015-04-12",
+   "end": "2015-04-20",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=443"
+  },
+  {
+   "id": 442,
+   "title": "Giải vô địch đồng đội nam nữ hỗn hợp",
+   "kind": "national",
+   "start": "2015-03-28",
+   "end": "2015-04-05",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=442"
+  },
+  {
+   "id": 445,
+   "title": "Giải Ciputra Hanoi - Yonex Sunrise Vietnam International Challenge 2015",
+   "kind": "international",
+   "start": "2015-03-17",
+   "end": "2015-03-22",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=445"
+  },
+  {
+   "id": 433,
+   "title": "Kế hoạch tổ chức giải thi đấu năm 2015",
+   "kind": "national",
+   "start": "2015-01-01",
+   "end": "2015-12-31",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=433"
+  },
+  {
+   "id": 409,
+   "title": "Giải cây vợt xuất sắc toàn quốc - Cúp Li Ning",
+   "kind": "national",
+   "start": "2014-12-16",
+   "end": "2014-12-21",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=409"
+  },
+  {
+   "id": 424,
+   "title": "Giải đồng đội Axiata Cup 2014 - Indonesia",
+   "kind": "international",
+   "start": "2014-11-27",
+   "end": "2014-12-03",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=424"
+  },
+  {
+   "id": 404,
+   "title": "Đại hội Thể dục thể thao toàn quốc lần thứ VII - 2014",
+   "kind": "national",
+   "start": "2014-11-07",
+   "end": "2014-11-20",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=404"
+  },
+  {
+   "id": 361,
+   "title": "Kawasaki - Biere Larue Vietnam International Series 2014",
+   "kind": "international",
+   "start": "2014-10-01",
+   "end": "2014-10-05",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=361"
+  },
+  {
+   "id": 342,
+   "title": "Giải Yonex Sunrise Việt Nam mở rộng 2014",
+   "kind": "international",
+   "start": "2014-09-01",
+   "end": "2014-09-07",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=342"
+  },
+  {
+   "id": 380,
+   "title": "Giải Cầu lông vô địch thế giới 2014 tại Đan Mạch",
+   "kind": "international",
+   "start": "2014-08-21",
+   "end": "2014-08-21",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=380"
+  },
+  {
+   "id": 350,
+   "title": "Giaỉ vô địch cầu lông các cây vợt thiếu niên, trẻ xuất sắc Toàn Quốc năm 2014-tranh giải Gosen lần thứ II",
+   "kind": "national",
+   "start": "2014-08-08",
+   "end": "2014-08-15",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=350"
+  },
+  {
+   "id": 298,
+   "title": "Từ ngày 19 -27/7/2014 tại NTĐ tỉnh Thừa Thiên Huế sẽ diễn ra giải Giải vô địch Cầu lông Trẻ toàn quốc năm 2014 - Tranh giải ASHAWAY",
+   "kind": "national",
+   "start": "2014-07-19",
+   "end": "2014-07-27",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=298"
+  },
+  {
+   "id": 296,
+   "title": "Từ ngày 12 - 20/6/2014 tại NTĐ Phú Thọ, Tp HCM sẽ diễn ra giải vô địch Cầu lông cá nhân thiếu niên toàn quốc năm 2014 - Tranh giải ASTEC",
+   "kind": "national",
+   "start": "2014-06-12",
+   "end": "2014-06-20",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=296"
+  },
+  {
+   "id": 322,
+   "title": "Giải cầu lông công nhân viên chức lao động Toàn Quốc - Cúp Báo Lao động năm 2014",
+   "kind": "grassroots",
+   "start": "2014-05-20",
+   "end": "2014-06-30",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=322"
+  },
+  {
+   "id": 295,
+   "title": "Từ ngày 10-17/5/2014 tại NTĐ tỉnh Bắc Giang sẽ diễn ra giải vô địch Cầu lông đồng đội nam nữ hỗn hợp toàn quốc năm 2014 - Tranh cúp Thành Công",
+   "kind": "national",
+   "start": "2014-05-10",
+   "end": "2014-05-17",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=295"
+  },
+  {
+   "id": 271,
+   "title": "Giải cầu lông câu lạc bộ các Tỉnh, Thành, Ngành Toàn Quốc năm 2014- Tranh cúp Hải Yến",
+   "kind": "grassroots",
+   "start": "2014-04-18",
+   "end": "2014-04-26",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=271"
+  },
+  {
+   "id": 213,
+   "title": "Dự kiến kế hoạch tổ chức các giải thi đấu năm 2014",
+   "kind": "national",
+   "start": "2014-04-01",
+   "end": "2014-11-30",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=213"
+  },
+  {
+   "id": 285,
+   "title": "Thông báo tham dự giải Ciputra Hanoi - Yonex Sunrise Vietnam International Challenge 2014",
+   "kind": "national",
+   "start": "2014-03-11",
+   "end": "2014-03-11",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=285"
+  },
+  {
+   "id": 211,
+   "title": "Giải các cây vợt xuất sắc Toàn Quốc - Cúp Lining lần thứ II năm 2013",
+   "kind": "national",
+   "start": "2013-11-05",
+   "end": "2013-11-12",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=211"
+  },
+  {
+   "id": 19,
+   "title": "Giải cầu lông Trung cao tuổi Toàn Quốc năm 2013",
+   "kind": "grassroots",
+   "start": "2013-10-07",
+   "end": "2013-10-12",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=19"
+  },
+  {
+   "id": 168,
+   "title": "Giải vô địch cầu lông cá nhân Toàn Quốc 2013- Tranh giải Yonex",
+   "kind": "national",
+   "start": "2013-09-22",
+   "end": "2013-09-29",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=168"
+  },
+  {
+   "id": 143,
+   "title": "Giải cầu lông 8 Tỉnh Tây Bắc Bộ 2013",
+   "kind": "grassroots",
+   "start": "2013-09-05",
+   "end": "2013-09-08",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=143"
+  },
+  {
+   "id": 167,
+   "title": "Giải cầu lông gia đình Toàn Quốc năm 2013",
+   "kind": "grassroots",
+   "start": "2013-08-28",
+   "end": "2013-09-02",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=167"
+  },
+  {
+   "id": 142,
+   "title": "Giải các cây vợt thiếu niên, trẻ xuất sắc Toàn Quốc năm 2013",
+   "kind": "national",
+   "start": "2013-08-04",
+   "end": "2013-08-11",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=142"
+  },
+  {
+   "id": 159,
+   "title": "Giải vô địch cầu lông trẻ Toàn Quốc 2013- tranh giải Ashaway tổ chức tại Thái Bình",
+   "kind": "national",
+   "start": "2013-07-20",
+   "end": "2013-07-27",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=159"
+  },
+  {
+   "id": 139,
+   "title": "Giải vô địch thiếu niên Toàn Quốc năm 2013- Tranh cúp Revilo",
+   "kind": "national",
+   "start": "2013-06-08",
+   "end": "2013-06-15",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=139"
+  },
+  {
+   "id": 160,
+   "title": "Giải Cầu lông đồng đội toàn quốc tranh cúp Proace 2013",
+   "kind": "national",
+   "start": "2013-05-27",
+   "end": "2013-06-02",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=160"
+  },
+  {
+   "id": 132,
+   "title": "Giải cầu lông khu vực Miền Trung và Tây nguyên năm 2013",
+   "kind": "grassroots",
+   "start": "2013-05-24",
+   "end": "2013-05-30",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=132"
+  },
+  {
+   "id": 131,
+   "title": "Giải vô địch cầu lông Đồng đội nam nữ hỗn hợp Toàn Quốc năm 2013-Tranh cúp Thành Công",
+   "kind": "national",
+   "start": "2013-04-23",
+   "end": "2013-04-28",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=131"
+  },
+  {
+   "id": 133,
+   "title": "Giải cầu lông câu lạc bộ các Tỉnh, Thành, Ngành Toàn Quốc năm 2013- Tranh cúp Hải Yến",
+   "kind": "grassroots",
+   "start": "2013-04-02",
+   "end": "2013-04-07",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=133"
+  },
+  {
+   "id": 112,
+   "title": "Giải Vô địch Cầu lông các cây vợt xuất sắc toàn quốc năm 2012",
+   "kind": "national",
+   "start": "2012-11-05",
+   "end": "2012-11-10",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=112"
+  },
+  {
+   "id": 95,
+   "title": "Giải vô địch Các nhân toàn quốc 2012 tranh giải Yonex",
+   "kind": "national",
+   "start": "2012-09-23",
+   "end": "2012-09-30",
+   "page": "http://www.caulongvietnam.vn/SuKienChiTiet.aspx?ContentID=95"
+  }
+ ]
+}

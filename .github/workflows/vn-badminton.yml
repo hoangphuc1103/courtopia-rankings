@@ -1,4 +1,4 @@
-name: Vietnam badminton ranking
+name: Vietnam badminton ranking and calendar
 
 on:
   schedule:
@@ -20,12 +20,14 @@ jobs:
         run: python3 -m unittest discover -s tests
       - name: Fetch the newest ranking
         run: python3 scripts/fetch_vn_badminton.py
+      - name: Fetch the tournament calendar
+        run: python3 scripts/fetch_vn_events.py
       - name: Commit when it changed
         run: |
           if [ -n "$(git status --porcelain data)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data
-            git commit -m "Vietnam badminton ranking $(python3 -c 'import json;print(json.load(open("data/vn/badminton/index.json"))["latest"])')"
+            git commit -m "Vietnam badminton: ranking $(python3 -c 'import json;print(json.load(open("data/vn/badminton/index.json"))["latest"])'), calendar updated"
             git push
           fi

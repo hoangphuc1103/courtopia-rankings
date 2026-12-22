@@ -14,6 +14,10 @@ Each ranking holds `month`, `title`, `source` (the federation's page and PDF, an
 
 If the PDF's layout changes and a line cannot be read, the run fails and nothing is published.
 
+## Vietnam tournament calendar (badminton)
+
+From the same federation's news page ([TinTuc.aspx](http://www.caulongvietnam.vn/TinTuc.aspx)): its international, national elite and grassroots event lists, read into `data/vn/badminton/events.json`. Each event is `{ id, title, kind, start, end, page }`: `kind` is `international`, `national` or `grassroots`, dates are `yyyy-mm-dd`, `page` is the event's page on the federation's site. Only titles, dates and links are kept; the app opens the federation's page for the rest. The file is rewritten only when an event is added or changes.
+
 ## World
 
 Not collected here. The app opens BWF's own ranking pages.
@@ -27,4 +31,5 @@ The rankings belong to the Vietnam Badminton Federation; anything that shows the
 ```bash
 python3 -m unittest discover -s tests
 python3 scripts/fetch_vn_badminton.py   # needs pdftotext (poppler)
+python3 scripts/fetch_vn_events.py
 ```
