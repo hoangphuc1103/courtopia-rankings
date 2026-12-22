@@ -18,6 +18,10 @@ If the PDF's layout changes and a line cannot be read, the run fails and nothing
 
 From the same federation's news page ([TinTuc.aspx](http://www.caulongvietnam.vn/TinTuc.aspx)): its international, national elite and grassroots event lists, read into `data/vn/badminton/events.json`. Each event is `{ id, title, kind, start, end, page }`: `kind` is `international`, `national` or `grassroots`, dates are `yyyy-mm-dd`, `page` is the event's page on the federation's site. Only titles, dates and links are kept; the app opens the federation's page for the rest. The file is rewritten only when an event is added or changes.
 
+## Credit
+
+The federation's site asks that information taken from it be credited "Lấy từ nguồn caulongvietnam.vn". Every file here names its source as `caulongvietnam.vn (Liên đoàn Cầu lông Việt Nam)` with links to the federation's page and the original PDF; show that credit wherever the data is shown.
+
 ## World
 
 Not collected here. The app opens BWF's own ranking pages.

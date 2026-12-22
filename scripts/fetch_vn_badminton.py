@@ -29,7 +29,8 @@ from parse_vbf import parse  # noqa: E402
 BASE = "http://www.caulongvietnam.vn/"
 LIST = BASE + "XepHangVDV.aspx"
 OUT = Path(__file__).resolve().parent.parent / "data" / "vn" / "badminton"
-SOURCE = "Liên đoàn Cầu lông Việt Nam"
+# The federation asks that information taken from its site be credited "Lấy từ nguồn caulongvietnam.vn".
+SOURCE = "caulongvietnam.vn (Liên đoàn Cầu lông Việt Nam)"
 HEADERS = {"User-Agent": "courtopia-rankings/1.0 (+https://courtopia.app)"}
 
 
