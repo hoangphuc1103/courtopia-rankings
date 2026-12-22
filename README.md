@@ -18,6 +18,16 @@ If the PDF's layout changes and a line cannot be read, the run fails and nothing
 
 From the same federation's news page ([TinTuc.aspx](http://www.caulongvietnam.vn/TinTuc.aspx)): its international, national elite and grassroots event lists, read into `data/vn/badminton/events.json`. Each event is `{ id, title, kind, start, end, page }`: `kind` is `international`, `national` or `grassroots`, dates are `yyyy-mm-dd`, `page` is the event's page on the federation's site. Only titles, dates and links are kept; the app opens the federation's page for the rest. The file is rewritten only when an event is added or changes.
 
+## History
+
+Every month file is set against the month kept before it: the document names that month as `previous`, and each row carries `prev`, the rank and points the same player (or pair, in any order) had then, or `null` when they were not in that table. Players are matched by name with accents folded; two rows with the same name are told apart by unit. Older tables are read with:
+
+```
+python3 scripts/backfill_vn_badminton.py 2026-08=<pdf url> ...
+```
+
+The month is the one the federation's list names the table by. Kept so far: August 2024, June, September and October 2025, May, July, August and October 2026. Three months were published only as Excel files (July and December 2024, April 2025) and are not read yet.
+
 ## Credit
 
 The federation's site asks that information taken from it be credited "Lấy từ nguồn caulongvietnam.vn". Every file here names its source as `caulongvietnam.vn (Liên đoàn Cầu lông Việt Nam)` with links to the federation's page and the original PDF; show that credit wherever the data is shown.

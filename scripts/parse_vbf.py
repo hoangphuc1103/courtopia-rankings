@@ -23,7 +23,12 @@ EVENTS = {
 
 HEADING = re.compile(r"BẢNG XẾP HẠNG\s+(.+?)\s*:\s*THÁNG\s*(\d{1,2})\s*/\s*(\d{4})")
 # number, name, two or more spaces, unit, points, rank
-ROW = re.compile(r"^\s*(\d+)\s+(.+?)\s{2,}(\S.*?)\s+(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)\s+(\d+)\s*$")
+POINTS = r"(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)"
+ROW = re.compile(r"^\s*(\d+)\s+(.+?)\s{2,}(\S.*?)\s+" + POINTS + r"\s+(\d+)\s*$")
+# The same row when the name runs into its unit with no wide gap between them: the unit is split off later.
+ROW_JOINED = re.compile(r"^\s*(\d+)\s+()(\S.*?)\s+" + POINTS + r"\s+(\d+)\s*$")
+# A pair's names, "A - B", sometimes typed "A- B" or "A -B".
+PAIR = re.compile(r"\s*-\s+|\s+-\s*")
 
 
 def _nfc(s: str) -> str:
@@ -38,7 +43,7 @@ def parse(text: str) -> dict:
     """Events (ms, ws, md, wd, xd) with their rows, and the month "yyyy-mm"."""
     events: dict[str, list[dict]] = {}
     unread: list[str] = []
-    month = None
+    months: list[str] = []
     current = None
     for raw in _nfc(text).splitlines():
         line = raw.replace("\f", "").rstrip()
@@ -51,14 +56,12 @@ def parse(text: str) -> dict:
             if current is None:
                 raise ValueError(f"unknown event: {name}")
             events.setdefault(current, [])
-            found = f"{heading.group(3)}-{int(heading.group(2)):02d}"
-            if month and month != found:
-                raise ValueError(f"two months in one PDF: {month}, {found}")
-            month = found
+            # Each page names the month; one heading can carry a typo (September 2025's men's doubles reads 06/2025), so the month most pages name wins.
+            months.append(f"{heading.group(3)}-{int(heading.group(2)):02d}")
             continue
         if re.match(r"^\s*S?TT\s", line):
             continue
-        row = ROW.match(line)
+        row = ROW.match(line) or ROW_JOINED.match(line)
         if not row or current is None:
             unread.append(line.strip())
             continue
@@ -68,8 +71,9 @@ def parse(text: str) -> dict:
             # A long name runs into its unit with one space between (pdftotext's layout): the unit is split off below, from the units other rows name.
             name, unit = unit, None
         events[current].append({"no": int(row.group(1)), "rank": int(row.group(5)), "name": name, "unit": unit, "points": points_of(row.group(4))})
-    if month is None:
+    if not months:
         raise ValueError("no ranking heading found")
+    month = max(set(months), key=lambda m: (months.count(m), m))
     units = sorted({r["unit"] for rows in events.values() for r in rows if r["unit"]}, key=len, reverse=True)
     for key, rows in events.items():
         for r in rows:
@@ -79,7 +83,7 @@ def parse(text: str) -> dict:
                     raise ValueError(f"{key} {r['no']}: name and unit run together: {r['name']}")
                 r["name"], r["unit"] = r["name"][: -len(unit)].strip(), unit
             name = r.pop("name")
-            r["players"] = [p.strip() for p in re.split(r"\s+-\s+", name)] if key in ("md", "wd", "xd") else [name]
+            r["players"] = [p.strip() for p in PAIR.split(name)] if key in ("md", "wd", "xd") else [name]
     for key, rows in events.items():
         numbers = [r["no"] for r in rows]
         if numbers != list(range(1, len(rows) + 1)):

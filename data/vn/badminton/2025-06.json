@@ -1,0 +1,3575 @@
+{
+ "v": 1,
+ "country": "VN",
+ "sport": "badminton",
+ "month": "2025-06",
+ "title": "Bảng xếp hạng đến tháng 6 năm 2025",
+ "source": {
+  "name": "caulongvietnam.vn (Liên đoàn Cầu lông Việt Nam)",
+  "page": "http://www.caulongvietnam.vn/XepHangVDV.aspx",
+  "pdf": "http://www.caulongvietnam.vn/Files/2025-07-10_18-04-35_BANG%20XEP%20HANG%20T6.2025_sau%20gi%E1%BA%A3i%20V%C4%90%20tr%E1%BA%BB.pdf",
+  "sha256": "3c5098e1762f17fcea1ab2f58d4a274bc6d350e3a177e74a002e4c0ba4063e07"
+ },
+ "fetchedAt": "2026-12-22T08:40:36+00:00",
+ "events": {
+  "ms": [
+   {
+    "no": 1,
+    "rank": 1,
+    "unit": "Quân Đội",
+    "points": 3482.31,
+    "players": [
+     "Lê Đức Phát"
+    ],
+    "prev": {
+     "rank": 8,
+     "points": 1650.0
+    }
+   },
+   {
+    "no": 2,
+    "rank": 2,
+    "unit": "TP HCM",
+    "points": 2920.57,
+    "players": [
+     "Nguyễn Hải Đăng"
+    ],
+    "prev": {
+     "rank": 3,
+     "points": 2426.56
+    }
+   },
+   {
+    "no": 3,
+    "rank": 3,
+    "unit": "TP HCM",
+    "points": 2816.94,
+    "players": [
+     "Nguyễn Tiến Minh"
+    ],
+    "prev": {
+     "rank": 1,
+     "points": 2881.23
+    }
+   },
+   {
+    "no": 4,
+    "rank": 4,
+    "unit": "Bắc Giang",
+    "points": 2112.22,
+    "players": [
+     "Trần Quốc Khánh"
+    ],
+    "prev": {
+     "rank": 5,
+     "points": 2150.0
+    }
+   },
+   {
+    "no": 5,
+    "rank": 5,
+    "unit": "TP HCM",
+    "points": 1900.0,
+    "players": [
+     "Nguyễn Thiên Lộc"
+    ],
+    "prev": {
+     "rank": 4,
+     "points": 2210.25
+    }
+   },
+   {
+    "no": 6,
+    "rank": 6,
+    "unit": "Đồng Nai",
+    "points": 1730.95,
+    "players": [
+     "Trần Lê Mạnh An"
+    ],
+    "prev": {
+     "rank": 7,
+     "points": 1722.4
+    }
+   },
+   {
+    "no": 7,
+    "rank": 7,
+    "unit": "TP HCM",
+    "points": 1700.0,
+    "players": [
+     "Trần Hoàng Kha"
+    ],
+    "prev": {
+     "rank": 6,
+     "points": 2030.0
+    }
+   },
+   {
+    "no": 8,
+    "rank": 8,
+    "unit": "Hà Nội",
+    "points": 1550.0,
+    "players": [
+     "Nguyễn Tiến Tuấn"
+    ],
+    "prev": {
+     "rank": 2,
+     "points": 2827.15
+    }
+   },
+   {
+    "no": 9,
+    "rank": 9,
+    "unit": "Hải Phòng",
+    "points": 1292.25,
+    "players": [
+     "Lê Minh Sơn"
+    ],
+    "prev": {
+     "rank": 12,
+     "points": 870.69
+    }
+   },
+   {
+    "no": 10,
+    "rank": 10,
+    "unit": "Đồng Nai",
+    "points": 787.67,
+    "players": [
+     "Nguyễn Đình Đạt"
+    ],
+    "prev": {
+     "rank": 18,
+     "points": 615.0
+    }
+   },
+   {
+    "no": 11,
+    "rank": 11,
+    "unit": "TT Huế",
+    "points": 720.0,
+    "players": [
+     "Trần Nguyễn Nhật Vũ"
+    ],
+    "prev": {
+     "rank": 11,
+     "points": 878.0
+    }
+   },
+   {
+    "no": 12,
+    "rank": 12,
+    "unit": "TP HCM",
+    "points": 672.08,
+    "players": [
+     "Phan Phúc Thịnh"
+    ],
+    "prev": {
+     "rank": 14,
+     "points": 710.76
+    }
+   },
+   {
+    "no": 13,
+    "rank": 13,
+    "unit": "Lâm Đồng",
+    "points": 670.55,
+    "players": [
+     "Đồng Quang Huy"
+    ],
+    "prev": {
+     "rank": 17,
+     "points": 636.12
+    }
+   },
+   {
+    "no": 14,
+    "rank": 14,
+    "unit": "Tiền Giang",
+    "points": 648.0,
+    "players": [
+     "Phạm Phú Khang (B)"
+    ],
+    "prev": {
+     "rank": 23,
+     "points": 370.0
+    }
+   },
+   {
+    "no": 15,
+    "rank": 15,
+    "unit": "Quân Đội",
+    "points": 600.0,
+    "players": [
+     "Lê Thiên Hùng"
+    ],
+    "prev": {
+     "rank": 13,
+     "points": 747.5
+    }
+   },
+   {
+    "no": 16,
+    "rank": 15,
+    "unit": "Hà Nội",
+    "points": 600.0,
+    "players": [
+     "Vũ Trung Kiệt"
+    ],
+    "prev": {
+     "rank": 15,
+     "points": 697.2
+    }
+   },
+   {
+    "no": 17,
+    "rank": 15,
+    "unit": "TP HCM",
+    "points": 600.0,
+    "players": [
+     "Bùi Thành Đạt"
+    ],
+    "prev": {
+     "rank": 10,
+     "points": 1200.0
+    }
+   },
+   {
+    "no": 18,
+    "rank": 18,
+    "unit": "Lâm Đồng",
+    "points": 581.87,
+    "players": [
+     "Nguyễn Tất Duy Lợi"
+    ],
+    "prev": {
+     "rank": 19,
+     "points": 499.46
+    }
+   },
+   {
+    "no": 19,
+    "rank": 19,
+    "unit": "Hà Nội",
+    "points": 543.9,
+    "players": [
+     "Hoàng Tiến Đạt"
+    ],
+    "prev": {
+     "rank": 20,
+     "points": 490.0
+    }
+   },
+   {
+    "no": 20,
+    "rank": 20,
+    "unit": "Tuyên Quang",
+    "points": 490.0,
+    "players": [
+     "Trịnh Anh Hiếu"
+    ],
+    "prev": {
+     "rank": 20,
+     "points": 490.0
+    }
+   },
+   {
+    "no": 21,
+    "rank": 20,
+    "unit": "Tuyên Quang",
+    "points": 490.0,
+    "players": [
+     "Trịnh Minh Hà"
+    ],
+    "prev": {
+     "rank": 23,
+     "points": 370.0
+    }
+   },
+   {
+    "no": 22,
+    "rank": 22,
+    "unit": "Quân Đội",
+    "points": 416.55,
+    "players": [
+     "Nguyễn Hữu Thịnh"
+    ],
+    "prev": {
+     "rank": 22,
+     "points": 397.8
+    }
+   },
+   {
+    "no": 23,
+    "rank": 23,
+    "unit": "Hà Nội",
+    "points": 410.25,
+    "players": [
+     "Nguyễn Văn Mai"
+    ],
+    "prev": {
+     "rank": 16,
+     "points": 668.54
+    }
+   },
+   {
+    "no": 24,
+    "rank": 24,
+    "unit": "Quân Đội",
+    "points": 370.0,
+    "players": [
+     "Thái Anh Khoa"
+    ],
+    "prev": {
+     "rank": 25,
+     "points": 327.5
+    }
+   },
+   {
+    "no": 25,
+    "rank": 24,
+    "unit": "Quảng Ngãi",
+    "points": 370.0,
+    "players": [
+     "Hồ Thanh Đại"
+    ],
+    "prev": {
+     "rank": 31,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 26,
+    "rank": 26,
+    "unit": "Điện Biên",
+    "points": 364.7,
+    "players": [
+     "Lò Triệu Huy"
+    ],
+    "prev": null
+   },
+   {
+    "no": 27,
+    "rank": 27,
+    "unit": "Bắc Giang",
+    "points": 305.34,
+    "players": [
+     "Nguyễn Đức Hiệp"
+    ],
+    "prev": {
+     "rank": 28,
+     "points": 267.7
+    }
+   },
+   {
+    "no": 28,
+    "rank": 28,
+    "unit": "Hà Nội",
+    "points": 281.71,
+    "players": [
+     "Nguyễn Minh Hiếu 2005"
+    ],
+    "prev": {
+     "rank": 26,
+     "points": 316.79
+    }
+   },
+   {
+    "no": 29,
+    "rank": 29,
+    "unit": "Đồng Nai",
+    "points": 280.5,
+    "players": [
+     "Trương Lê Khánh Nguyên"
+    ],
+    "prev": {
+     "rank": 27,
+     "points": 305.0
+    }
+   },
+   {
+    "no": 30,
+    "rank": 30,
+    "unit": "Hải Phòng",
+    "points": 276.1,
+    "players": [
+     "Vũ Minh Phúc"
+    ],
+    "prev": {
+     "rank": 29,
+     "points": 260.98
+    }
+   },
+   {
+    "no": 31,
+    "rank": 31,
+    "unit": "Quân Đội",
+    "points": 275.03,
+    "players": [
+     "Nguyễn Quốc Huy"
+    ],
+    "prev": {
+     "rank": 30,
+     "points": 250.32
+    }
+   },
+   {
+    "no": 32,
+    "rank": 32,
+    "unit": "Tiền Giang",
+    "points": 250.0,
+    "players": [
+     "Dương Công Nguyên"
+    ],
+    "prev": {
+     "rank": 31,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 33,
+    "rank": 32,
+    "unit": "Đồng Tháp",
+    "points": 250.0,
+    "players": [
+     "Nguyễn Nhật Tân"
+    ],
+    "prev": {
+     "rank": 31,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 34,
+    "rank": 32,
+    "unit": "Tuyên Quang",
+    "points": 250.0,
+    "players": [
+     "Nguyễn Hữu Hiệp"
+    ],
+    "prev": {
+     "rank": 31,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 35,
+    "rank": 35,
+    "unit": "Hải Phòng",
+    "points": 240.0,
+    "players": [
+     "Nguyễn Ngọc Hiếu Bằng"
+    ],
+    "prev": null
+   },
+   {
+    "no": 36,
+    "rank": 36,
+    "unit": "Đồng Nai",
+    "points": 131.5,
+    "players": [
+     "Trần Nguyễn Minh Nhật"
+    ],
+    "prev": null
+   },
+   {
+    "no": 37,
+    "rank": 37,
+    "unit": "Ninh Thuận",
+    "points": 120.0,
+    "players": [
+     "Phạm Phú Khang (A)"
+    ],
+    "prev": {
+     "rank": 35,
+     "points": 240.0
+    }
+   },
+   {
+    "no": 38,
+    "rank": 37,
+    "unit": "TP HCM",
+    "points": 120.0,
+    "players": [
+     "Ngô Nhật Khánh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 39,
+    "rank": 39,
+    "unit": "Hà Nội",
+    "points": 50.0,
+    "players": [
+     "Phạm Bá Tùng"
+    ],
+    "prev": {
+     "rank": 36,
+     "points": 120.0
+    }
+   },
+   {
+    "no": 40,
+    "rank": 39,
+    "unit": "TP HCM",
+    "points": 50.0,
+    "players": [
+     "Phan Tiến Duy"
+    ],
+    "prev": {
+     "rank": 36,
+     "points": 120.0
+    }
+   },
+   {
+    "no": 41,
+    "rank": 39,
+    "unit": "Đồng Nai",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Hữu Nam"
+    ],
+    "prev": {
+     "rank": 40,
+     "points": 50.0
+    }
+   },
+   {
+    "no": 42,
+    "rank": 39,
+    "unit": "Hà Nội",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Quốc Bảo"
+    ],
+    "prev": {
+     "rank": 40,
+     "points": 50.0
+    }
+   },
+   {
+    "no": 43,
+    "rank": 39,
+    "unit": "Hà Nội",
+    "points": 50.0,
+    "players": [
+     "Phan Duy Hưng"
+    ],
+    "prev": {
+     "rank": 40,
+     "points": 50.0
+    }
+   },
+   {
+    "no": 44,
+    "rank": 39,
+    "unit": "Thái Bình",
+    "points": 50.0,
+    "players": [
+     "Đinh Văn Gia Bảo"
+    ],
+    "prev": {
+     "rank": 57,
+     "points": 15.0
+    }
+   },
+   {
+    "no": 45,
+    "rank": 39,
+    "unit": "TP HCM",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Lê Thanh Thuận"
+    ],
+    "prev": {
+     "rank": 57,
+     "points": 15.0
+    }
+   },
+   {
+    "no": 46,
+    "rank": 39,
+    "unit": "Quân Đội",
+    "points": 50.0,
+    "players": [
+     "Đoàn Hải Vương Đạo"
+    ],
+    "prev": null
+   },
+   {
+    "no": 47,
+    "rank": 39,
+    "unit": "Hà Nội",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Đức Vượng"
+    ],
+    "prev": null
+   },
+   {
+    "no": 48,
+    "rank": 39,
+    "unit": "TP HCM",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Tấn Nghĩa"
+    ],
+    "prev": null
+   },
+   {
+    "no": 49,
+    "rank": 39,
+    "unit": "Hải Phòng",
+    "points": 50.0,
+    "players": [
+     "Phạm Đức Thái Dương"
+    ],
+    "prev": null
+   },
+   {
+    "no": 50,
+    "rank": 39,
+    "unit": "Quân Đội",
+    "points": 50.0,
+    "players": [
+     "Huỳnh Gia Phước"
+    ],
+    "prev": null
+   },
+   {
+    "no": 51,
+    "rank": 39,
+    "unit": "Hà Nội",
+    "points": 50.0,
+    "players": [
+     "Bùi Nguyễn Hùng Việt"
+    ],
+    "prev": null
+   },
+   {
+    "no": 52,
+    "rank": 39,
+    "unit": "Thanh Hóa",
+    "points": 50.0,
+    "players": [
+     "Bùi Nam Dương"
+    ],
+    "prev": null
+   },
+   {
+    "no": 53,
+    "rank": 39,
+    "unit": "Hà Nội",
+    "points": 50.0,
+    "players": [
+     "Hoàng Trọng Đức"
+    ],
+    "prev": null
+   },
+   {
+    "no": 54,
+    "rank": 39,
+    "unit": "TP HCM",
+    "points": 50.0,
+    "players": [
+     "Phạm Ngọc Minh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 55,
+    "rank": 55,
+    "unit": "Tây Ninh",
+    "points": 30.0,
+    "players": [
+     "Nguyễn Quốc Nguyên"
+    ],
+    "prev": {
+     "rank": 55,
+     "points": 30.0
+    }
+   },
+   {
+    "no": 56,
+    "rank": 56,
+    "unit": "Ninh Thuận",
+    "points": 15.0,
+    "players": [
+     "Trần Quang Minh"
+    ],
+    "prev": {
+     "rank": 57,
+     "points": 15.0
+    }
+   },
+   {
+    "no": 57,
+    "rank": 56,
+    "unit": "Hưng Yên",
+    "points": 15.0,
+    "players": [
+     "Nguyễn Hải Ân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 58,
+    "rank": 56,
+    "unit": "Quân Đội",
+    "points": 15.0,
+    "players": [
+     "Nguyễn Xuân Nhân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 59,
+    "rank": 56,
+    "unit": "Hải Dương",
+    "points": 15.0,
+    "players": [
+     "Hoàng Nam Phong"
+    ],
+    "prev": null
+   },
+   {
+    "no": 60,
+    "rank": 56,
+    "unit": "Quảng Nam",
+    "points": 15.0,
+    "players": [
+     "Phạm Tấn Tiến"
+    ],
+    "prev": null
+   },
+   {
+    "no": 61,
+    "rank": 61,
+    "unit": "Bắc Ninh",
+    "points": 9.15,
+    "players": [
+     "Nguyễn Tuấn Anh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 62,
+    "rank": 62,
+    "unit": "Hải Phòng",
+    "points": 7.96,
+    "players": [
+     "Bùi Anh Khoa"
+    ],
+    "prev": {
+     "rank": 39,
+     "points": 74.75
+    }
+   },
+   {
+    "no": 63,
+    "rank": 63,
+    "unit": "Bắc Giang",
+    "points": 4.88,
+    "players": [
+     "Nguyễn Hoàng Thái Sơn"
+    ],
+    "prev": {
+     "rank": 54,
+     "points": 48.78
+    }
+   },
+   {
+    "no": 64,
+    "rank": 64,
+    "unit": "Bắc Ninh",
+    "points": 3.15,
+    "players": [
+     "Nghiêm Đình Đường"
+    ],
+    "prev": {
+     "rank": 57,
+     "points": 15.0
+    }
+   },
+   {
+    "no": 65,
+    "rank": 65,
+    "unit": "Bắc Ninh",
+    "points": 2.2,
+    "players": [
+     "Nguyễn Hoài Nam"
+    ],
+    "prev": null
+   },
+   {
+    "no": 66,
+    "rank": 66,
+    "unit": "Đà Nẵng",
+    "points": 2.0,
+    "players": [
+     "Đào Vĩnh Hưng"
+    ],
+    "prev": null
+   },
+   {
+    "no": 67,
+    "rank": 66,
+    "unit": "Điện Biên",
+    "points": 2.0,
+    "players": [
+     "Phạm Văn Thịnh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 68,
+    "rank": 66,
+    "unit": "Hà Nội",
+    "points": 2.0,
+    "players": [
+     "Nguyễn Danh Tiến"
+    ],
+    "prev": null
+   },
+   {
+    "no": 69,
+    "rank": 69,
+    "unit": "Quân Đội",
+    "points": 1.55,
+    "players": [
+     "Trần Trung Tín"
+    ],
+    "prev": null
+   },
+   {
+    "no": 70,
+    "rank": 70,
+    "unit": "Hải Phòng",
+    "points": 1.38,
+    "players": [
+     "Nguyễn Thế Lâm Sơn"
+    ],
+    "prev": {
+     "rank": 66,
+     "points": 3.81
+    }
+   },
+   {
+    "no": 71,
+    "rank": 71,
+    "unit": "Lâm Đồng",
+    "points": 0.78,
+    "players": [
+     "Trần Đình Mạnh"
+    ],
+    "prev": {
+     "rank": 68,
+     "points": 2.9
+    }
+   }
+  ],
+  "ws": [
+   {
+    "no": 1,
+    "rank": 1,
+    "unit": "Bắc Giang",
+    "points": 3530.63,
+    "players": [
+     "Trần Thị Phương Thúy"
+    ],
+    "prev": {
+     "rank": 2,
+     "points": 3194.02
+    }
+   },
+   {
+    "no": 2,
+    "rank": 2,
+    "unit": "TP HCM",
+    "points": 2793.92,
+    "players": [
+     "Vũ Thị Trang"
+    ],
+    "prev": {
+     "rank": 4,
+     "points": 2298.22
+    }
+   },
+   {
+    "no": 3,
+    "rank": 3,
+    "unit": "Đồng Nai",
+    "points": 2589.02,
+    "players": [
+     "Nguyễn Thùy Linh"
+    ],
+    "prev": {
+     "rank": 1,
+     "points": 3923.41
+    }
+   },
+   {
+    "no": 4,
+    "rank": 4,
+    "unit": "TP HCM",
+    "points": 2200.0,
+    "players": [
+     "Vũ Thị Anh Thư"
+    ],
+    "prev": {
+     "rank": 3,
+     "points": 2466.73
+    }
+   },
+   {
+    "no": 5,
+    "rank": 5,
+    "unit": "TP HCM",
+    "points": 1910.7,
+    "players": [
+     "Lê Ngọc Vân"
+    ],
+    "prev": {
+     "rank": 6,
+     "points": 1766.0
+    }
+   },
+   {
+    "no": 6,
+    "rank": 6,
+    "unit": "Đồng Nai",
+    "points": 1790.0,
+    "players": [
+     "Nguyễn Thị Thu Huyền"
+    ],
+    "prev": {
+     "rank": 8,
+     "points": 1332.5
+    }
+   },
+   {
+    "no": 7,
+    "rank": 7,
+    "unit": "TP HCM",
+    "points": 1525.0,
+    "players": [
+     "Hồ Ngọc Trúc Ngân"
+    ],
+    "prev": {
+     "rank": 11,
+     "points": 950.0
+    }
+   },
+   {
+    "no": 8,
+    "rank": 8,
+    "unit": "Thái Bình",
+    "points": 1440.0,
+    "players": [
+     "Phạm Thị Trúc An"
+    ],
+    "prev": {
+     "rank": 9,
+     "points": 1080.0
+    }
+   },
+   {
+    "no": 9,
+    "rank": 9,
+    "unit": "Thái Bình",
+    "points": 1389.5,
+    "players": [
+     "Trần Thị Ánh"
+    ],
+    "prev": {
+     "rank": 5,
+     "points": 1800.0
+    }
+   },
+   {
+    "no": 10,
+    "rank": 10,
+    "unit": "Thái Bình",
+    "points": 1357.0,
+    "players": [
+     "Trần Khánh Huyền"
+    ],
+    "prev": {
+     "rank": 10,
+     "points": 960.0
+    }
+   },
+   {
+    "no": 11,
+    "rank": 11,
+    "unit": "Tiền Giang",
+    "points": 1046.0,
+    "players": [
+     "Trương Gia Hân"
+    ],
+    "prev": {
+     "rank": 11,
+     "points": 950.0
+    }
+   },
+   {
+    "no": 12,
+    "rank": 12,
+    "unit": "Đồng Nai",
+    "points": 925.0,
+    "players": [
+     "Ngô Ngọc Minh Châu"
+    ],
+    "prev": {
+     "rank": 14,
+     "points": 840.0
+    }
+   },
+   {
+    "no": 13,
+    "rank": 13,
+    "unit": "Bắc Giang",
+    "points": 780.2,
+    "players": [
+     "Phạm Thanh Hằng"
+    ],
+    "prev": {
+     "rank": 17,
+     "points": 602.0
+    }
+   },
+   {
+    "no": 14,
+    "rank": 14,
+    "unit": "Đà Nẵng",
+    "points": 743.7,
+    "players": [
+     "Đinh Thị Khánh Thư"
+    ],
+    "prev": {
+     "rank": 13,
+     "points": 842.0
+    }
+   },
+   {
+    "no": 15,
+    "rank": 15,
+    "unit": "Hà Nội",
+    "points": 687.27,
+    "players": [
+     "Bùi Bích Phương"
+    ],
+    "prev": {
+     "rank": 19,
+     "points": 328.07
+    }
+   },
+   {
+    "no": 16,
+    "rank": 16,
+    "unit": "Hải Phòng",
+    "points": 662.87,
+    "players": [
+     "Mai Thị Thanh Ngân"
+    ],
+    "prev": {
+     "rank": 16,
+     "points": 628.7
+    }
+   },
+   {
+    "no": 17,
+    "rank": 17,
+    "unit": "Đồng Nai",
+    "points": 600.0,
+    "players": [
+     "Nguyễn Thị Cẩm Tú"
+    ],
+    "prev": {
+     "rank": 7,
+     "points": 1391.0
+    }
+   },
+   {
+    "no": 18,
+    "rank": 18,
+    "unit": "TP HCM",
+    "points": 372.0,
+    "players": [
+     "Lê Nguyễn Ngọc Nga"
+    ],
+    "prev": {
+     "rank": 23,
+     "points": 120.0
+    }
+   },
+   {
+    "no": 19,
+    "rank": 19,
+    "unit": "Lâm Đồng",
+    "points": 360.0,
+    "players": [
+     "Lê Hồng Bảo Ngọc"
+    ],
+    "prev": null
+   },
+   {
+    "no": 20,
+    "rank": 20,
+    "unit": "Bắc Giang",
+    "points": 299.0,
+    "players": [
+     "Lý Ngọc Chi"
+    ],
+    "prev": {
+     "rank": 18,
+     "points": 490.0
+    }
+   },
+   {
+    "no": 21,
+    "rank": 21,
+    "unit": "Đồng Nai",
+    "points": 276.0,
+    "players": [
+     "Lê Thị Linh"
+    ],
+    "prev": {
+     "rank": 20,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 22,
+    "rank": 22,
+    "unit": "Hà Nội",
+    "points": 240.0,
+    "players": [
+     "Nguyễn Thị Hải Yến"
+    ],
+    "prev": {
+     "rank": 23,
+     "points": 120.0
+    }
+   },
+   {
+    "no": 23,
+    "rank": 23,
+    "unit": "Đồng Tháp",
+    "points": 120.0,
+    "players": [
+     "Trần Quỳnh Ngọc"
+    ],
+    "prev": {
+     "rank": 37,
+     "points": 5.0
+    }
+   },
+   {
+    "no": 24,
+    "rank": 23,
+    "unit": "Tiền Giang",
+    "points": 120.0,
+    "players": [
+     "Nguyễn Thanh Nhã"
+    ],
+    "prev": null
+   },
+   {
+    "no": 25,
+    "rank": 23,
+    "unit": "Quân Đội",
+    "points": 120.0,
+    "players": [
+     "Ngô Hoàng Uyên Phương"
+    ],
+    "prev": null
+   },
+   {
+    "no": 26,
+    "rank": 23,
+    "unit": "Quảng Ngãi",
+    "points": 120.0,
+    "players": [
+     "Phạm Hoàng Bảo Ngọc"
+    ],
+    "prev": null
+   },
+   {
+    "no": 27,
+    "rank": 23,
+    "unit": "Hải Dương",
+    "points": 120.0,
+    "players": [
+     "Đinh Gia Linh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 28,
+    "rank": 23,
+    "unit": "TT Huế",
+    "points": 120.0,
+    "players": [
+     "Nguyễn Võ Thái Anh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 29,
+    "rank": 29,
+    "unit": "TP HCM",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Thị Tuyết Nhi"
+    ],
+    "prev": null
+   },
+   {
+    "no": 30,
+    "rank": 29,
+    "unit": "Hưng Yên",
+    "points": 50.0,
+    "players": [
+     "Trần Lưu Kiều Anh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 31,
+    "rank": 29,
+    "unit": "Thái Bình",
+    "points": 50.0,
+    "players": [
+     "Trần Phương Thảo"
+    ],
+    "prev": null
+   },
+   {
+    "no": 32,
+    "rank": 29,
+    "unit": "Hà Nội",
+    "points": 50.0,
+    "players": [
+     "Ngô Phương Linh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 33,
+    "rank": 33,
+    "unit": "Hà Nội",
+    "points": 23.38,
+    "players": [
+     "Lê Thu Huyền"
+    ],
+    "prev": null
+   },
+   {
+    "no": 34,
+    "rank": 34,
+    "unit": "Thái Bình",
+    "points": 19.5,
+    "players": [
+     "Phạm Thị Diệu Ly"
+    ],
+    "prev": {
+     "rank": 15,
+     "points": 745.97
+    }
+   },
+   {
+    "no": 35,
+    "rank": 35,
+    "unit": "Lâm Đồng",
+    "points": 15.62,
+    "players": [
+     "Nguyễn Vũ Ngọc Trân"
+    ],
+    "prev": {
+     "rank": 31,
+     "points": 72.0
+    }
+   },
+   {
+    "no": 36,
+    "rank": 36,
+    "unit": "TP HCM",
+    "points": 10.5,
+    "players": [
+     "Nguyễn Thị Ngọc Thúy"
+    ],
+    "prev": null
+   },
+   {
+    "no": 37,
+    "rank": 37,
+    "unit": "Điện Biên",
+    "points": 9.42,
+    "players": [
+     "Nguyễn Thuỳ Dương"
+    ],
+    "prev": null
+   },
+   {
+    "no": 38,
+    "rank": 38,
+    "unit": "Hà Nội",
+    "points": 8.75,
+    "players": [
+     "Vũ Thị Chinh"
+    ],
+    "prev": {
+     "rank": 33,
+     "points": 27.29
+    }
+   },
+   {
+    "no": 39,
+    "rank": 39,
+    "unit": "Lâm Đồng",
+    "points": 2.0,
+    "players": [
+     "Lương Nguyễn Khánh Ngọc"
+    ],
+    "prev": null
+   },
+   {
+    "no": 40,
+    "rank": 40,
+    "unit": "Bắc Giang",
+    "points": 1.97,
+    "players": [
+     "Nguyễn Thị Ngọc Lan"
+    ],
+    "prev": {
+     "rank": 36,
+     "points": 7.7
+    }
+   }
+  ],
+  "md": [
+   {
+    "no": 1,
+    "rank": 1,
+    "unit": "Hà Nội",
+    "points": 3181.36,
+    "players": [
+     "Lương Tuấn Huy",
+     "Nguyễn Xuân Mạnh"
+    ],
+    "prev": {
+     "rank": 4,
+     "points": 2475.99
+    }
+   },
+   {
+    "no": 2,
+    "rank": 2,
+    "unit": "Hà Nội",
+    "points": 2800.0,
+    "players": [
+     "Lê Văn Tú",
+     "Nguyễn Chí Đức"
+    ],
+    "prev": {
+     "rank": 2,
+     "points": 2757.98
+    }
+   },
+   {
+    "no": 3,
+    "rank": 3,
+    "unit": "Lâm Đồng",
+    "points": 2420.0,
+    "players": [
+     "Trần Đình Mạnh",
+     "Nguyễn Đình Hoàng"
+    ],
+    "prev": {
+     "rank": 1,
+     "points": 3152.48
+    }
+   },
+   {
+    "no": 4,
+    "rank": 4,
+    "unit": "Hà Nội",
+    "points": 2201.0,
+    "players": [
+     "Phạm Hồng Nam",
+     "Đỗ Tuấn Đức"
+    ],
+    "prev": {
+     "rank": 3,
+     "points": 2600.0
+    }
+   },
+   {
+    "no": 5,
+    "rank": 5,
+    "unit": "Bắc Ninh",
+    "points": 1706.0,
+    "players": [
+     "Ngô Đức Trường",
+     "Nguyễn Hoài Nam"
+    ],
+    "prev": {
+     "rank": 9,
+     "points": 950.0
+    }
+   },
+   {
+    "no": 6,
+    "rank": 6,
+    "unit": "TP HCM",
+    "points": 1550.0,
+    "players": [
+     "Trần Nguyễn Chí Tùng",
+     "Đặng Khắc Đăng Khánh"
+    ],
+    "prev": {
+     "rank": 9,
+     "points": 950.0
+    }
+   },
+   {
+    "no": 7,
+    "rank": 7,
+    "unit": "Lâm Đồng",
+    "points": 1200.0,
+    "players": [
+     "Nguyễn Ảnh Gia Huy",
+     "Nguyễn Xuân Hưng"
+    ],
+    "prev": {
+     "rank": 6,
+     "points": 1355.0
+    }
+   },
+   {
+    "no": 8,
+    "rank": 8,
+    "unit": "Lâm Đồng",
+    "points": 1172.64,
+    "players": [
+     "Hoàng Anh Minh",
+     "Lê Đức Cường"
+    ],
+    "prev": {
+     "rank": 12,
+     "points": 854.2
+    }
+   },
+   {
+    "no": 9,
+    "rank": 9,
+    "unit": "Bắc Giang",
+    "points": 1150.82,
+    "players": [
+     "Phạm Văn Hải",
+     "Nguyễn Hoàng Thái Sơn"
+    ],
+    "prev": {
+     "rank": 8,
+     "points": 952.0
+    }
+   },
+   {
+    "no": 10,
+    "rank": 10,
+    "unit": "Đà Nẵng",
+    "points": 1059.64,
+    "players": [
+     "Nguyễn Phi Hùng",
+     "Đào Vĩnh Hưng"
+    ],
+    "prev": {
+     "rank": 5,
+     "points": 1611.0
+    }
+   },
+   {
+    "no": 11,
+    "rank": 11,
+    "unit": "Quân Đội",
+    "points": 832.27,
+    "players": [
+     "Nguyễn Quốc Huy",
+     "Vũ Đức Lâm"
+    ],
+    "prev": {
+     "rank": 37,
+     "points": 62.72
+    }
+   },
+   {
+    "no": 12,
+    "rank": 12,
+    "unit": "Bắc Ninh",
+    "points": 660.0,
+    "players": [
+     "Nghiêm Việt Trung",
+     "Nghiêm Đình Đường"
+    ],
+    "prev": {
+     "rank": 13,
+     "points": 600.0
+    }
+   },
+   {
+    "no": 13,
+    "rank": 13,
+    "unit": "Quân Đội",
+    "points": 600.0,
+    "players": [
+     "Trần Trung Tín",
+     "Vũ Đức Lâm"
+    ],
+    "prev": {
+     "rank": 7,
+     "points": 1350.0
+    }
+   },
+   {
+    "no": 14,
+    "rank": 13,
+    "unit": "Hà Nội",
+    "points": 600.0,
+    "players": [
+     "Nguyễn Danh Tiến",
+     "Nguyễn Thế Ngọc"
+    ],
+    "prev": {
+     "rank": 13,
+     "points": 600.0
+    }
+   },
+   {
+    "no": 15,
+    "rank": 13,
+    "unit": "Đồng Nai",
+    "points": 600.0,
+    "players": [
+     "Nguyễn Lâm Vỹ",
+     "Nguyễn Trọng Đức Anh"
+    ],
+    "prev": {
+     "rank": 13,
+     "points": 600.0
+    }
+   },
+   {
+    "no": 16,
+    "rank": 13,
+    "unit": "TP HCM",
+    "points": 600.0,
+    "players": [
+     "Nguyễn Văn Quang Huy",
+     "Nguyễn Đức Hồng Phúc"
+    ],
+    "prev": {
+     "rank": 13,
+     "points": 600.0
+    }
+   },
+   {
+    "no": 17,
+    "rank": 13,
+    "unit": "Hải Phòng",
+    "points": 600.0,
+    "players": [
+     "Bùi Anh Khoa",
+     "Nguyễn Thế Lâm Sơn"
+    ],
+    "prev": {
+     "rank": 13,
+     "points": 600.0
+    }
+   },
+   {
+    "no": 18,
+    "rank": 13,
+    "unit": "Hà Nội",
+    "points": 600.0,
+    "players": [
+     "Phạm Hồng Nam",
+     "Nguyễn Danh Tiến"
+    ],
+    "prev": null
+   },
+   {
+    "no": 19,
+    "rank": 13,
+    "unit": "Đồng Tháp",
+    "points": 600.0,
+    "players": [
+     "Lê Minh Duy",
+     "Nguyễn Duy Linh"
+    ],
+    "prev": {
+     "rank": 25,
+     "points": 240.0
+    }
+   },
+   {
+    "no": 20,
+    "rank": 20,
+    "unit": "Hải Phòng",
+    "points": 401.0,
+    "players": [
+     "Bùi Anh Khoa",
+     "Nguyễn Xuân Minh Trí"
+    ],
+    "prev": {
+     "rank": 20,
+     "points": 385.0
+    }
+   },
+   {
+    "no": 21,
+    "rank": 21,
+    "unit": "TP HCM",
+    "points": 360.0,
+    "players": [
+     "Nguyễn Văn Quang Huy",
+     "Đặng Khắc Đăng Khánh"
+    ],
+    "prev": {
+     "rank": 19,
+     "points": 480.0
+    }
+   },
+   {
+    "no": 22,
+    "rank": 22,
+    "unit": "Bắc Giang",
+    "points": 275.0,
+    "players": [
+     "Nguyễn Mạnh Cường",
+     "Thân Văn Khải"
+    ],
+    "prev": {
+     "rank": 22,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 23,
+    "rank": 23,
+    "unit": "Hà Nội",
+    "points": 250.0,
+    "players": [
+     "Nguyễn Minh Hiếu",
+     "Trần Ngọc Tuấn Anh"
+    ],
+    "prev": {
+     "rank": 22,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 24,
+    "rank": 23,
+    "unit": "Lâm Đồng",
+    "points": 250.0,
+    "players": [
+     "Nguyễn Tất Duy Lợi",
+     "Nguyễn Việt Nhân"
+    ],
+    "prev": {
+     "rank": 22,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 25,
+    "rank": 25,
+    "unit": "Lai Châu",
+    "points": 240.0,
+    "players": [
+     "Phạm Nhật Minh",
+     "Trịnh Quốc Vương"
+    ],
+    "prev": {
+     "rank": 29,
+     "points": 120.0
+    }
+   },
+   {
+    "no": 26,
+    "rank": 25,
+    "unit": "TT Huế",
+    "points": 240.0,
+    "players": [
+     "Nguyễn Phước Lê Pháp",
+     "Hồ Trọng Tiến"
+    ],
+    "prev": null
+   },
+   {
+    "no": 27,
+    "rank": 25,
+    "unit": "Bắc Ninh",
+    "points": 240.0,
+    "players": [
+     "Nghiêm Việt Trung",
+     "Vũ Mạnh Hải"
+    ],
+    "prev": null
+   },
+   {
+    "no": 28,
+    "rank": 25,
+    "unit": "Quảng Nam",
+    "points": 240.0,
+    "players": [
+     "Trần Ngọc Mỹ",
+     "Đỗ Ngọc Bảo"
+    ],
+    "prev": null
+   },
+   {
+    "no": 29,
+    "rank": 29,
+    "unit": "Thái Bình",
+    "points": 120.0,
+    "players": [
+     "Phạm Trọng Trung Kiên",
+     "Phạm Đình Nguyên Quang"
+    ],
+    "prev": null
+   },
+   {
+    "no": 30,
+    "rank": 29,
+    "unit": "TP HCM",
+    "points": 120.0,
+    "players": [
+     "Lê Minh Tân",
+     "Đặng Lâm Minh Khang"
+    ],
+    "prev": null
+   },
+   {
+    "no": 31,
+    "rank": 29,
+    "unit": "Điện Biên",
+    "points": 120.0,
+    "players": [
+     "Nguyễn Đình Tâm",
+     "Trần Việt Phú"
+    ],
+    "prev": null
+   },
+   {
+    "no": 32,
+    "rank": 29,
+    "unit": "Sơn La",
+    "points": 120.0,
+    "players": [
+     "Nguyễn Thế Cảnh",
+     "Phạm Thái Bảo"
+    ],
+    "prev": null
+   },
+   {
+    "no": 33,
+    "rank": 29,
+    "unit": "Bắc Ninh",
+    "points": 120.0,
+    "players": [
+     "Nghiêm Đình Đường",
+     "Nguyễn Đức Tú"
+    ],
+    "prev": null
+   },
+   {
+    "no": 34,
+    "rank": 29,
+    "unit": "Lâm Đồng",
+    "points": 120.0,
+    "players": [
+     "Hoàng Xuân Nguyên Hưng",
+     "Trần Gia Huy"
+    ],
+    "prev": null
+   },
+   {
+    "no": 35,
+    "rank": 29,
+    "unit": "Hà Nội",
+    "points": 120.0,
+    "players": [
+     "Nguyễn Vũ Nam Cường",
+     "Trần Quang Nhân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 36,
+    "rank": 29,
+    "unit": "Trà Vinh",
+    "points": 120.0,
+    "players": [
+     "Thạch Duy Lạc",
+     "Tống Minh Quân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 37,
+    "rank": 37,
+    "unit": "Trà Vinh",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Phước Vỹ",
+     "Trần Hồng Phát"
+    ],
+    "prev": {
+     "rank": 29,
+     "points": 120.0
+    }
+   },
+   {
+    "no": 38,
+    "rank": 37,
+    "unit": "Bắc Giang",
+    "points": 50.0,
+    "players": [
+     "Chu Minh Tuấn",
+     "Nguyễn Đức Hiệp"
+    ],
+    "prev": null
+   },
+   {
+    "no": 39,
+    "rank": 37,
+    "unit": "Đồng Nai",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Lâm Vỹ",
+     "Đỗ Nguyễn Hoàng Bách"
+    ],
+    "prev": null
+   },
+   {
+    "no": 40,
+    "rank": 37,
+    "unit": "Hải Phòng",
+    "points": 50.0,
+    "players": [
+     "Trần Hữu Phú",
+     "Vũ Anh Phúc"
+    ],
+    "prev": null
+   },
+   {
+    "no": 41,
+    "rank": 37,
+    "unit": "Hà Nội",
+    "points": 50.0,
+    "players": [
+     "Phạm Bá Vũ",
+     "Phạm Gia Bảo"
+    ],
+    "prev": null
+   },
+   {
+    "no": 42,
+    "rank": 37,
+    "unit": "Sơn La",
+    "points": 50.0,
+    "players": [
+     "Cầm Minh Đức",
+     "Lê Thế Quang"
+    ],
+    "prev": null
+   },
+   {
+    "no": 43,
+    "rank": 37,
+    "unit": "Tiền Giang",
+    "points": 50.0,
+    "players": [
+     "Võ Thành Danh",
+     "Đào Đức Thuận"
+    ],
+    "prev": null
+   },
+   {
+    "no": 44,
+    "rank": 37,
+    "unit": "Hải Phòng",
+    "points": 50.0,
+    "players": [
+     "Ngô Thanh Hải",
+     "Phạm Gia Khiêm"
+    ],
+    "prev": null
+   },
+   {
+    "no": 45,
+    "rank": 37,
+    "unit": "Thanh Hóa",
+    "points": 50.0,
+    "players": [
+     "Lê Văn Dương",
+     "Mai Trọng Duy"
+    ],
+    "prev": null
+   },
+   {
+    "no": 46,
+    "rank": 37,
+    "unit": "Thái Bình",
+    "points": 50.0,
+    "players": [
+     "Lương Tùng Khánh",
+     "Đỗ Hải Phong"
+    ],
+    "prev": null
+   },
+   {
+    "no": 47,
+    "rank": 37,
+    "unit": "Hải Phòng",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Hữu Minh Sơn",
+     "Trần Phú Hải"
+    ],
+    "prev": null
+   },
+   {
+    "no": 48,
+    "rank": 48,
+    "unit": "Hải Phòng",
+    "points": 23.0,
+    "players": [
+     "Bùi Anh Khoa",
+     "Lê Minh Sơn"
+    ],
+    "prev": null
+   },
+   {
+    "no": 49,
+    "rank": 49,
+    "unit": "Quân Đội",
+    "points": 16.5,
+    "players": [
+     "Lê Đức Phát",
+     "Vũ Đức Lâm"
+    ],
+    "prev": null
+   },
+   {
+    "no": 50,
+    "rank": 50,
+    "unit": "Bắc Ninh",
+    "points": 11.11,
+    "players": [
+     "Nguyễn Tuấn Anh",
+     "Ngô Đức Trường"
+    ],
+    "prev": null
+   },
+   {
+    "no": 51,
+    "rank": 51,
+    "unit": "TP HCM",
+    "points": 10.48,
+    "players": [
+     "Nguyễn Đức Hồng Phúc",
+     "Bùi Thành Đạt"
+    ],
+    "prev": {
+     "rank": 57,
+     "points": 0.22
+    }
+   },
+   {
+    "no": 52,
+    "rank": 52,
+    "unit": "Điện Biên",
+    "points": 9.54,
+    "players": [
+     "Phạm Minh Vượng",
+     "Nguyễn Huy Hoàng"
+    ],
+    "prev": null
+   },
+   {
+    "no": 53,
+    "rank": 53,
+    "unit": "Đồng Nai",
+    "points": 7.0,
+    "players": [
+     "Trần Nguyễn Minh Nhật",
+     "Đỗ Nguyễn Hoàng Bách"
+    ],
+    "prev": null
+   },
+   {
+    "no": 54,
+    "rank": 54,
+    "unit": "Lâm Đồng",
+    "points": 3.5,
+    "players": [
+     "Trần Đình Mạnh",
+     "Hoàng Anh Minh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 55,
+    "rank": 54,
+    "unit": "TP HCM",
+    "points": 3.5,
+    "players": [
+     "Nguyễn Thiên Lộc",
+     "Trần Hoàng Kha"
+    ],
+    "prev": null
+   },
+   {
+    "no": 56,
+    "rank": 56,
+    "unit": "Bắc Giang",
+    "points": 3.04,
+    "players": [
+     "Phạm Văn Hải",
+     "Trần Quốc Khánh"
+    ],
+    "prev": {
+     "rank": 44,
+     "points": 27.62
+    }
+   },
+   {
+    "no": 57,
+    "rank": 57,
+    "unit": "TP HCM",
+    "points": 2.0,
+    "players": [
+     "Nguyễn Thiên Lộc",
+     "Nguyễn Hải Đăng"
+    ],
+    "prev": null
+   },
+   {
+    "no": 58,
+    "rank": 57,
+    "unit": "Hải Phòng",
+    "points": 2.0,
+    "players": [
+     "Vũ Minh Phúc",
+     "Bùi Anh Khoa"
+    ],
+    "prev": null
+   },
+   {
+    "no": 59,
+    "rank": 57,
+    "unit": "TP HCM",
+    "points": 2.0,
+    "players": [
+     "Phan Phúc Thịnh",
+     "Đặng Khắc Đăng Khánh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 60,
+    "rank": 57,
+    "unit": "Bắc Ninh",
+    "points": 2.0,
+    "players": [
+     "Ngô Đức Trường",
+     "Nguyễn Việt Trung"
+    ],
+    "prev": null
+   },
+   {
+    "no": 61,
+    "rank": 57,
+    "unit": "Hà Nội",
+    "points": 2.0,
+    "players": [
+     "Nguyễn Chí Đức",
+     "Nguyễn Xuân Mạnh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 62,
+    "rank": 57,
+    "unit": "Quân Đội",
+    "points": 2.0,
+    "players": [
+     "Dương Bảo Đức",
+     "Lê Đức Phát"
+    ],
+    "prev": null
+   },
+   {
+    "no": 63,
+    "rank": 57,
+    "unit": "Hà Nội",
+    "points": 2.0,
+    "players": [
+     "Đỗ Tuấn Đức",
+     "Nguyễn Danh Tiến"
+    ],
+    "prev": null
+   },
+   {
+    "no": 64,
+    "rank": 57,
+    "unit": "Bắc Ninh",
+    "points": 2.0,
+    "players": [
+     "Nguyễn Tuấn Anh",
+     "Nghiêm Việt Trung"
+    ],
+    "prev": null
+   },
+   {
+    "no": 65,
+    "rank": 57,
+    "unit": "Hà Nội",
+    "points": 2.0,
+    "players": [
+     "Phạm Hồng Nam",
+     "Phạm Văn Trường"
+    ],
+    "prev": null
+   },
+   {
+    "no": 66,
+    "rank": 57,
+    "unit": "Lâm Đồng",
+    "points": 2.0,
+    "players": [
+     "Hoàng Anh Minh",
+     "Nguyễn Xuân Hưng"
+    ],
+    "prev": null
+   },
+   {
+    "no": 67,
+    "rank": 57,
+    "unit": "Lâm Đồng",
+    "points": 2.0,
+    "players": [
+     "Nguyễn Đình Hoàng",
+     "Nguyễn Xuân Hưng"
+    ],
+    "prev": null
+   },
+   {
+    "no": 68,
+    "rank": 68,
+    "unit": "Lâm Đồng",
+    "points": 1.03,
+    "players": [
+     "Nguyễn Xuân Hưng",
+     "Nguyễn Tất Duy Lợi"
+    ],
+    "prev": null
+   },
+   {
+    "no": 69,
+    "rank": 69,
+    "unit": "Hải Phòng",
+    "points": 0.37,
+    "players": [
+     "Lê Minh Sơn",
+     "Vũ Minh Phúc"
+    ],
+    "prev": {
+     "rank": 50,
+     "points": 3.5
+    }
+   },
+   {
+    "no": 70,
+    "rank": 70,
+    "unit": "Bắc Giang",
+    "points": 0.2,
+    "players": [
+     "Nguyễn Hoàng Thái Sơn",
+     "Trần Quốc Khánh"
+    ],
+    "prev": {
+     "rank": 55,
+     "points": 2.0
+    }
+   },
+   {
+    "no": 71,
+    "rank": 71,
+    "unit": "Hải Phòng",
+    "points": 0.02,
+    "players": [
+     "Nguyễn Thế Lâm Sơn",
+     "Vũ Minh Phúc"
+    ],
+    "prev": {
+     "rank": 54,
+     "points": 2.2
+    }
+   }
+  ],
+  "wd": [
+   {
+    "no": 1,
+    "rank": 1,
+    "unit": "Hà Nội",
+    "points": 3886.98,
+    "players": [
+     "Bùi Bích Phương",
+     "Vũ Thị Chinh"
+    ],
+    "prev": {
+     "rank": 3,
+     "points": 2032.64
+    }
+   },
+   {
+    "no": 2,
+    "rank": 2,
+    "unit": "Thái Bình",
+    "points": 2469.39,
+    "players": [
+     "Phạm Thị Diệu Ly",
+     "Phạm Thị Khánh"
+    ],
+    "prev": {
+     "rank": 1,
+     "points": 2306.89
+    }
+   },
+   {
+    "no": 3,
+    "rank": 3,
+    "unit": "TP HCM",
+    "points": 2415.0,
+    "players": [
+     "Nguyễn Thị Kim Ngân",
+     "Nguyễn Thuỵ Kim Hằng"
+    ],
+    "prev": {
+     "rank": 6,
+     "points": 1650.0
+    }
+   },
+   {
+    "no": 4,
+    "rank": 4,
+    "unit": "Bắc Giang",
+    "points": 1935.19,
+    "players": [
+     "Thân Vân Anh",
+     "Nguyễn Thị Ngọc Lan"
+    ],
+    "prev": {
+     "rank": 5,
+     "points": 1814.88
+    }
+   },
+   {
+    "no": 5,
+    "rank": 5,
+    "unit": "Hải Phòng",
+    "points": 1718.72,
+    "players": [
+     "Nguyễn Thị Giang",
+     "Nguyễn Thị Ngọc Anh"
+    ],
+    "prev": {
+     "rank": 8,
+     "points": 1199.06
+    }
+   },
+   {
+    "no": 6,
+    "rank": 6,
+    "unit": "Hà Nội",
+    "points": 1705.0,
+    "players": [
+     "Lê Thu Huyền",
+     "Nguyễn Thị Thảo Ly"
+    ],
+    "prev": {
+     "rank": 11,
+     "points": 950.0
+    }
+   },
+   {
+    "no": 7,
+    "rank": 7,
+    "unit": "Đồng Nai",
+    "points": 1506.28,
+    "players": [
+     "Đào Khánh Linh",
+     "Đỗ Thị Phương Mai"
+    ],
+    "prev": {
+     "rank": 7,
+     "points": 1470.62
+    }
+   },
+   {
+    "no": 8,
+    "rank": 8,
+    "unit": "TP HCM",
+    "points": 1320.0,
+    "players": [
+     "Huỳnh Khánh My",
+     "Ngô Thục Trân"
+    ],
+    "prev": {
+     "rank": 19,
+     "points": 600.0
+    }
+   },
+   {
+    "no": 9,
+    "rank": 8,
+    "unit": "Đồng Nai",
+    "points": 1320.0,
+    "players": [
+     "Nguyễn Hoàng Thiên Kim",
+     "Phạm Thị Sơn Ca"
+    ],
+    "prev": {
+     "rank": 19,
+     "points": 600.0
+    }
+   },
+   {
+    "no": 10,
+    "rank": 10,
+    "unit": "Bắc Giang",
+    "points": 1300.0,
+    "players": [
+     "Trần Thị Thúy Cải",
+     "Vũ Thị Hoa"
+    ],
+    "prev": {
+     "rank": 2,
+     "points": 2260.0
+    }
+   },
+   {
+    "no": 11,
+    "rank": 11,
+    "unit": "Hải Phòng",
+    "points": 950.0,
+    "players": [
+     "Phạm Thị Ngọc Mai",
+     "Nguyễn Hải Hà"
+    ],
+    "prev": {
+     "rank": 11,
+     "points": 950.0
+    }
+   },
+   {
+    "no": 12,
+    "rank": 12,
+    "unit": "Thái Bình",
+    "points": 912.0,
+    "players": [
+     "Nguyễn Thị Mỹ Duyên",
+     "Phạm Thị Hương"
+    ],
+    "prev": {
+     "rank": 16,
+     "points": 720.0
+    }
+   },
+   {
+    "no": 13,
+    "rank": 13,
+    "unit": "Lâm Đồng",
+    "points": 710.3,
+    "players": [
+     "Lương Nguyễn Khánh Ngọc",
+     "Nguyễn Vũ Ngọc Trân"
+    ],
+    "prev": {
+     "rank": 9,
+     "points": 1093.0
+    }
+   },
+   {
+    "no": 14,
+    "rank": 14,
+    "unit": "Bắc Giang",
+    "points": 600.0,
+    "players": [
+     "Nguyễn Bảo Ngọc",
+     "Phạm Quỳnh Chi"
+    ],
+    "prev": {
+     "rank": 15,
+     "points": 840.0
+    }
+   },
+   {
+    "no": 15,
+    "rank": 14,
+    "unit": "Đà Nẵng",
+    "points": 600.0,
+    "players": [
+     "Nguyễn Thị Phương Hà",
+     "Đồng Thanh Thanh Hiền"
+    ],
+    "prev": {
+     "rank": 17,
+     "points": 666.6
+    }
+   },
+   {
+    "no": 16,
+    "rank": 16,
+    "unit": "Hải Phòng",
+    "points": 516.0,
+    "players": [
+     "Mai Thị Thanh Ngân",
+     "Nguyễn Hải Hà"
+    ],
+    "prev": {
+     "rank": 10,
+     "points": 960.0
+    }
+   },
+   {
+    "no": 17,
+    "rank": 17,
+    "unit": "Lâm Đồng",
+    "points": 360.0,
+    "players": [
+     "Nguyễn Vũ Ngọc Trân",
+     "Nguyễn Duy Ngọc Anh"
+    ],
+    "prev": {
+     "rank": 42,
+     "points": 2.0
+    }
+   },
+   {
+    "no": 18,
+    "rank": 17,
+    "unit": "Bắc Giang",
+    "points": 360.0,
+    "players": [
+     "Nguyễn Bảo Ngọc",
+     "Vũ Thị Hoa"
+    ],
+    "prev": null
+   },
+   {
+    "no": 19,
+    "rank": 19,
+    "unit": "Đồng Tháp",
+    "points": 240.0,
+    "players": [
+     "Phạm Thị Huyền Trân",
+     "Lê Thị Ngọc Hân"
+    ],
+    "prev": {
+     "rank": 24,
+     "points": 122.0
+    }
+   },
+   {
+    "no": 20,
+    "rank": 19,
+    "unit": "Tiền Giang",
+    "points": 240.0,
+    "players": [
+     "Cao Nguyễn Hoàng Yến",
+     "Nguyễn Ngọc Bảo Châu"
+    ],
+    "prev": {
+     "rank": 25,
+     "points": 120.0
+    }
+   },
+   {
+    "no": 21,
+    "rank": 19,
+    "unit": "Thanh Hóa",
+    "points": 240.0,
+    "players": [
+     "Lê Thị Chinh",
+     "Nguyễn Khánh Huyền"
+    ],
+    "prev": {
+     "rank": 33,
+     "points": 50.0
+    }
+   },
+   {
+    "no": 22,
+    "rank": 22,
+    "unit": "Trà Vinh",
+    "points": 120.0,
+    "players": [
+     "Tống Huỳnh Bảo Ngọc",
+     "Trần Vân Như"
+    ],
+    "prev": {
+     "rank": 21,
+     "points": 240.0
+    }
+   },
+   {
+    "no": 23,
+    "rank": 22,
+    "unit": "Đồng Tháp",
+    "points": 120.0,
+    "players": [
+     "Lương Thị Mỹ Ngọc",
+     "Phạm Lê Thảo Nhi"
+    ],
+    "prev": null
+   },
+   {
+    "no": 24,
+    "rank": 22,
+    "unit": "Trà Vinh",
+    "points": 120.0,
+    "players": [
+     "Thạch Ngọc Lam",
+     "Thạch Thảo Ngân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 25,
+    "rank": 22,
+    "unit": "Điện Biên",
+    "points": 120.0,
+    "players": [
+     "Hoàng Trúc Quỳnh",
+     "Nguyễn Thuỳ Dương"
+    ],
+    "prev": null
+   },
+   {
+    "no": 26,
+    "rank": 22,
+    "unit": "Hải Phòng",
+    "points": 120.0,
+    "players": [
+     "Hoàng Như Ngọc",
+     "Lê Phạm Hiếu Anh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 27,
+    "rank": 22,
+    "unit": "Bắc Giang",
+    "points": 120.0,
+    "players": [
+     "Lê Ngọc Chi",
+     "Ngô Vũ Bảo Hân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 28,
+    "rank": 22,
+    "unit": "Bắc Giang",
+    "points": 120.0,
+    "players": [
+     "Nguyễn Huyền Trang",
+     "Phan Thuỳ Trang"
+    ],
+    "prev": null
+   },
+   {
+    "no": 29,
+    "rank": 22,
+    "unit": "Đồng Nai",
+    "points": 120.0,
+    "players": [
+     "Nguyễn Quỳnh Mai",
+     "Phạm Thị Sơn Ca"
+    ],
+    "prev": null
+   },
+   {
+    "no": 30,
+    "rank": 30,
+    "unit": "TP HCM",
+    "points": 68.68,
+    "players": [
+     "Huỳnh Khánh My",
+     "Lê Ngọc Vân"
+    ],
+    "prev": {
+     "rank": 14,
+     "points": 850.0
+    }
+   },
+   {
+    "no": 31,
+    "rank": 31,
+    "unit": "Hà Nội",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Thị Bảo Ngọc",
+     "Đỗ Hà Phương"
+    ],
+    "prev": null
+   },
+   {
+    "no": 32,
+    "rank": 31,
+    "unit": "TT Huế",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Na Ny",
+     "Đặng Cao Bảo Hân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 33,
+    "rank": 31,
+    "unit": "Hà Nội",
+    "points": 50.0,
+    "players": [
+     "Vũ Hiểu Linh",
+     "Vũ Tuệ Linh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 34,
+    "rank": 34,
+    "unit": "Đồng Nai",
+    "points": 47.12,
+    "players": [
+     "Nguyễn Thuỳ Linh",
+     "Đỗ Thị Phương Mai"
+    ],
+    "prev": null
+   },
+   {
+    "no": 35,
+    "rank": 35,
+    "unit": "TP HCM",
+    "points": 20.65,
+    "players": [
+     "Vũ Thị Trang",
+     "Lê Ngọc Vân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 36,
+    "rank": 36,
+    "unit": "TP HCM",
+    "points": 19.94,
+    "players": [
+     "Vũ Thị Trang",
+     "Nguyễn Thuỵ Kim Hằng"
+    ],
+    "prev": null
+   },
+   {
+    "no": 37,
+    "rank": 37,
+    "unit": "Bắc Giang",
+    "points": 16.5,
+    "players": [
+     "Trần Thị Phương Thuý",
+     "Vũ Thị Hoa"
+    ],
+    "prev": null
+   },
+   {
+    "no": 38,
+    "rank": 37,
+    "unit": "Thái Bình",
+    "points": 16.5,
+    "players": [
+     "Đinh Thị Phương Hồng",
+     "Phạm Thị Trúc An"
+    ],
+    "prev": null
+   },
+   {
+    "no": 39,
+    "rank": 39,
+    "unit": "Bắc Ninh",
+    "points": 11.93,
+    "players": [
+     "Hoàng Thị Ngọc Anh",
+     "Trần Thị Trúc Chi"
+    ],
+    "prev": null
+   },
+   {
+    "no": 40,
+    "rank": 39,
+    "unit": "Đà Nẵng",
+    "points": 11.93,
+    "players": [
+     "Nguyễn Thị Phương Hà",
+     "Đinh Thị Khánh Thư"
+    ],
+    "prev": null
+   },
+   {
+    "no": 41,
+    "rank": 41,
+    "unit": "Hà Nội",
+    "points": 3.9,
+    "players": [
+     "Bùi Bích Phương",
+     "Nguyễn Thị Thảo Ly"
+    ],
+    "prev": null
+   },
+   {
+    "no": 42,
+    "rank": 42,
+    "unit": "Đồng Nai",
+    "points": 3.77,
+    "players": [
+     "Nguyễn Hoàng Thiên Kim",
+     "Nguyễn Thùy Linh"
+    ],
+    "prev": {
+     "rank": 32,
+     "points": 53.04
+    }
+   },
+   {
+    "no": 43,
+    "rank": 43,
+    "unit": "Tiền Giang",
+    "points": 2.0,
+    "players": [
+     "Nguyễn Bình Hòa",
+     "Trương Gia Hân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 44,
+    "rank": 44,
+    "unit": "Hà Nội",
+    "points": 1.18,
+    "players": [
+     "Vũ Thị Chinh",
+     "Lê Thu Huyền"
+    ],
+    "prev": null
+   },
+   {
+    "no": 45,
+    "rank": 44,
+    "unit": "Thái Bình",
+    "points": 1.18,
+    "players": [
+     "Đinh Thị Phương Hồng",
+     "Trần Thị Ánh"
+    ],
+    "prev": null
+   }
+  ],
+  "xd": [
+   {
+    "no": 1,
+    "rank": 1,
+    "unit": "Hà Nội",
+    "points": 3089.6,
+    "players": [
+     "Nguyễn Danh Tiến",
+     "Vũ Thị Chinh"
+    ],
+    "prev": {
+     "rank": 7,
+     "points": 1300.0
+    }
+   },
+   {
+    "no": 2,
+    "rank": 2,
+    "unit": "Bắc Giang",
+    "points": 3086.5,
+    "players": [
+     "Phạm Văn Hải",
+     "Thân Vân Anh"
+    ],
+    "prev": {
+     "rank": 1,
+     "points": 3864.96
+    }
+   },
+   {
+    "no": 3,
+    "rank": 3,
+    "unit": "Lâm Đồng",
+    "points": 2550.0,
+    "players": [
+     "Trần Đình Mạnh",
+     "Lương Nguyễn Khánh Ngọc"
+    ],
+    "prev": {
+     "rank": 5,
+     "points": 1650.0
+    }
+   },
+   {
+    "no": 4,
+    "rank": 4,
+    "unit": "Hà Nội",
+    "points": 2156.0,
+    "players": [
+     "Phạm Văn Trường",
+     "Bùi Bích Phương"
+    ],
+    "prev": {
+     "rank": 2,
+     "points": 2500.0
+    }
+   },
+   {
+    "no": 5,
+    "rank": 5,
+    "unit": "Quảng Trị",
+    "points": 2150.0,
+    "players": [
+     "Trần Văn Trì",
+     "Trần Thị Linh Giang"
+    ],
+    "prev": {
+     "rank": 3,
+     "points": 1700.0
+    }
+   },
+   {
+    "no": 6,
+    "rank": 6,
+    "unit": "Lâm Đồng",
+    "points": 1550.0,
+    "players": [
+     "Nguyễn Tất Duy Lợi",
+     "Nguyễn Duy Ngọc Anh"
+    ],
+    "prev": {
+     "rank": 10,
+     "points": 950.0
+    }
+   },
+   {
+    "no": 7,
+    "rank": 6,
+    "unit": "Lâm Đồng",
+    "points": 1550.0,
+    "players": [
+     "Nguyễn Đình Hoàng",
+     "Nguyễn Vũ Ngọc Trân"
+    ],
+    "prev": {
+     "rank": 10,
+     "points": 950.0
+    }
+   },
+   {
+    "no": 8,
+    "rank": 8,
+    "unit": "Bắc Giang",
+    "points": 1200.0,
+    "players": [
+     "Nguyễn Hoàng Thái Sơn",
+     "Nguyễn Thị Ngọc Lan"
+    ],
+    "prev": {
+     "rank": 8,
+     "points": 1200.0
+    }
+   },
+   {
+    "no": 9,
+    "rank": 9,
+    "unit": "TP HCM",
+    "points": 1080.0,
+    "players": [
+     "Đặng Khắc Đăng Khánh",
+     "Nguyễn Thị Kim Ngân"
+    ],
+    "prev": {
+     "rank": 15,
+     "points": 600.0
+    }
+   },
+   {
+    "no": 10,
+    "rank": 10,
+    "unit": "Đà Nẵng",
+    "points": 1060.63,
+    "players": [
+     "Nguyễn Phi Hùng",
+     "Nguyễn Thị Phương Hà"
+    ],
+    "prev": {
+     "rank": 4,
+     "points": 1696.3
+    }
+   },
+   {
+    "no": 11,
+    "rank": 11,
+    "unit": "Hải Phòng",
+    "points": 747.0,
+    "players": [
+     "Bùi Anh Khoa",
+     "Nguyễn Hải Hà"
+    ],
+    "prev": {
+     "rank": 9,
+     "points": 960.0
+    }
+   },
+   {
+    "no": 12,
+    "rank": 12,
+    "unit": "Đồng Nai",
+    "points": 660.0,
+    "players": [
+     "Nguyễn Lâm Vỹ",
+     "Nguyễn Hoàng Thiên Kim"
+    ],
+    "prev": {
+     "rank": 15,
+     "points": 600.0
+    }
+   },
+   {
+    "no": 13,
+    "rank": 13,
+    "unit": "Bắc Giang",
+    "points": 650.0,
+    "players": [
+     "Chu Minh Tuấn",
+     "Nguyễn Bảo Ngọc"
+    ],
+    "prev": {
+     "rank": 13,
+     "points": 650.0
+    }
+   },
+   {
+    "no": 14,
+    "rank": 14,
+    "unit": "Hải Phòng",
+    "points": 600.0,
+    "players": [
+     "Nguyễn Thế Lâm Sơn",
+     "Phạm Thị Ngọc Mai"
+    ],
+    "prev": {
+     "rank": 14,
+     "points": 629.8
+    }
+   },
+   {
+    "no": 15,
+    "rank": 14,
+    "unit": "TP HCM",
+    "points": 600.0,
+    "players": [
+     "Trần Nguyễn Chi Tùng",
+     "Huỳnh Khánh My"
+    ],
+    "prev": {
+     "rank": 15,
+     "points": 600.0
+    }
+   },
+   {
+    "no": 16,
+    "rank": 14,
+    "unit": "Đà Nẵng",
+    "points": 600.0,
+    "players": [
+     "Đào Vĩnh Hưng",
+     "Đồng Thị Thanh Hiền"
+    ],
+    "prev": {
+     "rank": 15,
+     "points": 600.0
+    }
+   },
+   {
+    "no": 17,
+    "rank": 14,
+    "unit": "Bắc Ninh",
+    "points": 600.0,
+    "players": [
+     "Nghiêm Việt Trung",
+     "Hoàng Thị Ngọc Anh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 18,
+    "rank": 18,
+    "unit": "Đồng Tháp",
+    "points": 360.0,
+    "players": [
+     "Nguyễn Duy Linh",
+     "Phạm Thị Huyền Trân"
+    ],
+    "prev": {
+     "rank": 29,
+     "points": 240.0
+    }
+   },
+   {
+    "no": 19,
+    "rank": 18,
+    "unit": "Lai Châu",
+    "points": 360.0,
+    "players": [
+     "Trịnh Quốc Vương",
+     "Vũ Như Quỳnh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 20,
+    "rank": 20,
+    "unit": "Hà Nội",
+    "points": 250.0,
+    "players": [
+     "Nguyễn Minh Hiếu (2006)",
+     "Vũ Hiểu Linh"
+    ],
+    "prev": {
+     "rank": 21,
+     "points": 370.0
+    }
+   },
+   {
+    "no": 21,
+    "rank": 20,
+    "unit": "Bắc Giang",
+    "points": 250.0,
+    "players": [
+     "Nguyễn Mạnh Cường",
+     "Phạm Quỳnh Chi"
+    ],
+    "prev": {
+     "rank": 23,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 22,
+    "rank": 20,
+    "unit": "Hà Nội",
+    "points": 250.0,
+    "players": [
+     "Nguyễn Xuân Mạnh",
+     "Lê Thu Huyền"
+    ],
+    "prev": {
+     "rank": 23,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 23,
+    "rank": 20,
+    "unit": "Thái Bình",
+    "points": 250.0,
+    "players": [
+     "Phạm Đình Nguyên Quang",
+     "Nguyễn Thị Ngọc Thuý"
+    ],
+    "prev": {
+     "rank": 23,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 24,
+    "rank": 20,
+    "unit": "Bắc Giang",
+    "points": 250.0,
+    "players": [
+     "Thân Văn Khải",
+     "Vũ Thị Hoa"
+    ],
+    "prev": {
+     "rank": 23,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 25,
+    "rank": 20,
+    "unit": "TP HCM",
+    "points": 250.0,
+    "players": [
+     "Nguyễn Văn Quang Huy",
+     "Nguyễn Thuỵ Kim Hằng"
+    ],
+    "prev": {
+     "rank": 23,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 26,
+    "rank": 20,
+    "unit": "Đồng Nai",
+    "points": 250.0,
+    "players": [
+     "Nguyễn Trọng Đức Anh",
+     "Phạm Thị Sơn Ca"
+    ],
+    "prev": {
+     "rank": 23,
+     "points": 250.0
+    }
+   },
+   {
+    "no": 27,
+    "rank": 27,
+    "unit": "Hải Phòng",
+    "points": 240.0,
+    "players": [
+     "Nguyễn Xuân Minh Trí",
+     "Mai Thị Thanh Ngân"
+    ],
+    "prev": {
+     "rank": 29,
+     "points": 240.0
+    }
+   },
+   {
+    "no": 28,
+    "rank": 27,
+    "unit": "Lâm Đồng",
+    "points": 240.0,
+    "players": [
+     "Hoàng Anh Minh",
+     "Nguyễn Vũ Ngọc Trân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 29,
+    "rank": 27,
+    "unit": "Bắc Giang",
+    "points": 240.0,
+    "players": [
+     "Nguyễn Đức Hiệp",
+     "Vũ Thị Hoa"
+    ],
+    "prev": null
+   },
+   {
+    "no": 30,
+    "rank": 27,
+    "unit": "Đồng Tháp",
+    "points": 240.0,
+    "players": [
+     "Nguyễn Phúc Duy Long",
+     "Lương Thị Mỹ Ngọc"
+    ],
+    "prev": null
+   },
+   {
+    "no": 31,
+    "rank": 31,
+    "unit": "Lâm Đồng",
+    "points": 120.0,
+    "players": [
+     "Lê Đức Cường",
+     "Nguyễn Duy Ngọc Anh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 32,
+    "rank": 31,
+    "unit": "Hà Nội",
+    "points": 120.0,
+    "players": [
+     "Phạm Bá Vũ",
+     "Vũ Hiểu Linh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 33,
+    "rank": 31,
+    "unit": "Trà Vinh",
+    "points": 120.0,
+    "players": [
+     "Trần Hồng Phát",
+     "Tống Huỳnh Bảo Ngọc"
+    ],
+    "prev": null
+   },
+   {
+    "no": 34,
+    "rank": 31,
+    "unit": "TT Huế",
+    "points": 120.0,
+    "players": [
+     "Hồ Trọng Tiến",
+     "Đặng Cao Bảo Hân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 35,
+    "rank": 31,
+    "unit": "TP HCM",
+    "points": 120.0,
+    "players": [
+     "Lê Minh Tân",
+     "Nguyễn Thuỵ Kim Hằng"
+    ],
+    "prev": null
+   },
+   {
+    "no": 36,
+    "rank": 31,
+    "unit": "Đồng Tháp",
+    "points": 120.0,
+    "players": [
+     "Lê Minh Duy",
+     "Lê Thị Ngọc Hân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 37,
+    "rank": 31,
+    "unit": "Trà Vinh",
+    "points": 120.0,
+    "players": [
+     "Tống Minh Quân",
+     "Thạch Thảo Ngân"
+    ],
+    "prev": null
+   },
+   {
+    "no": 38,
+    "rank": 31,
+    "unit": "Hà Nội",
+    "points": 120.0,
+    "players": [
+     "Nguyễn Vũ Nam Cường",
+     "Vũ Tuệ Linh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 39,
+    "rank": 39,
+    "unit": "Lâm Đồng",
+    "points": 58.96,
+    "players": [
+     "Hoàng Anh Minh",
+     "Lương Nguyễn Khánh Ngọc"
+    ],
+    "prev": {
+     "rank": 20,
+     "points": 480.0
+    }
+   },
+   {
+    "no": 40,
+    "rank": 40,
+    "unit": "Đồng Nai",
+    "points": 50.0,
+    "players": [
+     "Đỗ Nguyễn Hoàng Bách",
+     "Phạm Thị Sơn Ca"
+    ],
+    "prev": {
+     "rank": 33,
+     "points": 120.0
+    }
+   },
+   {
+    "no": 41,
+    "rank": 40,
+    "unit": "Trà Vinh",
+    "points": 50.0,
+    "players": [
+     "Thạch Duy Lạc",
+     "Trần Vân Như"
+    ],
+    "prev": {
+     "rank": 41,
+     "points": 50.0
+    }
+   },
+   {
+    "no": 42,
+    "rank": 40,
+    "unit": "Trà Vinh",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Phước Vỹ",
+     "Thạch Ngọc Lam"
+    ],
+    "prev": {
+     "rank": 41,
+     "points": 50.0
+    }
+   },
+   {
+    "no": 43,
+    "rank": 40,
+    "unit": "Thanh Hóa",
+    "points": 50.0,
+    "players": [
+     "Lê Văn Dương",
+     "Trần Thị Huyền"
+    ],
+    "prev": {
+     "rank": 41,
+     "points": 50.0
+    }
+   },
+   {
+    "no": 44,
+    "rank": 40,
+    "unit": "Thái Bình",
+    "points": 50.0,
+    "players": [
+     "Phạm Đình Nguyên Quang",
+     "Nguyễn Thị Mỹ Duyên"
+    ],
+    "prev": {
+     "rank": 41,
+     "points": 50.0
+    }
+   },
+   {
+    "no": 45,
+    "rank": 40,
+    "unit": "Tiền Giang",
+    "points": 50.0,
+    "players": [
+     "Đào Đức Thuận",
+     "Cao Nguyễn Hoàng Yến"
+    ],
+    "prev": {
+     "rank": 56,
+     "points": 15.0
+    }
+   },
+   {
+    "no": 46,
+    "rank": 40,
+    "unit": "Tiền Giang",
+    "points": 50.0,
+    "players": [
+     "Võ Thành Danh",
+     "Nguyễn Ngọc Bảo Châu"
+    ],
+    "prev": null
+   },
+   {
+    "no": 47,
+    "rank": 40,
+    "unit": "Lâm Đồng",
+    "points": 50.0,
+    "players": [
+     "Dịp Hưng Lâm",
+     "Tạ Kim Phụng"
+    ],
+    "prev": null
+   },
+   {
+    "no": 48,
+    "rank": 40,
+    "unit": "Điện Biên",
+    "points": 50.0,
+    "players": [
+     "Trần Việt Phú",
+     "Nguyễn Thuỳ Dương"
+    ],
+    "prev": null
+   },
+   {
+    "no": 49,
+    "rank": 40,
+    "unit": "Đồng Nai",
+    "points": 50.0,
+    "players": [
+     "Trần Trọng Đức Anh",
+     "Nguyễn Quỳnh Mai"
+    ],
+    "prev": null
+   },
+   {
+    "no": 50,
+    "rank": 40,
+    "unit": "Thanh Hóa",
+    "points": 50.0,
+    "players": [
+     "Mai Trọng Duy",
+     "Nguyễn Khánh Huyền"
+    ],
+    "prev": null
+   },
+   {
+    "no": 51,
+    "rank": 40,
+    "unit": "Điện Biên",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Đình Tâm",
+     "Hoàng Trúc Quỳnh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 52,
+    "rank": 40,
+    "unit": "Thái Bình",
+    "points": 50.0,
+    "players": [
+     "Phạm Trọng Trung Kiên",
+     "Phạm Thị Hương"
+    ],
+    "prev": null
+   },
+   {
+    "no": 53,
+    "rank": 40,
+    "unit": "TT Huế",
+    "points": 50.0,
+    "players": [
+     "Nguyễn Phước Lê Pháp",
+     "Nguyễn Na Ny"
+    ],
+    "prev": null
+   },
+   {
+    "no": 54,
+    "rank": 54,
+    "unit": "TP HCM",
+    "points": 25.2,
+    "players": [
+     "Nguyễn Thiên Lộc",
+     "Vũ Thị Trang"
+    ],
+    "prev": {
+     "rank": 59,
+     "points": 2.0
+    }
+   },
+   {
+    "no": 55,
+    "rank": 55,
+    "unit": "Hà Nội",
+    "points": 15.0,
+    "players": [
+     "Nguyễn Tuấn Minh",
+     "Đặng Thanh Huyền"
+    ],
+    "prev": null
+   },
+   {
+    "no": 56,
+    "rank": 55,
+    "unit": "Bắc Ninh",
+    "points": 15.0,
+    "players": [
+     "Hoàng Gia Bảo",
+     "Phạm Yến Anh"
+    ],
+    "prev": null
+   },
+   {
+    "no": 57,
+    "rank": 57,
+    "unit": "Bắc Ninh",
+    "points": 11.96,
+    "players": [
+     "Nguyễn Tuấn Anh",
+     "Trần Thị Trúc Chi"
+    ],
+    "prev": null
+   },
+   {
+    "no": 58,
+    "rank": 58,
+    "unit": "TP HCM",
+    "points": 10.6,
+    "players": [
+     "Phan Phúc Thịnh",
+     "Vũ Thị Trang"
+    ],
+    "prev": null
+   },
+   {
+    "no": 59,
+    "rank": 59,
+    "unit": "Bắc Ninh",
+    "points": 2.0,
+    "players": [
+     "Ngô Đức Trường",
+     "Trần Thị Trúc Chi"
+    ],
+    "prev": null
+   },
+   {
+    "no": 60,
+    "rank": 59,
+    "unit": "Lâm Đồng",
+    "points": 2.0,
+    "players": [
+     "Nguyễn Tất Duy Lợi",
+     "Lương Nguyễn Khánh Ngọc"
+    ],
+    "prev": null
+   },
+   {
+    "no": 61,
+    "rank": 59,
+    "unit": "Điện Biên",
+    "points": 2.0,
+    "players": [
+     "Phạm Văn Thịnh",
+     "Trần Thị Khánh Huyền"
+    ],
+    "prev": null
+   },
+   {
+    "no": 62,
+    "rank": 59,
+    "unit": "Lâm Đồng",
+    "points": 2.0,
+    "players": [
+     "Nguyễn Tất Duy Lợi",
+     "Nguyễn Vũ Ngọc Trân"
+    ],
+    "prev": null
+   }
+  ]
+ },
+ "previous": "2024-08"
+}

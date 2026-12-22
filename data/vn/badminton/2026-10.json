@@ -20,7 +20,11 @@
      "Nguyễn Hải Đăng"
     ],
     "unit": "TP HCM",
-    "points": 3875.36
+    "points": 3875.36,
+    "prev": {
+     "rank": 2,
+     "points": 3575.36
+    }
    },
    {
     "no": 2,
@@ -29,7 +33,11 @@
      "Lê Đức Phát"
     ],
     "unit": "Quân Đội",
-    "points": 3182.31
+    "points": 3182.31,
+    "prev": {
+     "rank": 1,
+     "points": 4350.0
+    }
    },
    {
     "no": 3,
@@ -38,7 +46,11 @@
      "Nguyễn Tiến Minh"
     ],
     "unit": "TP HCM",
-    "points": 2500.0
+    "points": 2500.0,
+    "prev": {
+     "rank": 3,
+     "points": 2500.0
+    }
    },
    {
     "no": 4,
@@ -47,7 +59,11 @@
      "Nguyễn Thiên Lộc"
     ],
     "unit": "TP HCM",
-    "points": 2450.0
+    "points": 2450.0,
+    "prev": {
+     "rank": 7,
+     "points": 1850.0
+    }
    },
    {
     "no": 5,
@@ -56,7 +72,11 @@
      "Nguyễn Tất Duy Lợi"
     ],
     "unit": "Lâm Đồng",
-    "points": 2150.0
+    "points": 2150.0,
+    "prev": {
+     "rank": 4,
+     "points": 2450.0
+    }
    },
    {
     "no": 6,
@@ -65,7 +85,11 @@
      "Trần Quốc Khánh"
     ],
     "unit": "Bắc Ninh",
-    "points": 2101.36
+    "points": 2101.36,
+    "prev": {
+     "rank": 8,
+     "points": 1801.36
+    }
    },
    {
     "no": 7,
@@ -74,7 +98,11 @@
      "Trần Hoàng Kha"
     ],
     "unit": "TP HCM",
-    "points": 2100.0
+    "points": 2100.0,
+    "prev": {
+     "rank": 10,
+     "points": 1200.0
+    }
    },
    {
     "no": 8,
@@ -83,7 +111,11 @@
      "Phan Phúc Thịnh"
     ],
     "unit": "TP HCM",
-    "points": 2050.0
+    "points": 2050.0,
+    "prev": {
+     "rank": 14,
+     "points": 922.08
+    }
    },
    {
     "no": 9,
@@ -92,7 +124,11 @@
      "Trần Lê Mạnh An"
     ],
     "unit": "Đồng Nai",
-    "points": 1800.0
+    "points": 1800.0,
+    "prev": {
+     "rank": 6,
+     "points": 2100.0
+    }
    },
    {
     "no": 10,
@@ -101,7 +137,11 @@
      "Lê Minh Sơn"
     ],
     "unit": "Hải Phòng",
-    "points": 1676.0
+    "points": 1676.0,
+    "prev": {
+     "rank": 5,
+     "points": 2151.0
+    }
    },
    {
     "no": 11,
@@ -110,7 +150,11 @@
      "Nguyễn Đình Đạt"
     ],
     "unit": "Bắc Ninh",
-    "points": 1440.0
+    "points": 1440.0,
+    "prev": {
+     "rank": 9,
+     "points": 1440.0
+    }
    },
    {
     "no": 12,
@@ -119,7 +163,11 @@
      "Nguyễn Tấn Nghĩa"
     ],
     "unit": "TP HCM",
-    "points": 1085.0
+    "points": 1085.0,
+    "prev": {
+     "rank": 12,
+     "points": 1085.0
+    }
    },
    {
     "no": 13,
@@ -128,7 +176,11 @@
      "Lò Triệu Huy"
     ],
     "unit": "Điện Biên",
-    "points": 930.0
+    "points": 930.0,
+    "prev": {
+     "rank": 13,
+     "points": 930.0
+    }
    },
    {
     "no": 14,
@@ -137,7 +189,11 @@
      "Nguyễn Hữu Thịnh"
     ],
     "unit": "Quân Đội",
-    "points": 880.0
+    "points": 880.0,
+    "prev": {
+     "rank": 15,
+     "points": 880.0
+    }
    },
    {
     "no": 15,
@@ -146,7 +202,11 @@
      "Ngô Nhật Khánh"
     ],
     "unit": "TP HCM",
-    "points": 840.0
+    "points": 840.0,
+    "prev": {
+     "rank": 16,
+     "points": 840.0
+    }
    },
    {
     "no": 16,
@@ -155,7 +215,11 @@
      "Nguyễn Hoàng Thái Sơn"
     ],
     "unit": "Bắc Ninh",
-    "points": 604.88
+    "points": 604.88,
+    "prev": {
+     "rank": 17,
+     "points": 604.88
+    }
    },
    {
     "no": 17,
@@ -164,7 +228,11 @@
      "Hồ Minh Toàn"
     ],
     "unit": "Quảng Ngãi",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 18,
+     "points": 600.0
+    }
    },
    {
     "no": 18,
@@ -173,7 +241,11 @@
      "Trần Trung Tín"
     ],
     "unit": "Quân Đội",
-    "points": 501.55
+    "points": 501.55,
+    "prev": {
+     "rank": 11,
+     "points": 1100.0
+    }
    },
    {
     "no": 19,
@@ -182,7 +254,11 @@
      "Hồ Thanh Đại"
     ],
     "unit": "Quảng Ngãi",
-    "points": 490.0
+    "points": 490.0,
+    "prev": {
+     "rank": 19,
+     "points": 490.0
+    }
    },
    {
     "no": 20,
@@ -191,7 +267,11 @@
      "Hoàng Tiến Đạt"
     ],
     "unit": "Hà Nội",
-    "points": 473.9
+    "points": 473.9,
+    "prev": {
+     "rank": 20,
+     "points": 473.9
+    }
    },
    {
     "no": 21,
@@ -200,7 +280,11 @@
      "Đinh Văn Gia Bảo"
     ],
     "unit": "Hưng Yên",
-    "points": 370.0
+    "points": 370.0,
+    "prev": {
+     "rank": 21,
+     "points": 370.0
+    }
    },
    {
     "no": 22,
@@ -209,7 +293,11 @@
      "Nguyễn Lê Thanh Thuận"
     ],
     "unit": "TP HCM",
-    "points": 370.0
+    "points": 370.0,
+    "prev": {
+     "rank": 21,
+     "points": 370.0
+    }
    },
    {
     "no": 23,
@@ -218,7 +306,11 @@
      "Phạm Ngọc Minh"
     ],
     "unit": "TP HCM",
-    "points": 370.0
+    "points": 370.0,
+    "prev": {
+     "rank": 21,
+     "points": 370.0
+    }
    },
    {
     "no": 24,
@@ -227,7 +319,11 @@
      "Nguyễn Quang Minh"
     ],
     "unit": "Ninh Bình",
-    "points": 370.0
+    "points": 370.0,
+    "prev": {
+     "rank": 21,
+     "points": 370.0
+    }
    },
    {
     "no": 25,
@@ -236,7 +332,11 @@
      "Nguyễn Văn Mai"
     ],
     "unit": "Hà Nội",
-    "points": 368.5
+    "points": 368.5,
+    "prev": {
+     "rank": 25,
+     "points": 368.5
+    }
    },
    {
     "no": 26,
@@ -245,7 +345,11 @@
      "Nguyễn Hữu Minh Sơn"
     ],
     "unit": "Hải Phòng",
-    "points": 365.0
+    "points": 365.0,
+    "prev": {
+     "rank": 26,
+     "points": 365.0
+    }
    },
    {
     "no": 27,
@@ -254,7 +358,11 @@
      "Trần Nguyễn Nhật Vũ"
     ],
     "unit": "TT Huế",
-    "points": 288.0
+    "points": 288.0,
+    "prev": {
+     "rank": 27,
+     "points": 288.0
+    }
    },
    {
     "no": 28,
@@ -263,7 +371,11 @@
      "Nguyễn Hữu Hiệp"
     ],
     "unit": "Tuyên Quang",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 28,
+     "points": 250.0
+    }
    },
    {
     "no": 29,
@@ -272,7 +384,11 @@
      "Nguyễn Quốc Nguyên"
     ],
     "unit": "Tây Ninh",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 28,
+     "points": 250.0
+    }
    },
    {
     "no": 30,
@@ -281,7 +397,11 @@
      "Ngô Thanh Hải"
     ],
     "unit": "Hải Phòng",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 28,
+     "points": 250.0
+    }
    },
    {
     "no": 31,
@@ -290,7 +410,8 @@
      "Trần Nguyên Minh Nhật"
     ],
     "unit": "Đồng Nai",
-    "points": 250.0
+    "points": 250.0,
+    "prev": null
    },
    {
     "no": 32,
@@ -299,7 +420,11 @@
      "Dương Đức Vinh"
     ],
     "unit": "Đồng Nai",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 28,
+     "points": 250.0
+    }
    },
    {
     "no": 33,
@@ -308,7 +433,11 @@
      "Đào Đức Thịnh"
     ],
     "unit": "Đồng Tháp",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 28,
+     "points": 250.0
+    }
    },
    {
     "no": 34,
@@ -317,7 +446,11 @@
      "Hà Minh Đức"
     ],
     "unit": "Tuyên Quang",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 28,
+     "points": 250.0
+    }
    },
    {
     "no": 35,
@@ -326,7 +459,11 @@
      "Võ Thành Danh"
     ],
     "unit": "Tây Ninh",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 28,
+     "points": 250.0
+    }
    },
    {
     "no": 36,
@@ -335,7 +472,11 @@
      "Nguyễn Ngọc Hiếu Bằng"
     ],
     "unit": "Hải Phòng",
-    "points": 245.0
+    "points": 245.0,
+    "prev": {
+     "rank": 36,
+     "points": 245.0
+    }
    },
    {
     "no": 37,
@@ -344,7 +485,11 @@
      "Nguyễn Đình Tâm"
     ],
     "unit": "Điện Biên",
-    "points": 245.0
+    "points": 245.0,
+    "prev": {
+     "rank": 36,
+     "points": 245.0
+    }
    },
    {
     "no": 38,
@@ -353,7 +498,11 @@
      "Phạm Đức Thái Dương"
     ],
     "unit": "Hải Phòng",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 38,
+     "points": 240.0
+    }
    },
    {
     "no": 39,
@@ -362,7 +511,11 @@
      "Phạm Bá Tùng"
     ],
     "unit": "Hà Nội",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 38,
+     "points": 240.0
+    }
    },
    {
     "no": 40,
@@ -371,7 +524,11 @@
      "Trần Quang Minh"
     ],
     "unit": "Khánh Hoà",
-    "points": 210.0
+    "points": 210.0,
+    "prev": {
+     "rank": 40,
+     "points": 210.0
+    }
    },
    {
     "no": 41,
@@ -380,7 +537,11 @@
      "Phan Duy Hưng"
     ],
     "unit": "Hà Nội",
-    "points": 180.0
+    "points": 180.0,
+    "prev": {
+     "rank": 41,
+     "points": 180.0
+    }
    },
    {
     "no": 42,
@@ -389,7 +550,11 @@
      "Bùi Nguyễn Hùng Việt"
     ],
     "unit": "Hà Nội",
-    "points": 150.0
+    "points": 150.0,
+    "prev": {
+     "rank": 42,
+     "points": 150.0
+    }
    },
    {
     "no": 43,
@@ -398,7 +563,11 @@
      "Nguyễn Thế Ngọc"
     ],
     "unit": "Hà Nội",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 43,
+     "points": 125.0
+    }
    },
    {
     "no": 44,
@@ -407,7 +576,11 @@
      "Nguyễn Phan Gia Bảo"
     ],
     "unit": "Đồng Nai",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 44,
+     "points": 120.0
+    }
    },
    {
     "no": 45,
@@ -416,7 +589,11 @@
      "Đồng Quang Huy"
     ],
     "unit": "Lâm Đồng",
-    "points": 70.55
+    "points": 70.55,
+    "prev": {
+     "rank": 45,
+     "points": 70.55
+    }
    },
    {
     "no": 46,
@@ -425,7 +602,11 @@
      "Nguyễn Đức Vượng"
     ],
     "unit": "Hà Nội",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 47,
@@ -434,7 +615,11 @@
      "Huỳnh Gia Phước"
     ],
     "unit": "Quân Đội",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 48,
@@ -443,7 +628,11 @@
      "Bùi Nam Dương"
     ],
     "unit": "Thanh Hóa",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 49,
@@ -452,7 +641,11 @@
      "Nguyễn Xuân Nhân"
     ],
     "unit": "Quân Đội",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 50,
@@ -461,7 +654,11 @@
      "Phạm Tấn Tiến"
     ],
     "unit": "Đà Nẵng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 51,
@@ -470,7 +667,11 @@
      "Trần Nguyễn Phước Hải"
     ],
     "unit": "TT Huế",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 52,
@@ -479,7 +680,11 @@
      "Phạm Vũ Thi"
     ],
     "unit": "Ninh Bình",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 53,
@@ -488,7 +693,11 @@
      "Đỗ Thiện Nam"
     ],
     "unit": "Đồng Nai",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 54,
@@ -497,7 +706,11 @@
      "Hồ Bách"
     ],
     "unit": "Khánh Hoà",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 55,
@@ -506,7 +719,11 @@
      "Vũ Văn Nghĩa"
     ],
     "unit": "Đồng Nai",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 56,
@@ -515,7 +732,11 @@
      "Phạm Thạch Hải Anh"
     ],
     "unit": "Đồng Nai",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 57,
@@ -524,7 +745,11 @@
      "Lê Hải Anh"
     ],
     "unit": "Khánh Hoà",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 58,
@@ -533,7 +758,11 @@
      "Nguyễn Minh Hiếu 2005"
     ],
     "unit": "Hà Nội",
-    "points": 31.71
+    "points": 31.71,
+    "prev": {
+     "rank": 58,
+     "points": 31.71
+    }
    },
    {
     "no": 59,
@@ -542,7 +771,11 @@
      "Trương Lê Khánh Nguyên"
     ],
     "unit": "Đồng Nai",
-    "points": 30.5
+    "points": 30.5,
+    "prev": {
+     "rank": 59,
+     "points": 30.5
+    }
    },
    {
     "no": 60,
@@ -551,7 +784,11 @@
      "Nguyễn Đức Hiệp"
     ],
     "unit": "Bắc Ninh",
-    "points": 28.57
+    "points": 28.57,
+    "prev": {
+     "rank": 60,
+     "points": 28.57
+    }
    },
    {
     "no": 61,
@@ -560,7 +797,11 @@
      "Vũ Minh Phúc"
     ],
     "unit": "Hải Phòng",
-    "points": 26.1
+    "points": 26.1,
+    "prev": {
+     "rank": 61,
+     "points": 26.1
+    }
    },
    {
     "no": 62,
@@ -569,7 +810,11 @@
      "Nguyễn Quốc Huy"
     ],
     "unit": "Quân Đội",
-    "points": 25.03
+    "points": 25.03,
+    "prev": {
+     "rank": 62,
+     "points": 25.03
+    }
    },
    {
     "no": 63,
@@ -578,7 +823,11 @@
      "Nguyễn Quốc Bảo"
     ],
     "unit": "Hà Nội",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 63,
+     "points": 15.0
+    }
    },
    {
     "no": 64,
@@ -587,7 +836,11 @@
      "Phạm Hoà Đức"
     ],
     "unit": "Hà Nội",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 63,
+     "points": 15.0
+    }
    },
    {
     "no": 65,
@@ -596,7 +849,11 @@
      "Bùi Anh Khoa"
     ],
     "unit": "Hải Phòng",
-    "points": 7.96
+    "points": 7.96,
+    "prev": {
+     "rank": 65,
+     "points": 7.96
+    }
    },
    {
     "no": 66,
@@ -605,7 +862,8 @@
      "Trần Nguyễn Minh Nhật"
     ],
     "unit": "Đồng Nai",
-    "points": 6.5
+    "points": 6.5,
+    "prev": null
    },
    {
     "no": 67,
@@ -614,7 +872,11 @@
      "Nguyễn Tuấn Anh"
     ],
     "unit": "Bắc Ninh",
-    "points": 4.45
+    "points": 4.45,
+    "prev": {
+     "rank": 67,
+     "points": 4.45
+    }
    },
    {
     "no": 68,
@@ -623,7 +885,11 @@
      "Nguyễn Danh Tiến"
     ],
     "unit": "Hà Nội",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 68,
+     "points": 2.0
+    }
    },
    {
     "no": 69,
@@ -632,7 +898,11 @@
      "Ninh Quang Đức"
     ],
     "unit": "Lào Cai",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 68,
+     "points": 2.0
+    }
    },
    {
     "no": 70,
@@ -641,7 +911,11 @@
      "Nghiêm Đình Đường"
     ],
     "unit": "Bắc Ninh",
-    "points": 1.65
+    "points": 1.65,
+    "prev": {
+     "rank": 70,
+     "points": 1.65
+    }
    },
    {
     "no": 71,
@@ -650,7 +924,11 @@
      "Nguyễn Thế Lâm Sơn"
     ],
     "unit": "Hải Phòng",
-    "points": 1.38
+    "points": 1.38,
+    "prev": {
+     "rank": 71,
+     "points": 1.38
+    }
    },
    {
     "no": 72,
@@ -659,7 +937,11 @@
      "Trần Đình Mạnh"
     ],
     "unit": "Lâm Đồng",
-    "points": 0.78
+    "points": 0.78,
+    "prev": {
+     "rank": 72,
+     "points": 0.78
+    }
    },
    {
     "no": 73,
@@ -668,7 +950,11 @@
      "Nguyễn Hoài Nam"
     ],
     "unit": "Bắc Ninh",
-    "points": 0.2
+    "points": 0.2,
+    "prev": {
+     "rank": 73,
+     "points": 0.2
+    }
    },
    {
     "no": 74,
@@ -677,7 +963,11 @@
      "Đào Vĩnh Hưng"
     ],
     "unit": "Đà Nẵng",
-    "points": 0.2
+    "points": 0.2,
+    "prev": {
+     "rank": 73,
+     "points": 0.2
+    }
    }
   ],
   "ws": [
@@ -688,7 +978,11 @@
      "Nguyễn Thùy Linh"
     ],
     "unit": "Đồng Nai",
-    "points": 4700.0
+    "points": 4700.0,
+    "prev": {
+     "rank": 2,
+     "points": 3498.68
+    }
    },
    {
     "no": 2,
@@ -697,7 +991,11 @@
      "Vũ Thị Trang"
     ],
     "unit": "TP HCM",
-    "points": 3400.0
+    "points": 3400.0,
+    "prev": {
+     "rank": 3,
+     "points": 3400.0
+    }
    },
    {
     "no": 3,
@@ -706,7 +1004,11 @@
      "Nguyễn Thị Thu Huyền"
     ],
     "unit": "Đồng Nai",
-    "points": 2500.0
+    "points": 2500.0,
+    "prev": {
+     "rank": 5,
+     "points": 2107.8
+    }
    },
    {
     "no": 4,
@@ -715,7 +1017,11 @@
      "Lê Ngọc Vân"
     ],
     "unit": "TP HCM",
-    "points": 2450.0
+    "points": 2450.0,
+    "prev": {
+     "rank": 4,
+     "points": 2450.0
+    }
    },
    {
     "no": 5,
@@ -724,7 +1030,11 @@
      "Trần Thị Phương Thúy"
     ],
     "unit": "Bắc Ninh",
-    "points": 2030.63
+    "points": 2030.63,
+    "prev": {
+     "rank": 1,
+     "points": 3530.63
+    }
    },
    {
     "no": 6,
@@ -733,7 +1043,11 @@
      "Hồ Ngọc Trúc Ngân"
     ],
     "unit": "TP HCM",
-    "points": 1880.0
+    "points": 1880.0,
+    "prev": {
+     "rank": 6,
+     "points": 2030.0
+    }
    },
    {
     "no": 7,
@@ -742,7 +1056,11 @@
      "Lê Nguyễn Ngọc Nga"
     ],
     "unit": "TP HCM",
-    "points": 1800.0
+    "points": 1800.0,
+    "prev": {
+     "rank": 8,
+     "points": 1800.0
+    }
    },
    {
     "no": 8,
@@ -751,7 +1069,11 @@
      "Phạm Thị Trúc An"
     ],
     "unit": "Hưng Yên",
-    "points": 1800.0
+    "points": 1800.0,
+    "prev": {
+     "rank": 10,
+     "points": 1440.0
+    }
    },
    {
     "no": 9,
@@ -760,7 +1082,11 @@
      "Ngô Ngọc Minh Châu"
     ],
     "unit": "Đồng Nai",
-    "points": 1470.0
+    "points": 1470.0,
+    "prev": {
+     "rank": 9,
+     "points": 1470.0
+    }
    },
    {
     "no": 10,
@@ -769,7 +1095,11 @@
      "Trần Khánh Huyền"
     ],
     "unit": "Hưng Yên",
-    "points": 1320.0
+    "points": 1320.0,
+    "prev": {
+     "rank": 7,
+     "points": 1860.0
+    }
    },
    {
     "no": 11,
@@ -778,7 +1108,11 @@
      "Trần Thị Ánh"
     ],
     "unit": "Hưng Yên",
-    "points": 1139.5
+    "points": 1139.5,
+    "prev": {
+     "rank": 12,
+     "points": 1139.5
+    }
    },
    {
     "no": 12,
@@ -787,7 +1121,8 @@
      "Nguyễn Thị Tuyết Nhi"
     ],
     "unit": "TP HCM",
-    "points": 965.0
+    "points": 965.0,
+    "prev": null
    },
    {
     "no": 13,
@@ -796,7 +1131,11 @@
      "Phạm Thanh Hằng"
     ],
     "unit": "Bắc Ninh",
-    "points": 929.02
+    "points": 929.02,
+    "prev": {
+     "rank": 14,
+     "points": 929.02
+    }
    },
    {
     "no": 14,
@@ -805,7 +1144,8 @@
      "Vũ Thị Anh Thư"
     ],
     "unit": "TP HCM",
-    "points": 900.0
+    "points": 900.0,
+    "prev": null
    },
    {
     "no": 15,
@@ -814,7 +1154,11 @@
      "Phạm Hoàng Bảo Ngọc"
     ],
     "unit": "Quảng Ngãi",
-    "points": 720.0
+    "points": 720.0,
+    "prev": {
+     "rank": 11,
+     "points": 1320.0
+    }
    },
    {
     "no": 16,
@@ -823,7 +1167,11 @@
      "Lê Thị Linh"
     ],
     "unit": "Đồng Nai",
-    "points": 626.0
+    "points": 626.0,
+    "prev": {
+     "rank": 15,
+     "points": 626.0
+    }
    },
    {
     "no": 17,
@@ -832,7 +1180,11 @@
      "Nguyễn Thị Cẩm Tú"
     ],
     "unit": "Đồng Nai",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 16,
+     "points": 600.0
+    }
    },
    {
     "no": 18,
@@ -841,7 +1193,11 @@
      "Vũ Như Quỳnh"
     ],
     "unit": "Lai Châu",
-    "points": 420.0
+    "points": 420.0,
+    "prev": {
+     "rank": 17,
+     "points": 420.0
+    }
    },
    {
     "no": 19,
@@ -850,7 +1206,11 @@
      "Trần Thuỷ Tiên"
     ],
     "unit": "Hưng Yên",
-    "points": 365.0
+    "points": 365.0,
+    "prev": {
+     "rank": 18,
+     "points": 365.0
+    }
    },
    {
     "no": 20,
@@ -859,7 +1219,11 @@
      "Mai Thị Thanh Ngân"
     ],
     "unit": "Hải Phòng",
-    "points": 270.0
+    "points": 270.0,
+    "prev": {
+     "rank": 19,
+     "points": 270.0
+    }
    },
    {
     "no": 21,
@@ -868,7 +1232,11 @@
      "Nguyễn Thị Hải Yến"
     ],
     "unit": "Hà Nội",
-    "points": 245.0
+    "points": 245.0,
+    "prev": {
+     "rank": 20,
+     "points": 245.0
+    }
    },
    {
     "no": 22,
@@ -877,7 +1245,11 @@
      "Nguyễn Thuỳ Dương"
     ],
     "unit": "Điện Biên",
-    "points": 245.0
+    "points": 245.0,
+    "prev": {
+     "rank": 20,
+     "points": 245.0
+    }
    },
    {
     "no": 23,
@@ -886,7 +1258,11 @@
      "Trần Hồ Bảo Ngọc"
     ],
     "unit": "TT Huế",
-    "points": 245.0
+    "points": 245.0,
+    "prev": {
+     "rank": 20,
+     "points": 245.0
+    }
    },
    {
     "no": 24,
@@ -895,7 +1271,11 @@
      "Đặng Thanh Huyền"
     ],
     "unit": "Hà Nội",
-    "points": 245.0
+    "points": 245.0,
+    "prev": {
+     "rank": 20,
+     "points": 245.0
+    }
    },
    {
     "no": 25,
@@ -904,7 +1284,11 @@
      "Nguyễn Khả Ngân"
     ],
     "unit": "Hưng Yên",
-    "points": 245.0
+    "points": 245.0,
+    "prev": {
+     "rank": 20,
+     "points": 245.0
+    }
    },
    {
     "no": 26,
@@ -913,7 +1297,11 @@
      "Nguyễn Ngọc Khánh Băng"
     ],
     "unit": "Đồng Tháp",
-    "points": 180.0
+    "points": 180.0,
+    "prev": {
+     "rank": 25,
+     "points": 180.0
+    }
    },
    {
     "no": 27,
@@ -922,7 +1310,11 @@
      "Đặng Cao Bảo Hân"
     ],
     "unit": "TT Huế",
-    "points": 180.0
+    "points": 180.0,
+    "prev": {
+     "rank": 25,
+     "points": 180.0
+    }
    },
    {
     "no": 28,
@@ -931,7 +1323,11 @@
      "Bùi Bích Phương"
     ],
     "unit": "Hà Nội",
-    "points": 120.51
+    "points": 120.51,
+    "prev": {
+     "rank": 27,
+     "points": 120.51
+    }
    },
    {
     "no": 29,
@@ -940,7 +1336,11 @@
      "Ngô Phương Linh"
     ],
     "unit": "Hà Nội",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 28,
+     "points": 120.0
+    }
    },
    {
     "no": 30,
@@ -949,7 +1349,11 @@
      "Phạm Phương Thảo"
     ],
     "unit": "Lai Châu",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 28,
+     "points": 120.0
+    }
    },
    {
     "no": 31,
@@ -958,7 +1362,8 @@
      "Nguyễn Thị Tuyết Nhi"
     ],
     "unit": "TP HCM",
-    "points": 90.0
+    "points": 90.0,
+    "prev": null
    },
    {
     "no": 32,
@@ -967,7 +1372,11 @@
      "Cao Nguyễn Hoàng Yến"
     ],
     "unit": "Đồng Tháp",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 31,
+     "points": 60.0
+    }
    },
    {
     "no": 33,
@@ -976,7 +1385,11 @@
      "Nguyễn Thị Bảo Ngọc"
     ],
     "unit": "Hà Nội",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 31,
+     "points": 60.0
+    }
    },
    {
     "no": 34,
@@ -985,7 +1398,11 @@
      "Lý Ngọc Chi"
     ],
     "unit": "Bắc Ninh",
-    "points": 49.0
+    "points": 49.0,
+    "prev": {
+     "rank": 33,
+     "points": 49.0
+    }
    },
    {
     "no": 35,
@@ -994,7 +1411,11 @@
      "Lê Hồng Bảo Ngọc"
     ],
     "unit": "Lâm Đồng",
-    "points": 43.8
+    "points": 43.8,
+    "prev": {
+     "rank": 34,
+     "points": 43.8
+    }
    },
    {
     "no": 36,
@@ -1003,7 +1424,11 @@
      "Phạm Thị Diệu Ly"
     ],
     "unit": "Hưng Yên",
-    "points": 19.5
+    "points": 19.5,
+    "prev": {
+     "rank": 35,
+     "points": 19.5
+    }
    },
    {
     "no": 37,
@@ -1012,7 +1437,11 @@
      "Đinh Thị Khánh Thư"
     ],
     "unit": "Đà Nẵng",
-    "points": 15.57
+    "points": 15.57,
+    "prev": {
+     "rank": 36,
+     "points": 15.57
+    }
    },
    {
     "no": 38,
@@ -1021,7 +1450,11 @@
      "Nguyễn Võ Thái Anh"
     ],
     "unit": "TT Huế",
-    "points": 12.0
+    "points": 12.0,
+    "prev": {
+     "rank": 37,
+     "points": 12.0
+    }
    },
    {
     "no": 39,
@@ -1030,7 +1463,11 @@
      "Nguyễn Thị Ngọc Thúy"
     ],
     "unit": "TP HCM",
-    "points": 10.5
+    "points": 10.5,
+    "prev": {
+     "rank": 38,
+     "points": 10.5
+    }
    },
    {
     "no": 40,
@@ -1039,7 +1476,11 @@
      "Vũ Thị Chinh"
     ],
     "unit": "Hà Nội",
-    "points": 8.75
+    "points": 8.75,
+    "prev": {
+     "rank": 39,
+     "points": 8.75
+    }
    },
    {
     "no": 41,
@@ -1048,7 +1489,11 @@
      "Lê Thu Huyền"
     ],
     "unit": "Hà Nội",
-    "points": 5.55
+    "points": 5.55,
+    "prev": {
+     "rank": 40,
+     "points": 5.55
+    }
    },
    {
     "no": 42,
@@ -1057,7 +1502,11 @@
      "Nguyễn Thị Ngọc Anh"
     ],
     "unit": "Hải Phòng",
-    "points": 2.44
+    "points": 2.44,
+    "prev": {
+     "rank": 41,
+     "points": 2.44
+    }
    },
    {
     "no": 43,
@@ -1066,7 +1515,11 @@
      "Đặng Cao Bảo Ngân"
     ],
     "unit": "TT Huế",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 42,
+     "points": 2.0
+    }
    },
    {
     "no": 44,
@@ -1075,7 +1528,11 @@
      "Nguyễn Thị Ngọc Lan"
     ],
     "unit": "Bắc Ninh",
-    "points": 1.97
+    "points": 1.97,
+    "prev": {
+     "rank": 43,
+     "points": 1.97
+    }
    }
   ],
   "md": [
@@ -1087,7 +1544,11 @@
      "Nguyễn Đình Hoàng"
     ],
     "unit": "Lâm Đồng",
-    "points": 4700.0
+    "points": 4700.0,
+    "prev": {
+     "rank": 1,
+     "points": 4700.0
+    }
    },
    {
     "no": 2,
@@ -1097,7 +1558,11 @@
      "Vũ Đức Lâm"
     ],
     "unit": "Quân Đội",
-    "points": 2750.0
+    "points": 2750.0,
+    "prev": {
+     "rank": 3,
+     "points": 2450.0
+    }
    },
    {
     "no": 3,
@@ -1107,7 +1572,11 @@
      "Nguyễn Xuân Mạnh"
     ],
     "unit": "Hà Nội",
-    "points": 2500.0
+    "points": 2500.0,
+    "prev": {
+     "rank": 2,
+     "points": 2500.0
+    }
    },
    {
     "no": 4,
@@ -1117,7 +1586,11 @@
      "Nguyễn Minh Hiếu (2005)"
     ],
     "unit": "Hà Nội",
-    "points": 2250.0
+    "points": 2250.0,
+    "prev": {
+     "rank": 4,
+     "points": 2250.0
+    }
    },
    {
     "no": 5,
@@ -1127,7 +1600,11 @@
      "Đỗ Tuấn Đức"
     ],
     "unit": "Hà Nội",
-    "points": 1501.0
+    "points": 1501.0,
+    "prev": {
+     "rank": 6,
+     "points": 1501.0
+    }
    },
    {
     "no": 6,
@@ -1137,7 +1614,11 @@
      "Nguyễn Quốc Huy"
     ],
     "unit": "Quân Đội",
-    "points": 1200.0
+    "points": 1200.0,
+    "prev": {
+     "rank": 10,
+     "points": 1200.0
+    }
    },
    {
     "no": 7,
@@ -1147,7 +1628,11 @@
      "Nguyễn Duy Linh"
     ],
     "unit": "Đồng Tháp",
-    "points": 1100.0
+    "points": 1100.0,
+    "prev": {
+     "rank": 24,
+     "points": 500.0
+    }
    },
    {
     "no": 8,
@@ -1157,7 +1642,11 @@
      "Phan Thanh Bình"
     ],
     "unit": "Đồng Tháp",
-    "points": 1100.0
+    "points": 1100.0,
+    "prev": {
+     "rank": 24,
+     "points": 500.0
+    }
    },
    {
     "no": 9,
@@ -1167,7 +1656,11 @@
      "Phạm Văn Hải"
     ],
     "unit": "Bắc Ninh",
-    "points": 1046.0
+    "points": 1046.0,
+    "prev": {
+     "rank": 11,
+     "points": 1046.0
+    }
    },
    {
     "no": 10,
@@ -1177,7 +1670,11 @@
      "Nguyễn Hoàng Thái Sơn"
     ],
     "unit": "Bắc Ninh",
-    "points": 1004.62
+    "points": 1004.62,
+    "prev": {
+     "rank": 12,
+     "points": 1004.62
+    }
    },
    {
     "no": 11,
@@ -1187,7 +1684,11 @@
      "Nguyễn Xuân Minh Trí"
     ],
     "unit": "Hải Phòng",
-    "points": 950.0
+    "points": 950.0,
+    "prev": {
+     "rank": 13,
+     "points": 950.0
+    }
    },
    {
     "no": 12,
@@ -1197,7 +1698,8 @@
      "Nguyễn Danh Tiến"
     ],
     "unit": "Hà Nội",
-    "points": 900.0
+    "points": 900.0,
+    "prev": null
    },
    {
     "no": 13,
@@ -1207,7 +1709,8 @@
      "Nguyễn Văn Mai"
     ],
     "unit": "Hà Nội",
-    "points": 900.0
+    "points": 900.0,
+    "prev": null
    },
    {
     "no": 14,
@@ -1217,7 +1720,11 @@
      "Tạ Văn Tiến"
     ],
     "unit": "Đà Nẵng",
-    "points": 880.0
+    "points": 880.0,
+    "prev": {
+     "rank": 14,
+     "points": 880.0
+    }
    },
    {
     "no": 15,
@@ -1227,7 +1734,11 @@
      "Vũ Mạnh Hải"
     ],
     "unit": "Bắc Ninh",
-    "points": 870.0
+    "points": 870.0,
+    "prev": {
+     "rank": 15,
+     "points": 870.0
+    }
    },
    {
     "no": 16,
@@ -1237,7 +1748,11 @@
      "Phạm Thái Bảo"
     ],
     "unit": "Sơn La",
-    "points": 840.0
+    "points": 840.0,
+    "prev": {
+     "rank": 16,
+     "points": 840.0
+    }
    },
    {
     "no": 17,
@@ -1247,7 +1762,11 @@
      "Phan Tiến Duy"
     ],
     "unit": "TP HCM",
-    "points": 820.0
+    "points": 820.0,
+    "prev": {
+     "rank": 17,
+     "points": 820.0
+    }
    },
    {
     "no": 18,
@@ -1257,7 +1776,11 @@
      "Hồ Trọng Tiến"
     ],
     "unit": "TT Huế",
-    "points": 804.0
+    "points": 804.0,
+    "prev": {
+     "rank": 18,
+     "points": 804.0
+    }
    },
    {
     "no": 19,
@@ -1267,7 +1790,11 @@
      "Nguyễn Hoài Nam"
     ],
     "unit": "Bắc Ninh",
-    "points": 756.0
+    "points": 756.0,
+    "prev": {
+     "rank": 7,
+     "points": 1356.0
+    }
    },
    {
     "no": 20,
@@ -1277,7 +1804,11 @@
      "Đặng Khắc Đăng Khánh"
     ],
     "unit": "TP HCM",
-    "points": 725.0
+    "points": 725.0,
+    "prev": {
+     "rank": 8,
+     "points": 1325.0
+    }
    },
    {
     "no": 21,
@@ -1287,7 +1818,11 @@
      "Lê Đức Cường"
     ],
     "unit": "Lâm Đồng",
-    "points": 692.64
+    "points": 692.64,
+    "prev": {
+     "rank": 19,
+     "points": 692.64
+    }
    },
    {
     "no": 22,
@@ -1297,7 +1832,11 @@
      "Đào Vĩnh Hưng"
     ],
     "unit": "Đà Nẵng",
-    "points": 671.96
+    "points": 671.96,
+    "prev": {
+     "rank": 20,
+     "points": 671.96
+    }
    },
    {
     "no": 23,
@@ -1307,7 +1846,11 @@
      "Nguyễn Trọng Đức Anh"
     ],
     "unit": "Đồng Nai",
-    "points": 660.0
+    "points": 660.0,
+    "prev": {
+     "rank": 21,
+     "points": 660.0
+    }
    },
    {
     "no": 24,
@@ -1317,7 +1860,11 @@
      "Bùi Thành Đạt"
     ],
     "unit": "TP HCM",
-    "points": 610.48
+    "points": 610.48,
+    "prev": {
+     "rank": 5,
+     "points": 1510.48
+    }
    },
    {
     "no": 25,
@@ -1327,7 +1874,11 @@
      "Đặng Lâm Minh Khang"
     ],
     "unit": "TP HCM",
-    "points": 610.0
+    "points": 610.0,
+    "prev": {
+     "rank": 22,
+     "points": 610.0
+    }
    },
    {
     "no": 26,
@@ -1337,7 +1888,11 @@
      "Nguyễn Thế Lâm Sơn"
     ],
     "unit": "Hải Phòng",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 23,
+     "points": 600.0
+    }
    },
    {
     "no": 27,
@@ -1347,7 +1902,11 @@
      "Phạm Đình Nguyên Quang"
     ],
     "unit": "Hưng Yên",
-    "points": 495.0
+    "points": 495.0,
+    "prev": {
+     "rank": 26,
+     "points": 495.0
+    }
    },
    {
     "no": 28,
@@ -1357,7 +1916,11 @@
      "Nguyễn Đức Tú"
     ],
     "unit": "Bắc Ninh",
-    "points": 420.0
+    "points": 420.0,
+    "prev": {
+     "rank": 27,
+     "points": 420.0
+    }
    },
    {
     "no": 29,
@@ -1367,7 +1930,11 @@
      "Thân Văn Khải"
     ],
     "unit": "Bắc Ninh",
-    "points": 375.0
+    "points": 375.0,
+    "prev": {
+     "rank": 28,
+     "points": 375.0
+    }
    },
    {
     "no": 30,
@@ -1377,7 +1944,11 @@
      "Trần Hồng Phát"
     ],
     "unit": "Vĩnh Long",
-    "points": 365.0
+    "points": 365.0,
+    "prev": {
+     "rank": 29,
+     "points": 365.0
+    }
    },
    {
     "no": 31,
@@ -1387,7 +1958,11 @@
      "Phạm Hồng Nam"
     ],
     "unit": "Hà Nội",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 30,
+     "points": 250.0
+    }
    },
    {
     "no": 32,
@@ -1397,7 +1972,11 @@
      "Nguyễn Nhật Tân"
     ],
     "unit": "Đồng Tháp",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 30,
+     "points": 250.0
+    }
    },
    {
     "no": 33,
@@ -1407,7 +1986,11 @@
      "Nguyễn Thế Ngọc"
     ],
     "unit": "Bắc Ninh",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 30,
+     "points": 250.0
+    }
    },
    {
     "no": 34,
@@ -1417,7 +2000,11 @@
      "Nguyễn Minh Hiếu"
     ],
     "unit": "Bắc Ninh",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 33,
+     "points": 240.0
+    }
    },
    {
     "no": 35,
@@ -1427,7 +2014,11 @@
      "Lê Tuấn Khôi"
     ],
     "unit": "Hà Nội",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 33,
+     "points": 240.0
+    }
    },
    {
     "no": 36,
@@ -1437,7 +2028,11 @@
      "Đinh Tùng Lâm"
     ],
     "unit": "Ninh Bình",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 33,
+     "points": 240.0
+    }
    },
    {
     "no": 37,
@@ -1447,7 +2042,11 @@
      "Đỗ Ngọc Bảo"
     ],
     "unit": "Đà Nẵng",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 33,
+     "points": 240.0
+    }
    },
    {
     "no": 38,
@@ -1457,7 +2056,11 @@
      "Trần Quang Nhân"
     ],
     "unit": "Hà Nội",
-    "points": 210.0
+    "points": 210.0,
+    "prev": {
+     "rank": 37,
+     "points": 210.0
+    }
    },
    {
     "no": 39,
@@ -1467,7 +2070,11 @@
      "Vũ Văn Nghĩa"
     ],
     "unit": "Đồng Nai",
-    "points": 180.0
+    "points": 180.0,
+    "prev": {
+     "rank": 38,
+     "points": 180.0
+    }
    },
    {
     "no": 40,
@@ -1477,7 +2084,11 @@
      "Nguyễn Xuân Hưng"
     ],
     "unit": "Lâm Đồng",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 39,
+     "points": 125.0
+    }
    },
    {
     "no": 41,
@@ -1487,7 +2098,11 @@
      "Nguyễn Đặng Anh Khoa"
     ],
     "unit": "Đà Nẵng",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 39,
+     "points": 125.0
+    }
    },
    {
     "no": 42,
@@ -1497,7 +2112,11 @@
      "Nguyễn Quang Duy"
     ],
     "unit": "Đồng Nai",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 39,
+     "points": 125.0
+    }
    },
    {
     "no": 43,
@@ -1507,7 +2126,11 @@
      "Đỗ Ngọc Bảo"
     ],
     "unit": "Đà Nẵng",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 39,
+     "points": 125.0
+    }
    },
    {
     "no": 44,
@@ -1517,7 +2140,11 @@
      "Nguyễn Trọng Đức Anh"
     ],
     "unit": "Đồng Nai",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 43,
+     "points": 120.0
+    }
    },
    {
     "no": 45,
@@ -1527,7 +2154,11 @@
      "Trần Công Minh"
     ],
     "unit": "Hà Nội",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 43,
+     "points": 120.0
+    }
    },
    {
     "no": 46,
@@ -1537,7 +2168,11 @@
      "Nguyễn Mạnh Toàn"
     ],
     "unit": "Lâm Đồng",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 43,
+     "points": 120.0
+    }
    },
    {
     "no": 47,
@@ -1547,7 +2182,11 @@
      "Đoàn Hải Vương Đạo"
     ],
     "unit": "Quân Đội",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 43,
+     "points": 120.0
+    }
    },
    {
     "no": 48,
@@ -1557,7 +2196,11 @@
      "Nguyễn Lê Thanh Thuận"
     ],
     "unit": "TP HCM",
-    "points": 90.0
+    "points": 90.0,
+    "prev": {
+     "rank": 47,
+     "points": 90.0
+    }
    },
    {
     "no": 49,
@@ -1567,7 +2210,11 @@
      "Vũ Đức Lâm"
     ],
     "unit": "Quân Đội",
-    "points": 82.27
+    "points": 82.27,
+    "prev": {
+     "rank": 48,
+     "points": 82.27
+    }
    },
    {
     "no": 50,
@@ -1577,7 +2224,11 @@
      "Nghiêm Đình Đường"
     ],
     "unit": "Bắc Ninh",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 51,
@@ -1587,7 +2238,11 @@
      "Đào Đức Thuận"
     ],
     "unit": "Đồng Tháp",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 52,
@@ -1597,7 +2252,11 @@
      "Phạm Việt Anh"
     ],
     "unit": "Hải Phòng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 53,
@@ -1607,7 +2266,11 @@
      "Đỗ Hải Phong"
     ],
     "unit": "Hưng Yên",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 54,
@@ -1617,7 +2280,11 @@
      "Võ Huy Hải Anh"
     ],
     "unit": "Lâm Đồng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 55,
@@ -1627,7 +2294,11 @@
      "Nguyễn Lê Minh Khôi"
     ],
     "unit": "Đồng Tháp",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 56,
@@ -1637,7 +2308,11 @@
      "Trần Việt Phú"
     ],
     "unit": "Điện Biên",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 57,
@@ -1647,7 +2322,11 @@
      "Phạm Ngọc Sơn Tùng"
     ],
     "unit": "Lai Châu",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 58,
@@ -1657,7 +2336,11 @@
      "Đỗ Nguyễn Hoàng Bách"
     ],
     "unit": "Đồng Nai",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 59,
@@ -1667,7 +2350,11 @@
      "Lê Văn Dương"
     ],
     "unit": "Thanh Hóa",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 60,
@@ -1677,7 +2364,11 @@
      "Nguyễn Thọ Hoàng Việt"
     ],
     "unit": "TP HCM",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 61,
@@ -1687,7 +2378,11 @@
      "Trần Phú Hải"
     ],
     "unit": "Hải Phòng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 62,
@@ -1697,7 +2392,11 @@
      "Trần Trường Thịnh"
     ],
     "unit": "Vĩnh Long",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 63,
@@ -1707,7 +2406,11 @@
      "Tô Huỳnh Nhật Ký"
     ],
     "unit": "Đồng Tháp",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 49,
+     "points": 60.0
+    }
    },
    {
     "no": 64,
@@ -1717,7 +2420,11 @@
      "Nguyễn Xuân Minh Trí"
     ],
     "unit": "Hải Phòng",
-    "points": 41.0
+    "points": 41.0,
+    "prev": {
+     "rank": 63,
+     "points": 41.0
+    }
    },
    {
     "no": 65,
@@ -1727,7 +2434,11 @@
      "Thân Văn Khải"
     ],
     "unit": "Bắc Ninh",
-    "points": 25.0
+    "points": 25.0,
+    "prev": {
+     "rank": 64,
+     "points": 25.0
+    }
    },
    {
     "no": 66,
@@ -1737,7 +2448,11 @@
      "Lê Minh Sơn"
     ],
     "unit": "Hải Phòng",
-    "points": 23.0
+    "points": 23.0,
+    "prev": {
+     "rank": 65,
+     "points": 23.0
+    }
    },
    {
     "no": 67,
@@ -1747,7 +2462,11 @@
      "Vũ Đức Lâm"
     ],
     "unit": "Quân Đội",
-    "points": 16.5
+    "points": 16.5,
+    "prev": {
+     "rank": 66,
+     "points": 16.5
+    }
    },
    {
     "no": 68,
@@ -1757,7 +2476,11 @@
      "Vũ Minh Phúc"
     ],
     "unit": "Hải Phòng",
-    "points": 9.42
+    "points": 9.42,
+    "prev": {
+     "rank": 67,
+     "points": 9.42
+    }
    },
    {
     "no": 69,
@@ -1767,7 +2490,11 @@
      "Ninh Quang Đức"
     ],
     "unit": "Lào Cai",
-    "points": 9.4
+    "points": 9.4,
+    "prev": {
+     "rank": 68,
+     "points": 9.4
+    }
    },
    {
     "no": 70,
@@ -1777,7 +2504,11 @@
      "Đỗ Nguyễn Hoàng Bách"
     ],
     "unit": "Đồng Nai",
-    "points": 7.0
+    "points": 7.0,
+    "prev": {
+     "rank": 69,
+     "points": 7.0
+    }
    },
    {
     "no": 71,
@@ -1787,7 +2518,11 @@
      "Nguyễn Thiên Lộc"
     ],
     "unit": "TP HCM",
-    "points": 7.0
+    "points": 7.0,
+    "prev": {
+     "rank": 69,
+     "points": 7.0
+    }
    },
    {
     "no": 72,
@@ -1797,7 +2532,11 @@
      "Hoàng Anh Minh"
     ],
     "unit": "Lâm Đồng",
-    "points": 3.5
+    "points": 3.5,
+    "prev": {
+     "rank": 71,
+     "points": 3.5
+    }
    },
    {
     "no": 73,
@@ -1807,7 +2546,11 @@
      "Trần Hoàng Kha"
     ],
     "unit": "TP HCM",
-    "points": 3.5
+    "points": 3.5,
+    "prev": {
+     "rank": 71,
+     "points": 3.5
+    }
    },
    {
     "no": 74,
@@ -1817,7 +2560,11 @@
      "Phạm Văn Trường"
     ],
     "unit": "Hà Nội",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 9,
+     "points": 1202.0
+    }
    },
    {
     "no": 75,
@@ -1827,7 +2574,11 @@
      "Nguyễn Xuân Mạnh"
     ],
     "unit": "Hà Nội",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 73,
+     "points": 2.0
+    }
    },
    {
     "no": 76,
@@ -1837,7 +2588,11 @@
      "Lê Đức Phát"
     ],
     "unit": "Quân Đội",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 73,
+     "points": 2.0
+    }
    },
    {
     "no": 77,
@@ -1847,7 +2602,11 @@
      "Nguyễn Danh Tiến"
     ],
     "unit": "Hà Nội",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 73,
+     "points": 2.0
+    }
    },
    {
     "no": 78,
@@ -1857,7 +2616,11 @@
      "Nghiêm Việt Trung"
     ],
     "unit": "Bắc Ninh",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 73,
+     "points": 2.0
+    }
    },
    {
     "no": 79,
@@ -1867,7 +2630,11 @@
      "Nguyễn Xuân Hưng"
     ],
     "unit": "Lâm Đồng",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 73,
+     "points": 2.0
+    }
    },
    {
     "no": 80,
@@ -1877,7 +2644,11 @@
      "Nguyễn Xuân Hưng"
     ],
     "unit": "Lâm Đồng",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 73,
+     "points": 2.0
+    }
    },
    {
     "no": 81,
@@ -1887,7 +2658,11 @@
      "Trần Quốc Khánh"
     ],
     "unit": "Bắc Ninh",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 73,
+     "points": 2.0
+    }
    },
    {
     "no": 82,
@@ -1897,7 +2672,11 @@
      "Nguyễn Tất Duy Lợi"
     ],
     "unit": "Lâm Đồng",
-    "points": 1.03
+    "points": 1.03,
+    "prev": {
+     "rank": 80,
+     "points": 1.03
+    }
    },
    {
     "no": 83,
@@ -1907,7 +2686,11 @@
      "Vũ Minh Phúc"
     ],
     "unit": "Hải Phòng",
-    "points": 0.37
+    "points": 0.37,
+    "prev": {
+     "rank": 81,
+     "points": 0.37
+    }
    },
    {
     "no": 84,
@@ -1917,7 +2700,11 @@
      "Trần Quốc Khánh"
     ],
     "unit": "Bắc Ninh",
-    "points": 0.28
+    "points": 0.28,
+    "prev": {
+     "rank": 82,
+     "points": 0.28
+    }
    },
    {
     "no": 85,
@@ -1927,7 +2714,11 @@
      "Trần Quốc Khánh"
     ],
     "unit": "Bắc Ninh",
-    "points": 0.2
+    "points": 0.2,
+    "prev": {
+     "rank": 83,
+     "points": 0.2
+    }
    }
   ],
   "wd": [
@@ -1939,7 +2730,11 @@
      "Vũ Thị Chinh"
     ],
     "unit": "Hà Nội",
-    "points": 3886.98
+    "points": 3886.98,
+    "prev": {
+     "rank": 2,
+     "points": 3586.98
+    }
    },
    {
     "no": 2,
@@ -1949,7 +2744,11 @@
      "Phạm Thị Khánh"
     ],
     "unit": "Hưng Yên",
-    "points": 3700.0
+    "points": 3700.0,
+    "prev": {
+     "rank": 1,
+     "points": 4000.0
+    }
    },
    {
     "no": 3,
@@ -1959,7 +2758,11 @@
      "Đỗ Thị Phương Mai"
     ],
     "unit": "Đồng Nai",
-    "points": 2500.0
+    "points": 2500.0,
+    "prev": {
+     "rank": 3,
+     "points": 2800.0
+    }
    },
    {
     "no": 4,
@@ -1969,7 +2772,11 @@
      "Nguyễn Thuỵ Kim Hằng"
     ],
     "unit": "TP HCM",
-    "points": 2150.0
+    "points": 2150.0,
+    "prev": {
+     "rank": 5,
+     "points": 2150.0
+    }
    },
    {
     "no": 5,
@@ -1979,7 +2786,11 @@
      "Nguyễn Thị Thảo Ly"
     ],
     "unit": "Hà Nội",
-    "points": 2100.0
+    "points": 2100.0,
+    "prev": {
+     "rank": 7,
+     "points": 1800.0
+    }
    },
    {
     "no": 6,
@@ -1989,7 +2800,11 @@
      "Nguyễn Thị Ngọc Lan"
     ],
     "unit": "Bắc Ninh",
-    "points": 1885.19
+    "points": 1885.19,
+    "prev": {
+     "rank": 4,
+     "points": 2785.19
+    }
    },
    {
     "no": 7,
@@ -1999,7 +2814,11 @@
      "Trần Thị Ánh"
     ],
     "unit": "Hưng Yên",
-    "points": 1801.18
+    "points": 1801.18,
+    "prev": {
+     "rank": 10,
+     "points": 901.18
+    }
    },
    {
     "no": 8,
@@ -2009,7 +2828,11 @@
      "Nguyễn Thị Ngọc Thuý"
     ],
     "unit": "Đồng Nai",
-    "points": 1550.0
+    "points": 1550.0,
+    "prev": {
+     "rank": 5,
+     "points": 2150.0
+    }
    },
    {
     "no": 9,
@@ -2019,7 +2842,11 @@
      "Ngô Thục Trân"
     ],
     "unit": "TP HCM",
-    "points": 1320.0
+    "points": 1320.0,
+    "prev": {
+     "rank": 12,
+     "points": 720.0
+    }
    },
    {
     "no": 10,
@@ -2029,7 +2856,11 @@
      "Lương Nguyễn Khánh Ngọc"
     ],
     "unit": "Lâm Đồng",
-    "points": 950.0
+    "points": 950.0,
+    "prev": {
+     "rank": 9,
+     "points": 950.0
+    }
    },
    {
     "no": 11,
@@ -2039,7 +2870,11 @@
      "Nguyễn Vũ Ngọc Trân"
     ],
     "unit": "Lâm Đồng",
-    "points": 881.01
+    "points": 881.01,
+    "prev": {
+     "rank": 8,
+     "points": 1356.01
+    }
    },
    {
     "no": 12,
@@ -2049,7 +2884,11 @@
      "Nguyễn Hải Hà"
     ],
     "unit": "Hải Phòng",
-    "points": 850.0
+    "points": 850.0,
+    "prev": {
+     "rank": 27,
+     "points": 250.0
+    }
    },
    {
     "no": 13,
@@ -2059,7 +2898,11 @@
      "Nguyễn Duy Ngọc Anh"
     ],
     "unit": "Lâm Đồng",
-    "points": 840.0
+    "points": 840.0,
+    "prev": {
+     "rank": 11,
+     "points": 840.0
+    }
    },
    {
     "no": 14,
@@ -2069,7 +2912,11 @@
      "Đinh Thị Khánh Thư"
     ],
     "unit": "Đà Nẵng",
-    "points": 663.69
+    "points": 663.69,
+    "prev": {
+     "rank": 13,
+     "points": 663.69
+    }
    },
    {
     "no": 15,
@@ -2079,7 +2926,11 @@
      "Nguyễn Thị Mỹ Duyên"
     ],
     "unit": "Hưng Yên",
-    "points": 630.0
+    "points": 630.0,
+    "prev": {
+     "rank": 14,
+     "points": 630.0
+    }
    },
    {
     "no": 16,
@@ -2089,7 +2940,11 @@
      "Đặng Cao Bảo Hân"
     ],
     "unit": "TT Huế",
-    "points": 615.0
+    "points": 615.0,
+    "prev": {
+     "rank": 15,
+     "points": 615.0
+    }
    },
    {
     "no": 17,
@@ -2099,7 +2954,11 @@
      "Vũ Thị Hoa"
     ],
     "unit": "Bắc Ninh",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 16,
+     "points": 600.0
+    }
    },
    {
     "no": 18,
@@ -2109,7 +2968,11 @@
      "Trần Quỳnh Ngọc"
     ],
     "unit": "Đồng Tháp",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 16,
+     "points": 600.0
+    }
    },
    {
     "no": 19,
@@ -2119,7 +2982,11 @@
      "Trương Gia Hân"
     ],
     "unit": "Đồng Tháp",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 16,
+     "points": 600.0
+    }
    },
    {
     "no": 20,
@@ -2129,7 +2996,11 @@
      "Mai Thị Thanh Ngân"
     ],
     "unit": "Hải Phòng",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 16,
+     "points": 600.0
+    }
    },
    {
     "no": 21,
@@ -2139,7 +3010,11 @@
      "Phạm Thị Huyền Trân"
     ],
     "unit": "Đồng Tháp",
-    "points": 520.0
+    "points": 520.0,
+    "prev": {
+     "rank": 20,
+     "points": 520.0
+    }
    },
    {
     "no": 22,
@@ -2149,7 +3024,11 @@
      "Phạm Thị Hương"
     ],
     "unit": "Hưng Yên",
-    "points": 447.0
+    "points": 447.0,
+    "prev": {
+     "rank": 21,
+     "points": 447.0
+    }
    },
    {
     "no": 23,
@@ -2159,7 +3038,11 @@
      "Nguyễn Bảo Ngọc"
     ],
     "unit": "Bắc Ninh",
-    "points": 360.0
+    "points": 360.0,
+    "prev": {
+     "rank": 22,
+     "points": 360.0
+    }
    },
    {
     "no": 24,
@@ -2169,7 +3052,11 @@
      "Trần Vân Như"
     ],
     "unit": "Vĩnh Long",
-    "points": 330.0
+    "points": 330.0,
+    "prev": {
+     "rank": 23,
+     "points": 330.0
+    }
    },
    {
     "no": 25,
@@ -2179,7 +3066,11 @@
      "Phan Thuỳ Trang"
     ],
     "unit": "Bắc Ninh",
-    "points": 300.0
+    "points": 300.0,
+    "prev": {
+     "rank": 24,
+     "points": 300.0
+    }
    },
    {
     "no": 26,
@@ -2189,7 +3080,11 @@
      "Ngô Vũ Bảo Hân"
     ],
     "unit": "Bắc Ninh",
-    "points": 300.0
+    "points": 300.0,
+    "prev": {
+     "rank": 24,
+     "points": 300.0
+    }
    },
    {
     "no": 27,
@@ -2199,7 +3094,11 @@
      "Nguyễn Thị Giang"
     ],
     "unit": "Hải Phòng",
-    "points": 277.5
+    "points": 277.5,
+    "prev": {
+     "rank": 26,
+     "points": 277.5
+    }
    },
    {
     "no": 28,
@@ -2209,7 +3108,11 @@
      "Nguyễn Thị Thu Huyền"
     ],
     "unit": "Đồng Nai",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 27,
+     "points": 250.0
+    }
    },
    {
     "no": 29,
@@ -2219,7 +3122,11 @@
      "Nguyễn Kim Hằng"
     ],
     "unit": "Lâm Đồng",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 29,
+     "points": 240.0
+    }
    },
    {
     "no": 30,
@@ -2229,7 +3136,11 @@
      "Đinh Gia Linh"
     ],
     "unit": "Hải Phòng",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 29,
+     "points": 240.0
+    }
    },
    {
     "no": 31,
@@ -2239,7 +3150,11 @@
      "Trần Thị Huyền"
     ],
     "unit": "Thanh Hóa",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 29,
+     "points": 240.0
+    }
    },
    {
     "no": 32,
@@ -2249,7 +3164,11 @@
      "Nguyễn Quỳnh Mai"
     ],
     "unit": "Bắc Ninh",
-    "points": 180.0
+    "points": 180.0,
+    "prev": {
+     "rank": 32,
+     "points": 180.0
+    }
    },
    {
     "no": 33,
@@ -2259,7 +3178,11 @@
      "Phạm Thị Sơn Ca"
     ],
     "unit": "Đồng Nai",
-    "points": 150.0
+    "points": 150.0,
+    "prev": {
+     "rank": 33,
+     "points": 150.0
+    }
    },
    {
     "no": 34,
@@ -2269,7 +3192,11 @@
      "Thạch Thảo Ngân"
     ],
     "unit": "Vĩnh Long",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 34,
+     "points": 125.0
+    }
    },
    {
     "no": 35,
@@ -2279,7 +3206,11 @@
      "Nguyễn Quỳnh Mai"
     ],
     "unit": "Bắc Ninh",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 34,
+     "points": 125.0
+    }
    },
    {
     "no": 36,
@@ -2289,7 +3220,11 @@
      "Phan Thị Trang"
     ],
     "unit": "Thái Nguyên",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 34,
+     "points": 125.0
+    }
    },
    {
     "no": 37,
@@ -2299,7 +3234,11 @@
      "Trương Gian Hân"
     ],
     "unit": "Đồng Tháp",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 34,
+     "points": 125.0
+    }
    },
    {
     "no": 38,
@@ -2309,7 +3248,11 @@
      "Trần Phương Thảo"
     ],
     "unit": "Hưng Yên",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 34,
+     "points": 125.0
+    }
    },
    {
     "no": 39,
@@ -2319,7 +3262,11 @@
      "Phạm Thanh Hằng"
     ],
     "unit": "Bắc Ninh",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 39,
+     "points": 120.0
+    }
    },
    {
     "no": 40,
@@ -2329,7 +3276,11 @@
      "Phạm Thị Sơn Ca"
     ],
     "unit": "Đồng Nai",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 39,
+     "points": 120.0
+    }
    },
    {
     "no": 41,
@@ -2339,7 +3290,11 @@
      "Nguyễn Ngọc Minh Thư"
     ],
     "unit": "Đồng Tháp",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 39,
+     "points": 120.0
+    }
    },
    {
     "no": 42,
@@ -2349,7 +3304,11 @@
      "Đinh Thị Khánh Thư"
     ],
     "unit": "Đà Nẵng",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 39,
+     "points": 120.0
+    }
    },
    {
     "no": 43,
@@ -2359,7 +3318,11 @@
      "Trần Lê Bảo Lam"
     ],
     "unit": "Quảng Trị",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 39,
+     "points": 120.0
+    }
    },
    {
     "no": 44,
@@ -2369,7 +3332,11 @@
      "Trần Thảo An"
     ],
     "unit": "Đồng Nai",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 39,
+     "points": 120.0
+    }
    },
    {
     "no": 45,
@@ -2379,7 +3346,11 @@
      "Nguyễn Ngọc Khánh Băng"
     ],
     "unit": "Đồng Tháp",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 39,
+     "points": 120.0
+    }
    },
    {
     "no": 46,
@@ -2389,7 +3360,11 @@
      "Trần Ngọc Quỳnh"
     ],
     "unit": "Đồng Tháp",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 47,
@@ -2399,7 +3374,11 @@
      "Vi Thị Hồng Duyên"
     ],
     "unit": "Thanh Hóa",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 48,
@@ -2409,7 +3388,11 @@
      "Đỗ Hà Phương"
     ],
     "unit": "Hà Nội",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 49,
@@ -2419,7 +3402,11 @@
      "Nguyễn Minh Khuê"
     ],
     "unit": "Hải Phòng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 50,
@@ -2429,7 +3416,11 @@
      "Phan Thị Anh Thơ"
     ],
     "unit": "Đà Nẵng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 51,
@@ -2439,7 +3430,11 @@
      "Trần Gia Linh"
     ],
     "unit": "Điện Biên",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 52,
@@ -2449,7 +3444,11 @@
      "Đào Ngọc Phương Vy"
     ],
     "unit": "Đồng Tháp",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 53,
@@ -2459,7 +3458,11 @@
      "Tống Huỳnh Bảo Ngọc"
     ],
     "unit": "Vĩnh Long",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 46,
+     "points": 60.0
+    }
    },
    {
     "no": 54,
@@ -2469,7 +3472,11 @@
      "Đỗ Thị Phương Mai"
     ],
     "unit": "Đồng Nai",
-    "points": 51.41
+    "points": 51.41,
+    "prev": {
+     "rank": 54,
+     "points": 51.41
+    }
    },
    {
     "no": 55,
@@ -2479,7 +3486,11 @@
      "Lê Ngọc Vân"
     ],
     "unit": "TP HCM",
-    "points": 28.97
+    "points": 28.97,
+    "prev": {
+     "rank": 55,
+     "points": 28.97
+    }
    },
    {
     "no": 56,
@@ -2489,7 +3500,11 @@
      "Nguyễn Thị Ngọc Anh"
     ],
     "unit": "Hải Phòng",
-    "points": 17.87
+    "points": 17.87,
+    "prev": {
+     "rank": 56,
+     "points": 17.87
+    }
    },
    {
     "no": 57,
@@ -2499,7 +3514,11 @@
      "Lê Ngọc Vân"
     ],
     "unit": "TP HCM",
-    "points": 17.66
+    "points": 17.66,
+    "prev": {
+     "rank": 57,
+     "points": 17.66
+    }
    },
    {
     "no": 58,
@@ -2509,7 +3528,11 @@
      "Nguyễn Thị Ngọc Thuý"
     ],
     "unit": "Đồng Nai",
-    "points": 16.6
+    "points": 16.6,
+    "prev": {
+     "rank": 58,
+     "points": 16.6
+    }
    },
    {
     "no": 59,
@@ -2519,7 +3542,11 @@
      "Vũ Thị Hoa"
     ],
     "unit": "Bắc Ninh",
-    "points": 16.5
+    "points": 16.5,
+    "prev": {
+     "rank": 59,
+     "points": 16.5
+    }
    },
    {
     "no": 60,
@@ -2529,7 +3556,11 @@
      "Phạm Thị Trúc An"
     ],
     "unit": "Hưng Yên",
-    "points": 16.5
+    "points": 16.5,
+    "prev": {
+     "rank": 59,
+     "points": 16.5
+    }
    },
    {
     "no": 61,
@@ -2539,7 +3570,11 @@
      "Nguyễn Vũ Ngọc Trân"
     ],
     "unit": "Lâm Đồng",
-    "points": 11.03
+    "points": 11.03,
+    "prev": {
+     "rank": 61,
+     "points": 11.03
+    }
    },
    {
     "no": 62,
@@ -2549,7 +3584,11 @@
      "Nguyễn Thuỵ Kim Hằng"
     ],
     "unit": "TP HCM",
-    "points": 5.06
+    "points": 5.06,
+    "prev": {
+     "rank": 62,
+     "points": 5.06
+    }
    },
    {
     "no": 63,
@@ -2559,7 +3598,11 @@
      "Nguyễn Thị Thảo Ly"
     ],
     "unit": "Hà Nội",
-    "points": 3.9
+    "points": 3.9,
+    "prev": {
+     "rank": 63,
+     "points": 3.9
+    }
    },
    {
     "no": 64,
@@ -2569,7 +3612,11 @@
      "Nguyễn Thùy Linh"
     ],
     "unit": "Đồng Nai",
-    "points": 3.77
+    "points": 3.77,
+    "prev": {
+     "rank": 64,
+     "points": 3.77
+    }
    },
    {
     "no": 65,
@@ -2579,7 +3626,11 @@
      "Nguyễn Bảo Ngọc"
     ],
     "unit": "Bắc Ninh",
-    "points": 2.1
+    "points": 2.1,
+    "prev": {
+     "rank": 65,
+     "points": 2.1
+    }
    },
    {
     "no": 66,
@@ -2589,7 +3640,11 @@
      "Lê Thu Huyền"
     ],
     "unit": "Hà Nội",
-    "points": 1.3
+    "points": 1.3,
+    "prev": {
+     "rank": 66,
+     "points": 1.3
+    }
    }
   ],
   "xd": [
@@ -2601,7 +3656,11 @@
      "Thân Vân Anh"
     ],
     "unit": "Bắc Ninh",
-    "points": 3800.0
+    "points": 3800.0,
+    "prev": {
+     "rank": 1,
+     "points": 4100.0
+    }
    },
    {
     "no": 2,
@@ -2611,7 +3670,11 @@
      "Lương Nguyễn Khánh Ngọc"
     ],
     "unit": "Lâm Đồng",
-    "points": 3450.0
+    "points": 3450.0,
+    "prev": {
+     "rank": 2,
+     "points": 3750.0
+    }
    },
    {
     "no": 3,
@@ -2621,7 +3684,11 @@
      "Bùi Bích Phương"
     ],
     "unit": "Hà Nội",
-    "points": 3350.0
+    "points": 3350.0,
+    "prev": {
+     "rank": 3,
+     "points": 3050.0
+    }
    },
    {
     "no": 4,
@@ -2631,7 +3698,11 @@
      "Vũ Thị Chinh"
     ],
     "unit": "Hà Nội",
-    "points": 2800.0
+    "points": 2800.0,
+    "prev": {
+     "rank": 4,
+     "points": 2500.0
+    }
    },
    {
     "no": 5,
@@ -2641,7 +3712,11 @@
      "Nguyễn Vũ Ngọc Trân"
     ],
     "unit": "Lâm Đồng",
-    "points": 2150.0
+    "points": 2150.0,
+    "prev": {
+     "rank": 5,
+     "points": 2450.0
+    }
    },
    {
     "no": 6,
@@ -2651,7 +3726,11 @@
      "Nguyễn Thị Kim Ngân"
     ],
     "unit": "TP HCM",
-    "points": 2084.5
+    "points": 2084.5,
+    "prev": {
+     "rank": 6,
+     "points": 1784.5
+    }
    },
    {
     "no": 7,
@@ -2661,7 +3740,11 @@
      "Nguyễn Hải Hà"
     ],
     "unit": "Hải Phòng",
-    "points": 1336.81
+    "points": 1336.81,
+    "prev": {
+     "rank": 8,
+     "points": 1336.81
+    }
    },
    {
     "no": 8,
@@ -2671,7 +3754,11 @@
      "Nguyễn Thị Kim Ngân"
     ],
     "unit": "TP HCM",
-    "points": 1050.0
+    "points": 1050.0,
+    "prev": {
+     "rank": 9,
+     "points": 1050.0
+    }
    },
    {
     "no": 9,
@@ -2681,7 +3768,11 @@
      "Trần Thị Linh Giang"
     ],
     "unit": "Quảng Trị",
-    "points": 950.0
+    "points": 950.0,
+    "prev": {
+     "rank": 7,
+     "points": 1550.0
+    }
    },
    {
     "no": 10,
@@ -2691,7 +3782,11 @@
      "Đỗ Thị Phương Mai"
     ],
     "unit": "Đồng Nai",
-    "points": 950.0
+    "points": 950.0,
+    "prev": {
+     "rank": 10,
+     "points": 950.0
+    }
    },
    {
     "no": 11,
@@ -2701,7 +3796,11 @@
      "Nguyễn Hoàng Thiên Kim"
     ],
     "unit": "Đồng Nai",
-    "points": 791.0
+    "points": 791.0,
+    "prev": {
+     "rank": 11,
+     "points": 791.0
+    }
    },
    {
     "no": 12,
@@ -2711,7 +3810,11 @@
      "Nguyễn Thuỵ Kim Hằng"
     ],
     "unit": "TP HCM",
-    "points": 750.0
+    "points": 750.0,
+    "prev": {
+     "rank": 12,
+     "points": 750.0
+    }
    },
    {
     "no": 13,
@@ -2721,7 +3824,11 @@
      "Nguyễn Thị Phương Hà"
     ],
     "unit": "Đà Nẵng",
-    "points": 672.26
+    "points": 672.26,
+    "prev": {
+     "rank": 13,
+     "points": 672.26
+    }
    },
    {
     "no": 14,
@@ -2731,7 +3838,11 @@
      "Nguyễn Võ Thái Anh"
     ],
     "unit": "TT Huế",
-    "points": 610.0
+    "points": 610.0,
+    "prev": {
+     "rank": 14,
+     "points": 610.0
+    }
    },
    {
     "no": 15,
@@ -2741,7 +3852,11 @@
      "Nguyễn Thuỵ Kim Hằng"
     ],
     "unit": "TP HCM",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 15,
+     "points": 600.0
+    }
    },
    {
     "no": 16,
@@ -2751,7 +3866,11 @@
      "Phạm Thị Huyền Trân"
     ],
     "unit": "Đồng Tháp",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 15,
+     "points": 600.0
+    }
    },
    {
     "no": 17,
@@ -2761,7 +3880,11 @@
      "Nguyễn Thị Ngọc Lan"
     ],
     "unit": "Bắc Ninh",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 15,
+     "points": 600.0
+    }
    },
    {
     "no": 18,
@@ -2771,7 +3894,11 @@
      "Nguyễn Thị Ngọc Anh"
     ],
     "unit": "Hải Phòng",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 15,
+     "points": 600.0
+    }
    },
    {
     "no": 19,
@@ -2781,7 +3908,11 @@
      "Nguyễn Thanh Nhã"
     ],
     "unit": "Đồng Tháp",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 15,
+     "points": 600.0
+    }
    },
    {
     "no": 20,
@@ -2791,7 +3922,11 @@
      "Hoàng Thị Ngọc Anh"
     ],
     "unit": "Bắc Ninh",
-    "points": 600.0
+    "points": 600.0,
+    "prev": {
+     "rank": 15,
+     "points": 600.0
+    }
    },
    {
     "no": 21,
@@ -2801,7 +3936,8 @@
      "Lê Thu Huyền"
     ],
     "unit": "Hà Nội",
-    "points": 600.0
+    "points": 600.0,
+    "prev": null
    },
    {
     "no": 22,
@@ -2811,7 +3947,11 @@
      "Đinh Thị Khánh Thư"
     ],
     "unit": "Đà Nẵng",
-    "points": 390.0
+    "points": 390.0,
+    "prev": {
+     "rank": 21,
+     "points": 390.0
+    }
    },
    {
     "no": 23,
@@ -2821,7 +3961,11 @@
      "Phạm Thanh Hằng"
     ],
     "unit": "Bắc Ninh",
-    "points": 360.0
+    "points": 360.0,
+    "prev": {
+     "rank": 22,
+     "points": 360.0
+    }
    },
    {
     "no": 24,
@@ -2831,7 +3975,11 @@
      "Thạch Ngọc Lam"
     ],
     "unit": "Vĩnh Long",
-    "points": 335.0
+    "points": 335.0,
+    "prev": {
+     "rank": 23,
+     "points": 335.0
+    }
    },
    {
     "no": 25,
@@ -2841,7 +3989,11 @@
      "Ngô Vũ Bảo Hân"
     ],
     "unit": "Bắc Ninh",
-    "points": 300.0
+    "points": 300.0,
+    "prev": {
+     "rank": 24,
+     "points": 300.0
+    }
    },
    {
     "no": 26,
@@ -2851,7 +4003,11 @@
      "Phạm Thị Diệu Ly"
     ],
     "unit": "Hưng Yên",
-    "points": 280.0
+    "points": 280.0,
+    "prev": {
+     "rank": 25,
+     "points": 280.0
+    }
    },
    {
     "no": 27,
@@ -2861,7 +4017,11 @@
      "Mai Thị Thanh Ngân"
     ],
     "unit": "Hải Phòng",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 28,
@@ -2871,7 +4031,11 @@
      "Huỳnh Khánh My"
     ],
     "unit": "TP HCM",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 29,
@@ -2881,7 +4045,11 @@
      "Nguyễn Bảo Ngọc"
     ],
     "unit": "Bắc Ninh",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 30,
@@ -2891,7 +4059,11 @@
      "Vũ Thị Hoa"
     ],
     "unit": "Bắc Ninh",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 31,
@@ -2901,7 +4073,11 @@
      "Trần Quỳnh Ngọc"
     ],
     "unit": "Đồng Tháp",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 32,
@@ -2911,7 +4087,11 @@
      "Nguyễn Bảo Ngọc"
     ],
     "unit": "Bắc Ninh",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 33,
@@ -2921,7 +4101,11 @@
      "Lê Hồng Bảo Ngọc"
     ],
     "unit": "Lâm Đồng",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 34,
@@ -2931,7 +4115,11 @@
      "Nguyễn Thị Mỹ Duyên"
     ],
     "unit": "Hưng Yên",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 35,
@@ -2941,7 +4129,11 @@
      "Lê Thu Huyền"
     ],
     "unit": "Hà Nội",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 36,
@@ -2951,7 +4143,11 @@
      "Lê Thị Ngọc Hân"
     ],
     "unit": "Đồng Tháp",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 37,
@@ -2961,7 +4157,11 @@
      "Trương Gia Hân"
     ],
     "unit": "Đồng Tháp",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 38,
@@ -2971,7 +4171,11 @@
      "Nguyễn Thị Giang"
     ],
     "unit": "Hải Phòng",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 39,
@@ -2981,7 +4185,11 @@
      "Phạm Lê Thảo Nhi"
     ],
     "unit": "Đồng Tháp",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 40,
@@ -2991,7 +4199,11 @@
      "Nguyễn Quỳnh Mai"
     ],
     "unit": "Đồng Nai",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 41,
@@ -3001,7 +4213,11 @@
      "Huỳnh Khánh My"
     ],
     "unit": "TP HCM",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 42,
@@ -3011,7 +4227,11 @@
      "Phan Thiên Ý"
     ],
     "unit": "Tây Ninh",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 43,
@@ -3021,7 +4241,11 @@
      "Nguyễn Thị Thảo Ly"
     ],
     "unit": "Hà Nội",
-    "points": 250.0
+    "points": 250.0,
+    "prev": {
+     "rank": 26,
+     "points": 250.0
+    }
    },
    {
     "no": 44,
@@ -3031,7 +4255,11 @@
      "Vũ Tuệ Linh"
     ],
     "unit": "Hà Nội",
-    "points": 245.0
+    "points": 245.0,
+    "prev": {
+     "rank": 43,
+     "points": 245.0
+    }
    },
    {
     "no": 45,
@@ -3041,7 +4269,11 @@
      "Nguyễn Bảo Ngọc"
     ],
     "unit": "Bắc Ninh",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 44,
+     "points": 240.0
+    }
    },
    {
     "no": 46,
@@ -3051,7 +4283,11 @@
      "Nguyễn Quỳnh Mai"
     ],
     "unit": "Bắc Ninh",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 44,
+     "points": 240.0
+    }
    },
    {
     "no": 47,
@@ -3061,7 +4297,11 @@
      "Đinh Gia Linh"
     ],
     "unit": "Hải Phòng",
-    "points": 240.0
+    "points": 240.0,
+    "prev": {
+     "rank": 44,
+     "points": 240.0
+    }
    },
    {
     "no": 48,
@@ -3071,7 +4311,11 @@
      "Trần Vân Như"
     ],
     "unit": "Vĩnh Long",
-    "points": 210.0
+    "points": 210.0,
+    "prev": {
+     "rank": 47,
+     "points": 210.0
+    }
    },
    {
     "no": 49,
@@ -3081,7 +4325,11 @@
      "Phạm Thị Sơn Ca"
     ],
     "unit": "Đồng Nai",
-    "points": 180.0
+    "points": 180.0,
+    "prev": {
+     "rank": 48,
+     "points": 180.0
+    }
    },
    {
     "no": 50,
@@ -3091,7 +4339,11 @@
      "Lê Thị Linh"
     ],
     "unit": "Đồng Nai",
-    "points": 180.0
+    "points": 180.0,
+    "prev": {
+     "rank": 48,
+     "points": 180.0
+    }
    },
    {
     "no": 51,
@@ -3101,7 +4353,11 @@
      "Phạm Thị Huyền Trân"
     ],
     "unit": "Đồng Tháp",
-    "points": 180.0
+    "points": 180.0,
+    "prev": {
+     "rank": 48,
+     "points": 180.0
+    }
    },
    {
     "no": 52,
@@ -3111,7 +4367,11 @@
      "Nguyễn Thị Mỹ Duyên"
     ],
     "unit": "Hưng Yên",
-    "points": 150.0
+    "points": 150.0,
+    "prev": {
+     "rank": 51,
+     "points": 150.0
+    }
    },
    {
     "no": 53,
@@ -3121,7 +4381,11 @@
      "Nguyễn Thị Thu Huyền"
     ],
     "unit": "Đồng Nai",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 52,
+     "points": 125.0
+    }
    },
    {
     "no": 54,
@@ -3131,7 +4395,11 @@
      "Nguyễn Thị Kiều Nga"
     ],
     "unit": "Hưng Yên",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 52,
+     "points": 125.0
+    }
    },
    {
     "no": 55,
@@ -3141,7 +4409,11 @@
      "Mai Thị Thanh Ngân"
     ],
     "unit": "Hải Phòng",
-    "points": 125.0
+    "points": 125.0,
+    "prev": {
+     "rank": 52,
+     "points": 125.0
+    }
    },
    {
     "no": 56,
@@ -3151,7 +4423,11 @@
      "Nguyễn Duy Ngọc Anh"
     ],
     "unit": "Lâm Đồng",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 55,
+     "points": 120.0
+    }
    },
    {
     "no": 57,
@@ -3161,7 +4437,11 @@
      "Lê Thị Minh Nghi"
     ],
     "unit": "Đồng Tháp",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 55,
+     "points": 120.0
+    }
    },
    {
     "no": 58,
@@ -3171,7 +4451,11 @@
      "Nguyễn Bảo Ngọc"
     ],
     "unit": "Hà Nội",
-    "points": 120.0
+    "points": 120.0,
+    "prev": {
+     "rank": 55,
+     "points": 120.0
+    }
    },
    {
     "no": 59,
@@ -3181,7 +4465,11 @@
      "Trần Thị Huyền"
     ],
     "unit": "Thanh Hóa",
-    "points": 105.0
+    "points": 105.0,
+    "prev": {
+     "rank": 58,
+     "points": 105.0
+    }
    },
    {
     "no": 60,
@@ -3191,7 +4479,11 @@
      "Lý Ngọc Chi"
     ],
     "unit": "Bắc Ninh",
-    "points": 105.0
+    "points": 105.0,
+    "prev": {
+     "rank": 58,
+     "points": 105.0
+    }
    },
    {
     "no": 61,
@@ -3201,7 +4493,11 @@
      "Đặng Cao Bảo Hân"
     ],
     "unit": "TT Huế",
-    "points": 90.0
+    "points": 90.0,
+    "prev": {
+     "rank": 60,
+     "points": 90.0
+    }
    },
    {
     "no": 62,
@@ -3211,7 +4507,11 @@
      "Nguyễn Quỳnh Mai"
     ],
     "unit": "Bắc Ninh",
-    "points": 90.0
+    "points": 90.0,
+    "prev": {
+     "rank": 60,
+     "points": 90.0
+    }
    },
    {
     "no": 63,
@@ -3221,7 +4521,11 @@
      "Lê Thị Linh"
     ],
     "unit": "Đồng Nai",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 64,
@@ -3231,7 +4535,11 @@
      "Hoàng Trúc Quỳnh"
     ],
     "unit": "Điện Biên",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 65,
@@ -3241,7 +4549,11 @@
      "Lê Phạm Hiểu Anh"
     ],
     "unit": "Hải Phòng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 66,
@@ -3251,7 +4563,11 @@
      "Đinh Khánh Bảo Thy"
     ],
     "unit": "Đà Nẵng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 67,
@@ -3261,7 +4577,11 @@
      "Nguyễn Bảo Hân"
     ],
     "unit": "Lâm Đồng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 68,
@@ -3271,7 +4591,11 @@
      "Nguyễn Ngọc Minh Thư"
     ],
     "unit": "Đồng Tháp",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 69,
@@ -3281,7 +4605,11 @@
      "Trần Gia Linh"
     ],
     "unit": "Điện Biên",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 70,
@@ -3291,7 +4619,11 @@
      "Phan Thị Anh Thơ"
     ],
     "unit": "Đà Nẵng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 71,
@@ -3301,7 +4633,11 @@
      "Tống Huỳnh Bảo Ngọc"
     ],
     "unit": "Vĩnh Long",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 72,
@@ -3311,7 +4647,11 @@
      "Vũ Thuý Băng"
     ],
     "unit": "Điện Biên",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 73,
@@ -3321,7 +4661,11 @@
      "Lê Hồng Bảo Ngọc"
     ],
     "unit": "Lâm Đồng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 74,
@@ -3331,7 +4675,11 @@
      "Trần Thảo An"
     ],
     "unit": "Đồng Nai",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 75,
@@ -3341,7 +4689,11 @@
      "Thạch Thảo Ngân"
     ],
     "unit": "Vĩnh Long",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 76,
@@ -3351,7 +4703,11 @@
      "Nguyễn Kim Hằng"
     ],
     "unit": "Lâm Đồng",
-    "points": 60.0
+    "points": 60.0,
+    "prev": {
+     "rank": 62,
+     "points": 60.0
+    }
    },
    {
     "no": 77,
@@ -3361,7 +4717,11 @@
      "Ngô Thục Trân"
     ],
     "unit": "TP HCM",
-    "points": 30.0
+    "points": 30.0,
+    "prev": {
+     "rank": 76,
+     "points": 30.0
+    }
    },
    {
     "no": 78,
@@ -3371,7 +4731,11 @@
      "Đinh Thị Anh Thư"
     ],
     "unit": "Đà Nẵng",
-    "points": 30.0
+    "points": 30.0,
+    "prev": {
+     "rank": 76,
+     "points": 30.0
+    }
    },
    {
     "no": 79,
@@ -3381,7 +4745,11 @@
      "Phạm Thị Sơn Ca"
     ],
     "unit": "Đồng Nai",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 80,
@@ -3391,7 +4759,11 @@
      "Nguyễn Thị Kiều Nga"
     ],
     "unit": "Hưng Yên",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 81,
@@ -3401,7 +4773,11 @@
      "Dương Như Quỳnh"
     ],
     "unit": "Đà Nẵng",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 82,
@@ -3411,7 +4787,11 @@
      "Nguyễn Ngọc Khánh Băng"
     ],
     "unit": "Đồng Tháp",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 83,
@@ -3421,7 +4801,11 @@
      "Nguyễn Ngọc Khánh Ngân"
     ],
     "unit": "Đồng Tháp",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 84,
@@ -3431,7 +4815,11 @@
      "Lê Thị Chinh"
     ],
     "unit": "Thanh Hóa",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 85,
@@ -3441,7 +4829,11 @@
      "Nguyễn Minh Khuê"
     ],
     "unit": "Hải Phòng",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 86,
@@ -3451,7 +4843,11 @@
      "Ngô Ngọc Minh Châu"
     ],
     "unit": "Đồng Nai",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 87,
@@ -3461,7 +4857,11 @@
      "Đào Ngọc Phương Vy"
     ],
     "unit": "Đồng Tháp",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 88,
@@ -3471,7 +4871,11 @@
      "Ngô Hoàng Uyên Phương"
     ],
     "unit": "Quân Đội",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 89,
@@ -3481,7 +4885,11 @@
      "Nguyễn Ngọc Ánh Nguyên"
     ],
     "unit": "Đồng Tháp",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 90,
@@ -3491,7 +4899,11 @@
      "Bùi Quỳnh Anh"
     ],
     "unit": "Hà Nội",
-    "points": 15.0
+    "points": 15.0,
+    "prev": {
+     "rank": 78,
+     "points": 15.0
+    }
    },
    {
     "no": 91,
@@ -3501,7 +4913,11 @@
      "Đặng Cao Bảo Hân"
     ],
     "unit": "TT Huế",
-    "points": 12.0
+    "points": 12.0,
+    "prev": {
+     "rank": 90,
+     "points": 12.0
+    }
    },
    {
     "no": 92,
@@ -3511,7 +4927,11 @@
      "Vũ Thị Trang"
     ],
     "unit": "TP HCM",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 91,
+     "points": 2.0
+    }
    },
    {
     "no": 93,
@@ -3521,8 +4941,13 @@
      "Nguyễn Võ Thái Anh"
     ],
     "unit": "TT Huế",
-    "points": 2.0
+    "points": 2.0,
+    "prev": {
+     "rank": 91,
+     "points": 2.0
+    }
    }
   ]
- }
+ },
+ "previous": "2026-08"
 }

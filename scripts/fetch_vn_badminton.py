@@ -24,6 +24,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+from history import attach_previous  # noqa: E402
 from parse_vbf import parse  # noqa: E402
 
 BASE = "http://www.caulongvietnam.vn/"
@@ -59,6 +60,35 @@ def pdf_on(page_url: str) -> str:
     return urllib.parse.urljoin(BASE, links[0])
 
 
+def pdf_text(pdf: bytes) -> str:
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "ranking.pdf"
+        path.write_bytes(pdf)
+        return subprocess.run(["pdftotext", "-layout", str(path), "-"], check=True, capture_output=True).stdout.decode("utf-8")
+
+
+def month_files() -> list[str]:
+    """The months kept, oldest first."""
+    return sorted(p.stem for p in OUT.glob("[0-9][0-9][0-9][0-9]-[0-9][0-9].json"))
+
+
+def read_month(month: str) -> dict:
+    return json.loads((OUT / f"{month}.json").read_text("utf-8"))
+
+
+def write_month(doc: dict) -> None:
+    """The month's file, set against the month kept before it; latest.json and index.json follow the newest."""
+    OUT.mkdir(parents=True, exist_ok=True)
+    earlier = [m for m in month_files() if m < doc["month"]]
+    attach_previous(doc, read_month(earlier[-1]) if earlier else None)
+    body = json.dumps(doc, ensure_ascii=False, indent=1) + "\n"
+    (OUT / f"{doc['month']}.json").write_text(body, "utf-8")
+    months = month_files()
+    if doc["month"] == months[-1]:
+        (OUT / "latest.json").write_text(body, "utf-8")
+    (OUT / "index.json").write_text(json.dumps({"v": 1, "latest": months[-1], "months": months[::-1]}, indent=1) + "\n", "utf-8")
+
+
 def main() -> int:
     page_url, title = newest()
     pdf_url = pdf_on(page_url)
@@ -68,11 +98,7 @@ def main() -> int:
     if latest.exists() and json.loads(latest.read_text("utf-8"))["source"]["sha256"] == sha:
         print(f"unchanged: {title}")
         return 0
-    with tempfile.TemporaryDirectory() as tmp:
-        path = Path(tmp) / "ranking.pdf"
-        path.write_bytes(pdf)
-        text = subprocess.run(["pdftotext", "-layout", str(path), "-"], check=True, capture_output=True).stdout.decode("utf-8")
-    parsed = parse(text)
+    parsed = parse(pdf_text(pdf))
     if parsed["unread"]:
         print("lines the parser could not read:", *parsed["unread"][:20], sep="\n  ", file=sys.stderr)
         return 1
@@ -86,12 +112,7 @@ def main() -> int:
         "fetchedAt": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
         "events": parsed["events"],
     }
-    OUT.mkdir(parents=True, exist_ok=True)
-    body = json.dumps(doc, ensure_ascii=False, indent=1) + "\n"
-    (OUT / f"{parsed['month']}.json").write_text(body, "utf-8")
-    latest.write_text(body, "utf-8")
-    months = sorted((p.stem for p in OUT.glob("[0-9][0-9][0-9][0-9]-[0-9][0-9].json")), reverse=True)
-    (OUT / "index.json").write_text(json.dumps({"v": 1, "latest": months[0], "months": months}, indent=1) + "\n", "utf-8")
+    write_month(doc)
     print(f"wrote {parsed['month']}: " + ", ".join(f"{k} {len(v)}" for k, v in parsed["events"].items()))
     return 0
 
