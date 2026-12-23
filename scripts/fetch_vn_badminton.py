@@ -94,8 +94,8 @@ def main() -> int:
     pdf_url = pdf_on(page_url)
     pdf = get(pdf_url)
     sha = hashlib.sha256(pdf).hexdigest()
-    latest = OUT / "latest.json"
-    if latest.exists() and json.loads(latest.read_text("utf-8"))["source"]["sha256"] == sha:
+    # Any month kept from this very PDF: nothing new (the newest kept may be one typed from the federation's images).
+    if any(read_month(m)["source"].get("sha256") == sha for m in month_files()):
         print(f"unchanged: {title}")
         return 0
     parsed = parse(pdf_text(pdf))
