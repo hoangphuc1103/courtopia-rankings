@@ -20,7 +20,7 @@ From the same federation's news page ([TinTuc.aspx](http://www.caulongvietnam.vn
 
 ## History
 
-Every month file is set against the month kept before it: the document names that month as `previous`, and each row carries `prev`, the rank and points the same player (or pair, in any order) had then, or `null` when they were not in that table. Players are matched by name with accents folded; two rows with the same name are told apart by unit. Older tables are read with:
+Every month file is set against the month kept before it: the document names that month as `previous`, and each row carries `prev`, the rank and points the same player (or pair, in any order) had then, or `null` when they were not in that table. Players are matched by name with accents folded; two rows with the same name are told apart by unit, and when even the unit is the same, `prev` is `{"unclear": [...]}` listing both, with no rank of its own. Older tables are read with:
 
 ```
 python3 scripts/backfill_vn_badminton.py 2026-08=<pdf url> ...

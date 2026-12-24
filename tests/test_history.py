@@ -29,6 +29,14 @@ class History(unittest.TestCase):
         self.assertEqual(now["events"]["md"][0]["prev"]["rank"], 4)
         self.assertEqual(now["events"]["ms"][0]["prev"]["rank"], 9)
 
+    def test_same_name_and_unit_is_unclear_not_new(self):
+        before = {"month": "a", "events": {"ws": [row(12, ["Trùng Tên"], "TP HCM"), row(31, ["Trùng Tên"], "TP HCM")]}}
+        now = {"month": "b", "events": {"ws": [row(11, ["Trùng Tên"], "TP HCM")]}}
+        attach_previous(now, before)
+        prev = now["events"]["ws"][0]["prev"]
+        self.assertNotIn("rank", prev)
+        self.assertEqual([r["rank"] for r in prev["unclear"]], [12, 31])
+
     def test_first_table(self):
         now = {"month": "a", "events": {"ms": [row(1, ["X"])]}}
         attach_previous(now, None)

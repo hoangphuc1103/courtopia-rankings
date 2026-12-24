@@ -1043,7 +1043,18 @@
     ],
     "unit": "TP HCM",
     "points": 1315.0,
-    "prev": null
+    "prev": {
+     "unclear": [
+      {
+       "rank": 12,
+       "points": 965.0
+      },
+      {
+       "rank": 31,
+       "points": 90.0
+      }
+     ]
+    }
    },
    {
     "no": 12,

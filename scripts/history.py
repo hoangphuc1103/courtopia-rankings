@@ -32,5 +32,10 @@ def attach_previous(doc: dict, previous: dict | None) -> dict:
             found = by_name.get(_key(row), [])
             if len(found) > 1:
                 found = [r for r in found if fold(r["unit"]) == fold(row["unit"])]
-            row["prev"] = {"rank": found[0]["rank"], "points": found[0]["points"]} if len(found) == 1 and previous else None
+            if len(found) > 1 and previous:
+                # Two players of the same name and unit before: which one this is can't be told, so neither
+                # an arrow nor "new" is claimed. Readers that look for `rank` see no change at all.
+                row["prev"] = {"unclear": [{"rank": r["rank"], "points": r["points"]} for r in found]}
+            else:
+                row["prev"] = {"rank": found[0]["rank"], "points": found[0]["points"]} if len(found) == 1 and previous else None
     return doc
